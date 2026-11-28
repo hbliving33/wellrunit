@@ -1,6 +1,12 @@
 {
- "updated": "2026-11-28T03:55:26.112248+00:00",
+ "updated": "2026-11-28T13:02:06.452796+00:00",
  "items": [
+  {
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "source": "The Hacker News",
+   "date": "2026-11-28T08:08:11+00:00"
+  },
   {
    "title": "pCloud confirms password manager hack after suspicious login alerts",
    "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
@@ -2280,24 +2286,6 @@
    "link": "https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity/",
    "source": "SecurityWeek",
    "date": "2026-11-14T14:00:00+00:00"
-  },
-  {
-   "title": "Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Command Injection",
-   "link": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-   "source": "The Hacker News",
-   "date": "2026-11-14T12:38:35+00:00"
-  },
-  {
-   "title": "Apple Reveals How Secure Exclaves Shield Camera and Microphone Data",
-   "link": "https://www.securityweek.com/apple-reveals-how-secure-exclaves-shield-camera-and-microphone-data/",
-   "source": "SecurityWeek",
-   "date": "2026-11-14T11:00:00+00:00"
-  },
-  {
-   "title": "No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update",
-   "link": "https://www.securityweek.com/no-signs-of-hacking-in-faa-ground-stop-as-fbi-reportedly-probes-software-update/",
-   "source": "SecurityWeek",
-   "date": "2026-11-14T08:40:22+00:00"
   }
  ]
 }
