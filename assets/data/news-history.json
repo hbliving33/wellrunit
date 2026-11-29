@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:57:01.489171+00:00",
+ "updated": "2026-11-29T02:06:29.864754+00:00",
  "items": [
   {
    "title": "College Board confirms data breach after unauthorized password changes",
@@ -480,6 +480,12 @@
    "link": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
    "source": "The Hacker News",
    "date": "2026-11-25T06:21:12+00:00"
+  },
+  {
+   "title": "What Chasing the Holy Grail of Hacking Was Like",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "source": "Dark Reading",
+   "date": "2026-11-24T23:30:19+00:00"
   },
   {
    "title": "An Unclassified CIA System Was Breached in a Cyberattack, AP Source Says",
