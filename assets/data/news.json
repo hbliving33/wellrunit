@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-29T10:28:26.217466+00:00",
+ "updated": "2026-11-29T19:16:40.054583+00:00",
  "items": [
+  {
+   "title": "Defending against ARTEX with Microsoft Perception",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-11-29T18:15:41+00:00"
+  },
+  {
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "source": "BleepingComputer",
+   "date": "2026-11-29T15:16:42+00:00"
+  },
+  {
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "source": "BleepingComputer",
+   "date": "2026-11-29T14:20:29+00:00"
+  },
   {
    "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
    "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
@@ -116,12 +134,6 @@
    "date": "2026-11-27T10:10:15+00:00"
   },
   {
-   "title": "SAP confirms security incident after suspicious GitHub activity",
-   "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T09:56:36+00:00"
-  },
-  {
    "title": "100,000 Potentially Impacted by Colorado Data Breach",
    "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
    "source": "SecurityWeek",
@@ -132,12 +144,6 @@
    "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
    "source": "The Hacker News",
    "date": "2026-11-27T09:29:30+00:00"
-  },
-  {
-   "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T09:08:16+00:00"
   },
   {
    "title": "Hex Package Manager Warns of Potential Data Breach",
@@ -350,12 +356,6 @@
    "date": "2026-11-19T12:00:00+00:00"
   },
   {
-   "title": "Elecbrakes EB2, VM1, ELBC2000",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
-   "source": "CISA",
-   "date": "2026-11-19T12:00:00+00:00"
-  },
-  {
    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
    "source": "Krebs on Security",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,25 +378,25 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "salesforce": {
   "status": "1 open incident",
@@ -404,19 +404,19 @@
   "notes": [
    "Affects 15 instances: ISR4S, ISR12, NA247, USA348, USA414, USA592"
   ],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "zoom": {
   "status": "Available",
@@ -424,15 +424,15 @@
   "notes": [
    "Maintenance: Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "netsuite": {
   "status": "Available",
   "link": "https://status.netsuite.com/",
   "notes": [
-   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzQ0ODcwNzc1OTM3fQo="
+   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzY4MTg2NDI0ODg0fQo="
   ],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -440,37 +440,37 @@
   "notes": [
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "claude": {
   "status": "Partially Degraded Service",
@@ -478,24 +478,24 @@
   "notes": [
    "Claude for Microsoft 365 add-in missing for some users"
   ],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-11-29T10:28:26.217466+00:00"
+  "checked": "2026-11-29T19:16:40.054583+00:00"
  }
 }
