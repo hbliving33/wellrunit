@@ -1,11 +1,221 @@
 {
- "updated": "2026-12-01T02:12:53.381101+00:00",
+ "updated": "2026-12-01T19:25:28.841829+00:00",
  "items": [
+  {
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T18:07:57+00:00"
+  },
+  {
+   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T17:50:15+00:00"
+  },
+  {
+   "title": "Microsoft named a Leader in the first-ever Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-01T17:00:00+00:00"
+  },
+  {
+   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T16:50:26+00:00"
+  },
+  {
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T16:31:45+00:00"
+  },
+  {
+   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T16:10:33+00:00"
+  },
+  {
+   "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+   "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+   "source": "Dark Reading",
+   "date": "2026-12-01T15:42:30+00:00"
+  },
+  {
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T15:40:23+00:00"
+  },
+  {
+   "title": "Why the Service Desk Must Rethink Identity Verification",
+   "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T15:01:11+00:00"
+  },
+  {
+   "title": "Japan's largest power company JERA hacked, operations unaffected",
+   "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T14:18:36+00:00"
+  },
+  {
+   "title": "easyDNS Data Breach Impacts Customer Information",
+   "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+   "source": "SecurityWeek",
+   "date": "2026-12-01T13:37:38+00:00"
+  },
+  {
+   "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-01T13:27:50+00:00"
+  },
+  {
+   "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+   "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+   "source": "SecurityWeek",
+   "date": "2026-12-01T13:17:08+00:00"
+  },
+  {
+   "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T13:08:08+00:00"
+  },
+  {
+   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T12:36:27+00:00"
+  },
+  {
+   "title": "Nextgen Healthcare Mirth Connect",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+   "source": "CISA",
+   "date": "2026-12-01T12:00:00+00:00"
+  },
+  {
+   "title": "OFFIS DCMTK (DICOM Toolkit)",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+   "source": "CISA",
+   "date": "2026-12-01T12:00:00+00:00"
+  },
+  {
+   "title": "WAGO OS Linux",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+   "source": "CISA",
+   "date": "2026-12-01T12:00:00+00:00"
+  },
+  {
+   "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T11:56:28+00:00"
+  },
+  {
+   "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+   "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T11:33:30+00:00"
+  },
+  {
+   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+   "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+   "source": "SecurityWeek",
+   "date": "2026-12-01T11:22:16+00:00"
+  },
+  {
+   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+   "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+   "source": "SecurityWeek",
+   "date": "2026-12-01T11:11:46+00:00"
+  },
+  {
+   "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+   "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+   "source": "SecurityWeek",
+   "date": "2026-12-01T10:59:57+00:00"
+  },
+  {
+   "title": "CISA warns of hackers using AI tools to target federal agencies",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T10:47:28+00:00"
+  },
+  {
+   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T10:23:27+00:00"
+  },
+  {
+   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+   "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T09:37:01+00:00"
+  },
+  {
+   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+   "link": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+   "source": "SecurityWeek",
+   "date": "2026-12-01T09:01:01+00:00"
+  },
+  {
+   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+   "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T07:38:25+00:00"
+  },
+  {
+   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+   "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T07:00:00+00:00"
+  },
+  {
+   "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+   "link": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+   "source": "SecurityWeek",
+   "date": "2026-12-01T06:56:20+00:00"
+  },
+  {
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T06:26:48+00:00"
+  },
+  {
+   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T06:20:22+00:00"
+  },
+  {
+   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T05:27:31+00:00"
+  },
+  {
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T05:10:24+00:00"
+  },
   {
    "title": "New Google Authenticator update locks iOS 27 users out of accounts",
    "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
    "source": "BleepingComputer",
    "date": "2026-11-30T23:16:29+00:00"
+  },
+  {
+   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+   "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+   "source": "Dark Reading",
+   "date": "2026-11-30T23:02:20+00:00"
   },
   {
    "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
@@ -1974,276 +2184,6 @@
    "link": "https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html",
    "source": "The Hacker News",
    "date": "2026-11-17T19:34:20+00:00"
-  },
-  {
-   "title": "Apple reports outages affecting iCloud Mail, AppleCare and more",
-   "link": "https://www.bleepingcomputer.com/news/apple/apple-reports-outages-affecting-icloud-mail-applecare-and-more/",
-   "source": "BleepingComputer",
-   "date": "2026-11-17T19:24:07+00:00"
-  },
-  {
-   "title": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
-   "link": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
-   "source": "Dark Reading",
-   "date": "2026-11-17T18:38:37+00:00"
-  },
-  {
-   "title": "Cursor Traces Malicious Claude Code Extension to Third-Party Breach",
-   "link": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
-   "source": "Dark Reading",
-   "date": "2026-11-17T18:38:37+00:00"
-  },
-  {
-   "title": "Researchers hijack Hugging Face account for popular Kokoro AI model",
-   "link": "https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/",
-   "source": "BleepingComputer",
-   "date": "2026-11-17T18:21:24+00:00"
-  },
-  {
-   "title": "AI Framework Autonomously Weaponized Flaws in Real Attacks, Google Says",
-   "link": "https://www.securityweek.com/ai-framework-autonomously-weaponized-flaws-in-real-attacks-google-says/",
-   "source": "SecurityWeek",
-   "date": "2026-11-17T18:16:17+00:00"
-  },
-  {
-   "title": "Security for the agentic era, powered by Microsoft Perception",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-11-17T18:14:00+00:00"
-  },
-  {
-   "title": "Tor releases emergency update amid ongoing DDoS attack",
-   "link": "https://www.bleepingcomputer.com/news/security/tor-releases-emergency-update-amid-ongoing-ddos-attack/",
-   "source": "BleepingComputer",
-   "date": "2026-11-17T18:04:15+00:00"
-  },
-  {
-   "title": "Flipper Devices launches $399 \u2018Flipper One\u2019 Linux-based multi-tool",
-   "link": "https://www.bleepingcomputer.com/news/hardware/flipper-devices-launches-399-flipper-one-linux-based-multi-tool/",
-   "source": "BleepingComputer",
-   "date": "2026-11-17T16:00:00+00:00"
-  },
-  {
-   "title": "Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges",
-   "link": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
-   "source": "The Hacker News",
-   "date": "2026-11-17T15:17:36+00:00"
-  },
-  {
-   "title": "Trigram Campaign Impersonates About 50 AI and Blockchain Brands to Target Devs with Infostealers",
-   "link": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
-   "source": "The Hacker News",
-   "date": "2026-11-17T15:17:28+00:00"
-  },
-  {
-   "title": "Inside Modern Phishing Kits Built to Steal Microsoft 365 Sessions",
-   "link": "https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/",
-   "source": "BleepingComputer",
-   "date": "2026-11-17T15:01:11+00:00"
-  },
-  {
-   "title": "The risks of device code authentication for AI coding agents",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-11-17T15:00:00+00:00"
-  },
-  {
-   "title": "Market Research Giant Ipsos Investigating Breach of Internal System",
-   "link": "https://www.securityweek.com/market-research-giant-ipsos-investigating-breach-of-internal-system/",
-   "source": "SecurityWeek",
-   "date": "2026-11-17T14:55:30+00:00"
-  },
-  {
-   "title": "Fandango Warns Ticket Buyers of Payment Card Data Exposure",
-   "link": "https://www.securityweek.com/fandango-warns-ticket-buyers-of-payment-card-data-exposure/",
-   "source": "SecurityWeek",
-   "date": "2026-11-17T14:14:24+00:00"
-  },
-  {
-   "title": "Pretxt Emerges Stealth With $5M Seed and an AI Supervision Tool",
-   "link": "https://www.securityweek.com/pretxt-emerges-stealth-with-5m-seed-and-an-ai-supervision-tool/",
-   "source": "SecurityWeek",
-   "date": "2026-11-17T14:00:00+00:00"
-  },
-  {
-   "title": "MSP ScreenConnect Servers Targeted in Month-Long Campaign",
-   "link": "https://www.securityweek.com/msp-screenconnect-servers-targeted-in-month-long-campaign/",
-   "source": "SecurityWeek",
-   "date": "2026-11-17T13:24:43+00:00"
-  },
-  {
-   "title": "Grok Bots Attempt to Access Corporate Data Without User Approval",
-   "link": "https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval",
-   "source": "Dark Reading",
-   "date": "2026-11-17T13:12:56+00:00"
-  },
-  {
-   "title": "Access Dental Management Data Breach Impacts Over 340,000",
-   "link": "https://www.securityweek.com/access-dental-management-data-breach-impacts-over-340000/",
-   "source": "SecurityWeek",
-   "date": "2026-11-17T12:59:04+00:00"
-  },
-  {
-   "title": "Corma Receives $125 Million to Train Foundation Models for Defensive Cybersecurity",
-   "link": "https://www.securityweek.com/corma-receives-125-million-to-train-foundation-models-for-defensive-cybersecurity/",
-   "source": "SecurityWeek",
-   "date": "2026-11-17T12:51:54+00:00"
-  },
-  {
-   "title": "N-able Kills Legacy APIs, Patches 17 N-central Zero-Days",
-   "link": "https://www.securityweek.com/n-able-kills-legacy-apis-patches-17-n-central-zero-days/",
-   "source": "SecurityWeek",
-   "date": "2026-11-17T12:28:45+00:00"
-  },
-  {
-   "title": "Researchers Detail iPhone Flaw That Let Apps Record Audio Despite Denied Microphone Permission",
-   "link": "https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html",
-   "source": "The Hacker News",
-   "date": "2026-11-17T12:14:36+00:00"
-  },
-  {
-   "title": "Siemens Industrial Software Products",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens RUGGEDCOM APE1808",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "Dorsett Controls InfoScan",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens SIMATIC WinCC",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens Mendix Studio Pro",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens ROS#",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "Critical Java Vulnerability Requires Immediate Patching",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens Simcenter Femap",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens SIMATIC",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens Industrial Automation Software Products",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "California Sues OpenAI, Seeking Court-Ordered Changes After the Hugging Face Hack",
-   "link": "https://www.securityweek.com/california-sues-openai-seeking-court-ordered-changes-after-the-hugging-face-hack/",
-   "source": "SecurityWeek",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens meta-iot2050",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
-   "source": "CISA",
-   "date": "2026-11-17T12:00:00+00:00"
-  },
-  {
-   "title": "New GitDoor and GraphDoor Backdoors Turn GitHub and SharePoint Into Covert C2 Channels",
-   "link": "https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html",
-   "source": "The Hacker News",
-   "date": "2026-11-17T11:20:18+00:00"
-  },
-  {
-   "title": "Microsoft testing Remote Lock for lost or stolen Windows devices",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-remote-lock-for-lost-or-stolen-windows-devices/",
-   "source": "BleepingComputer",
-   "date": "2026-11-17T11:19:51+00:00"
-  },
-  {
-   "title": "Apple Tightens macOS App Permissions to Limit Data Access Amid AI Agent Security Risks",
-   "link": "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html",
-   "source": "The Hacker News",
-   "date": "2026-11-17T11:07:31+00:00"
-  },
-  {
-   "title": "Optimizely Vulnerability Exploited to Serve Malware on Major Websites",
-   "link": "https://www.securityweek.com/optimizely-vulnerability-exploited-to-serve-malware-on-major-websites/",
-   "source": "SecurityWeek",
-   "date": "2026-11-17T10:22:20+00:00"
-  },
-  {
-   "title": "Court clears brothers of $25 million Ethereum crypto heist charges",
-   "link": "https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/",
-   "source": "BleepingComputer",
-   "date": "2026-11-17T09:44:22+00:00"
-  },
-  {
-   "title": "Uber notifies drivers of data breach affecting nearly 150,000 people",
-   "link": "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/",
-   "source": "BleepingComputer",
-   "date": "2026-11-17T08:35:42+00:00"
-  },
-  {
-   "title": "Ransomware affiliate suspect extradited to US, faces 27 years in prison",
-   "link": "https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/",
-   "source": "BleepingComputer",
-   "date": "2026-11-17T07:25:44+00:00"
-  },
-  {
-   "title": "Hijacked Optimizely Scripts Served Card Skimmer and iOS Exploit Kits to CNN, BBC and Zoom Visitors",
-   "link": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
-   "source": "The Hacker News",
-   "date": "2026-11-17T07:12:13+00:00"
-  },
-  {
-   "title": "ConnectWise Warns ScreenConnect Attacks Continue as SCKit Targets Unpatched Systems",
-   "link": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html",
-   "source": "The Hacker News",
-   "date": "2026-11-17T06:29:27+00:00"
-  },
-  {
-   "title": "N-able Patches 17 N-central Flaws as Attackers Exploit Earlier Bugs to Deploy Crypto Miners",
-   "link": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html",
-   "source": "The Hacker News",
-   "date": "2026-11-17T05:00:34+00:00"
   }
  ]
 }
