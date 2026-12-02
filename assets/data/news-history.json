@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-01T19:25:28.841829+00:00",
+ "updated": "2026-12-02T16:10:54.293710+00:00",
  "items": [
+  {
+   "title": "pCloud confirms hackers accessed encrypted password vaults",
+   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T16:06:23+00:00"
+  },
+  {
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "source": "Krebs on Security",
+   "date": "2026-12-02T15:17:48+00:00"
+  },
+  {
+   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T14:57:04+00:00"
+  },
+  {
+   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+   "source": "Dark Reading",
+   "date": "2026-12-02T14:46:10+00:00"
+  },
+  {
+   "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+   "link": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T14:40:38+00:00"
+  },
+  {
+   "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+   "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T14:24:38+00:00"
+  },
+  {
+   "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+   "link": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T14:00:00+00:00"
+  },
+  {
+   "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+   "link": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T13:59:24+00:00"
+  },
+  {
+   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+   "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T13:30:23+00:00"
+  },
+  {
+   "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+   "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T13:11:38+00:00"
+  },
+  {
+   "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+   "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T13:05:42+00:00"
+  },
+  {
+   "title": "Defense Critical Infrastructure Community Coordination Guide",
+   "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+   "source": "CISA",
+   "date": "2026-12-02T12:00:00+00:00"
+  },
+  {
+   "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+   "link": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T11:50:57+00:00"
+  },
+  {
+   "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+   "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T11:33:56+00:00"
+  },
+  {
+   "title": "HPE warns of hardcoded credentials in Networking COP platform",
+   "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T11:31:04+00:00"
+  },
+  {
+   "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+   "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T11:30:00+00:00"
+  },
+  {
+   "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+   "link": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T10:55:11+00:00"
+  },
+  {
+   "title": "UK\u2019s Hardest AI Hacking Test Doesn\u2019t Survive Its First Round",
+   "link": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T10:47:13+00:00"
+  },
+  {
+   "title": "FBI warns of scammers impersonating European venture capitalists",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T10:16:28+00:00"
+  },
+  {
+   "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+   "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T09:26:17+00:00"
+  },
+  {
+   "title": "Google upgrades Android security and scam protection features",
+   "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T08:54:02+00:00"
+  },
+  {
+   "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+   "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T08:15:56+00:00"
+  },
+  {
+   "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+   "source": "Dark Reading",
+   "date": "2026-12-02T07:00:00+00:00"
+  },
+  {
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T06:22:12+00:00"
+  },
+  {
+   "title": "Threat actors use AI-assisted framework to target Linux systems",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-01T22:34:57+00:00"
+  },
+  {
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T21:59:05+00:00"
+  },
+  {
+   "title": "Canada Spots AI Threats to Government Networks",
+   "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+   "source": "Dark Reading",
+   "date": "2026-12-01T21:33:10+00:00"
+  },
+  {
+   "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+   "source": "Dark Reading",
+   "date": "2026-12-01T21:09:18+00:00"
+  },
+  {
+   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T20:35:25+00:00"
+  },
+  {
+   "title": "UK probes suspected AI-powered cyberattack on pensions department",
+   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T19:59:41+00:00"
+  },
   {
    "title": "Canada says AI-driven attack breached its export permit system",
    "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
@@ -1974,216 +2154,6 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem",
    "source": "Dark Reading",
    "date": "2026-11-18T16:54:52+00:00"
-  },
-  {
-   "title": "Vero Security Raises $11 Million for AI Security Engineering Platform",
-   "link": "https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T15:30:42+00:00"
-  },
-  {
-   "title": "VeroSecurity Raises $11 Million for AI Security Engineering Platform",
-   "link": "https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T15:30:42+00:00"
-  },
-  {
-   "title": "From Deepfakes to Helpdesk Impersonation: Why Stronger Verification Matters",
-   "link": "https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/",
-   "source": "BleepingComputer",
-   "date": "2026-11-18T15:00:10+00:00"
-  },
-  {
-   "title": "New EggStreme Malware Variant Goes Silent to Evade Security Tools in Government Attacks",
-   "link": "https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html",
-   "source": "The Hacker News",
-   "date": "2026-11-18T14:11:28+00:00"
-  },
-  {
-   "title": "Major Brazilian Signature Apps Enable RCE & Fraud",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/major-brazilian-signature-app-rce-fraud",
-   "source": "Dark Reading",
-   "date": "2026-11-18T14:00:00+00:00"
-  },
-  {
-   "title": "Russian APT Poses as Employee of Hacked Firm to Breach Another US Organization",
-   "link": "https://www.securityweek.com/russian-apt-poses-as-employee-of-hacked-firm-to-breach-another-us-organization/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T13:33:47+00:00"
-  },
-  {
-   "title": "Last of Five Defendants Sentenced in US Scattered Spider Hacking Case",
-   "link": "https://www.securityweek.com/last-of-five-defendants-sentenced-in-us-scattered-spider-hacking-case/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T13:19:32+00:00"
-  },
-  {
-   "title": "New Attack Bypasses TPM Lockout to Crack Windows Hello and BitLocker PINs in Days, Not Years",
-   "link": "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html",
-   "source": "The Hacker News",
-   "date": "2026-11-18T12:28:30+00:00"
-  },
-  {
-   "title": "AI Pentesting Checklist for Web Apps: 15 Questions to Ask Before Choosing a Vendor",
-   "link": "https://thehackernews.com/2026/11/ai-pentesting-checklist-for-web-apps-15.html",
-   "source": "The Hacker News",
-   "date": "2026-11-18T12:15:00+00:00"
-  },
-  {
-   "title": "Microsoft Takes Perception Agentic Security Platform Out of Preview",
-   "link": "https://www.securityweek.com/microsoft-takes-perception-agentic-security-platform-out-of-preview/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T12:14:23+00:00"
-  },
-  {
-   "title": "CISO Conversations: Patti Degnan \u2013 Part of the Job Is Deciding What Not to Do",
-   "link": "https://www.securityweek.com/ciso-conversations-patti-degnan-part-of-the-job-is-deciding-what-not-to-do/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T12:00:00+00:00"
-  },
-  {
-   "title": "Java4Shell Flaw (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak and More",
-   "link": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
-   "source": "The Hacker News",
-   "date": "2026-11-18T11:55:49+00:00"
-  },
-  {
-   "title": "Dizigom illegal streaming service with 21M monthly visits shuts down",
-   "link": "https://www.bleepingcomputer.com/news/security/dizigom-illegal-streaming-service-with-21m-monthly-visits-shuts-down/",
-   "source": "BleepingComputer",
-   "date": "2026-11-18T11:50:25+00:00"
-  },
-  {
-   "title": "Chrome 158 Patches 204 Vulnerabilities",
-   "link": "https://www.securityweek.com/chrome-158-patches-204-vulnerabilities/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T11:43:22+00:00"
-  },
-  {
-   "title": "Microsoft Agent Framework Releases Poisoned With Credential Stealer",
-   "link": "https://www.securityweek.com/microsoft-agent-framework-releases-poisoned-with-credential-stealer/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T11:05:39+00:00"
-  },
-  {
-   "title": "Quality Isn\u2019t The Main Worry About AI Pentesting \u2014 Data Privacy and Production Safety Are",
-   "link": "https://thehackernews.com/2026/11/quality-isnt-main-worry-about-ai.html",
-   "source": "The Hacker News",
-   "date": "2026-11-18T11:03:57+00:00"
-  },
-  {
-   "title": "Critical Perforce Puppet RCE Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-perforce-puppet-rce-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T10:37:08+00:00"
-  },
-  {
-   "title": "Apache warns of Roller RCE vulnerability exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-11-18T10:35:05+00:00"
-  },
-  {
-   "title": "Microsoft announces Windows Server 2028 with hardened security",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-announces-windows-server-2028-with-hardened-security/",
-   "source": "BleepingComputer",
-   "date": "2026-11-18T09:24:31+00:00"
-  },
-  {
-   "title": "Oracle Patches 950 Vulnerabilities With November 2026 CSPU",
-   "link": "https://www.securityweek.com/oracle-patches-640-vulnerabilities-with-november-2026-cspu/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T08:47:18+00:00"
-  },
-  {
-   "title": "Hackers Exploiting Critical Puppet RCE Flaw Affecting Enterprise Management Servers",
-   "link": "https://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html",
-   "source": "The Hacker News",
-   "date": "2026-11-18T08:24:31+00:00"
-  },
-  {
-   "title": "CISA Urges Immediate Patching of Java4Shell Flaw That Could Allow Remote Code Execution",
-   "link": "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html",
-   "source": "The Hacker News",
-   "date": "2026-11-18T08:24:23+00:00"
-  },
-  {
-   "title": "British Scattered Spider hacker sentenced to 6 years in prison",
-   "link": "https://www.bleepingcomputer.com/news/security/british-scattered-spider-hacker-sentenced-to-6-years-in-prison/",
-   "source": "BleepingComputer",
-   "date": "2026-11-18T08:24:18+00:00"
-  },
-  {
-   "title": "Java4Shell Vulnerability Puts Enterprise Applications at Risk of Takeover",
-   "link": "https://www.securityweek.com/java4shell-vulnerability-puts-many-enterprise-applications-at-risk-of-takeover/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T07:43:34+00:00"
-  },
-  {
-   "title": "Java4Shell Vulnerability Puts Many Enterprise Applications at Risk of Takeover",
-   "link": "https://www.securityweek.com/java4shell-vulnerability-puts-many-enterprise-applications-at-risk-of-takeover/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T07:43:34+00:00"
-  },
-  {
-   "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
-   "link": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
-   "source": "The Hacker News",
-   "date": "2026-11-18T06:45:26+00:00"
-  },
-  {
-   "title": "Russian COLD RELIC Hackers Use Stolen Google Workspace Data to Breach Second U.S. Organization",
-   "link": "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html",
-   "source": "The Hacker News",
-   "date": "2026-11-18T05:58:04+00:00"
-  },
-  {
-   "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-   "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-   "source": "Krebs on Security",
-   "date": "2026-11-18T02:52:04+00:00"
-  },
-  {
-   "title": "Classified Communications Network at the National Security Agency Goes Down, Defense Official Says",
-   "link": "https://www.securityweek.com/classified-communications-network-at-the-national-security-agency-goes-down-defense-official-says/",
-   "source": "SecurityWeek",
-   "date": "2026-11-18T02:15:07+00:00"
-  },
-  {
-   "title": "Critical Java4Shell flaw allows RCE attacks on major Java applications",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/",
-   "source": "BleepingComputer",
-   "date": "2026-11-17T23:04:21+00:00"
-  },
-  {
-   "title": "Optimizely Malware Attacks Highlight Third-Party Vendor Risks",
-   "link": "https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks",
-   "source": "Dark Reading",
-   "date": "2026-11-17T22:34:22+00:00"
-  },
-  {
-   "title": "Cloud keys leaked in Docker Hub images are stolen within seconds",
-   "link": "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/",
-   "source": "BleepingComputer",
-   "date": "2026-11-17T21:27:17+00:00"
-  },
-  {
-   "title": "'TheMailer' Phishing Kit Puts AI in the Driver's Seat",
-   "link": "https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat",
-   "source": "Dark Reading",
-   "date": "2026-11-17T20:58:13+00:00"
-  },
-  {
-   "title": "Japan takes Fugaku supercomputer offlline after cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/",
-   "source": "BleepingComputer",
-   "date": "2026-11-17T20:51:21+00:00"
-  },
-  {
-   "title": "Researchers Claim Two RCE Exploits That Bypass Telegram\u2019s New Android Defenses",
-   "link": "https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html",
-   "source": "The Hacker News",
-   "date": "2026-11-17T19:34:20+00:00"
   }
  ]
 }
