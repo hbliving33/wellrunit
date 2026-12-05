@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05T01:50:07.713481+00:00",
+ "updated": "2026-12-05T10:46:14.660120+00:00",
  "items": [
+  {
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T05:55:22+00:00"
+  },
+  {
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T05:51:09+00:00"
+  },
   {
    "title": "G.SKILL website hacked to distribute malware in software downloads",
    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -2082,18 +2094,6 @@
    "link": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
    "source": "The Hacker News",
    "date": "2026-11-21T11:03:17+00:00"
-  },
-  {
-   "title": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
-   "link": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
-   "source": "The Hacker News",
-   "date": "2026-11-21T08:49:20+00:00"
-  },
-  {
-   "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-   "source": "The Hacker News",
-   "date": "2026-11-21T08:49:13+00:00"
   }
  ]
 }

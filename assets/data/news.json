@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05T01:50:07.713481+00:00",
+ "updated": "2026-12-05T10:46:14.660120+00:00",
  "items": [
+  {
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T05:55:22+00:00"
+  },
+  {
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T05:51:09+00:00"
+  },
   {
    "title": "G.SKILL website hacked to distribute malware in software downloads",
    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -242,18 +254,6 @@
    "date": "2026-12-03T17:45:35+00:00"
   },
   {
-   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-   "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T17:43:10+00:00"
-  },
-  {
-   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-   "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T17:24:41+00:00"
-  },
-  {
    "title": "What\u2019s new in Microsoft Security: December 2026",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
    "source": "Microsoft Security Blog",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,25 +378,25 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "salesforce": {
   "status": "1 open incident",
@@ -404,36 +404,36 @@
   "notes": [
    "Affects 15 instances: ISR4S, ISR12, NA247, USA348, USA414, USA592"
   ],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "zoom": {
   "status": "Service Under Maintenance",
   "link": "https://status.zoom.us/",
   "notes": [
-   "Maintenance: Zoom Phone India Maintenance (Mumbai) : December 04, 2026",
-   "Maintenance: Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)"
+   "Maintenance: Network Maintenance in SJC Data Center: December 04, 2026",
+   "Maintenance: Zoom Phone India Maintenance (Mumbai) : December 04, 2026"
   ],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "netsuite": {
   "status": "Available",
   "link": "https://status.netsuite.com/",
   "notes": [
-   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NjcyNTk2ODA4ODA4fQo="
+   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6Njc3NTkyNjA1MDQ5fQo="
   ],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -441,43 +441,43 @@
   "notes": [
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "openai": {
   "status": "Partial System Degradation",
@@ -486,21 +486,21 @@
    "Elevated error rates in the Agents API",
    "Intermittent errors starting and resuming Codex Cloud tasks"
   ],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [
-   "Slack integrations unavailable",
-   "Third-party Computer connectors unavailable"
+   "Third-party Computer connectors unavailable",
+   "Slack integrations unavailable"
   ],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-05T01:50:07.713481+00:00"
+  "checked": "2026-12-05T10:46:14.660120+00:00"
  }
 }
