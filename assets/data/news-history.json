@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-05T10:46:14.660120+00:00",
+ "updated": "2026-12-05T19:17:24.197818+00:00",
  "items": [
+  {
+   "title": "British Spy Chief Warns of AI\u2019s \u2018Catastrophic Risks\u2019 and Cyber Disruption Ahead",
+   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "source": "SecurityWeek",
+   "date": "2026-12-05T18:48:22+00:00"
+  },
+  {
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T18:12:30+00:00"
+  },
+  {
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T17:28:53+00:00"
+  },
+  {
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05T15:05:15+00:00"
+  },
+  {
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05T14:10:19+00:00"
+  },
+  {
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T11:17:01+00:00"
+  },
+  {
+   "title": "The State of Cybersecurity in the Age of AI",
+   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T11:16:48+00:00"
+  },
+  {
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T11:04:59+00:00"
+  },
   {
    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
    "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
@@ -30,6 +78,18 @@
    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
    "source": "BleepingComputer",
    "date": "2026-12-04T19:18:19+00:00"
+  },
+  {
+   "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+   "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "source": "Dark Reading",
+   "date": "2026-12-04T18:59:17+00:00"
+  },
+  {
+   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "source": "Dark Reading",
+   "date": "2026-12-04T18:15:04+00:00"
   },
   {
    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
@@ -144,12 +204,6 @@
    "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
    "source": "SecurityWeek",
    "date": "2026-12-04T10:42:06+00:00"
-  },
-  {
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T09:56:39+00:00"
   },
   {
    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
@@ -2046,54 +2100,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
    "source": "BleepingComputer",
    "date": "2026-11-21T22:59:58+00:00"
-  },
-  {
-   "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-   "source": "BleepingComputer",
-   "date": "2026-11-21T18:01:58+00:00"
-  },
-  {
-   "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-   "link": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-   "source": "BleepingComputer",
-   "date": "2026-11-21T15:17:27+00:00"
-  },
-  {
-   "title": "FBI reportedly hacked again, this time targeting nationwide police database",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-   "source": "BleepingComputer",
-   "date": "2026-11-21T14:26:04+00:00"
-  },
-  {
-   "title": "President Trump Taps Kirsten Davies as National Cyber Director",
-   "link": "https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director/",
-   "source": "SecurityWeek",
-   "date": "2026-11-21T13:00:00+00:00"
-  },
-  {
-   "title": "Amazon: China-Linked Hackers\u2019 AI Agents Exploited Medical Software Zero-Day",
-   "link": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-   "source": "SecurityWeek",
-   "date": "2026-11-21T12:08:50+00:00"
-  },
-  {
-   "title": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
-   "link": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
-   "source": "The Hacker News",
-   "date": "2026-11-21T11:53:07+00:00"
-  },
-  {
-   "title": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
-   "link": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-   "source": "The Hacker News",
-   "date": "2026-11-21T11:05:53+00:00"
-  },
-  {
-   "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-   "link": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-   "source": "The Hacker News",
-   "date": "2026-11-21T11:03:17+00:00"
   }
  ]
 }

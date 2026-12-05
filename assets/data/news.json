@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-05T10:46:14.660120+00:00",
+ "updated": "2026-12-05T19:17:24.197818+00:00",
  "items": [
+  {
+   "title": "British Spy Chief Warns of AI\u2019s \u2018Catastrophic Risks\u2019 and Cyber Disruption Ahead",
+   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "source": "SecurityWeek",
+   "date": "2026-12-05T18:48:22+00:00"
+  },
+  {
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T18:12:30+00:00"
+  },
+  {
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T17:28:53+00:00"
+  },
+  {
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05T15:05:15+00:00"
+  },
+  {
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05T14:10:19+00:00"
+  },
+  {
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T11:17:01+00:00"
+  },
+  {
+   "title": "The State of Cybersecurity in the Age of AI",
+   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T11:16:48+00:00"
+  },
+  {
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T11:04:59+00:00"
+  },
   {
    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
    "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
@@ -30,6 +78,18 @@
    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
    "source": "BleepingComputer",
    "date": "2026-12-04T19:18:19+00:00"
+  },
+  {
+   "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+   "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "source": "Dark Reading",
+   "date": "2026-12-04T18:59:17+00:00"
+  },
+  {
+   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "source": "Dark Reading",
+   "date": "2026-12-04T18:15:04+00:00"
   },
   {
    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
@@ -146,12 +206,6 @@
    "date": "2026-12-04T10:42:06+00:00"
   },
   {
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T09:56:39+00:00"
-  },
-  {
    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
    "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
    "source": "BleepingComputer",
@@ -188,24 +242,6 @@
    "date": "2026-12-04T07:26:58+00:00"
   },
   {
-   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T07:08:57+00:00"
-  },
-  {
-   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T04:19:14+00:00"
-  },
-  {
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T01:08:48+00:00"
-  },
-  {
    "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
    "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
    "source": "Dark Reading",
@@ -216,12 +252,6 @@
    "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
    "source": "Dark Reading",
    "date": "2026-12-03T22:27:31+00:00"
-  },
-  {
-   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T22:14:03+00:00"
   },
   {
    "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
@@ -242,18 +272,6 @@
    "date": "2026-12-03T20:50:06+00:00"
   },
   {
-   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T18:23:43+00:00"
-  },
-  {
-   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T17:45:35+00:00"
-  },
-  {
    "title": "What\u2019s new in Microsoft Security: December 2026",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
    "source": "Microsoft Security Blog",
@@ -264,12 +282,6 @@
    "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
    "source": "SecurityWeek",
    "date": "2026-12-03T16:51:28+00:00"
-  },
-  {
-   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-   "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-   "source": "SecurityWeek",
-   "date": "2026-12-03T16:04:12+00:00"
   },
   {
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -288,18 +300,6 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-03T02:34:26+00:00"
-  },
-  {
-   "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-   "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-   "source": "Dark Reading",
-   "date": "2026-12-02T21:57:23+00:00"
-  },
-  {
-   "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-   "source": "Dark Reading",
-   "date": "2026-12-02T20:53:15+00:00"
   },
   {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,25 +378,25 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "salesforce": {
   "status": "1 open incident",
@@ -404,28 +404,28 @@
   "notes": [
    "Affects 15 instances: ISR4S, ISR12, NA247, USA348, USA414, USA592"
   ],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "zoom": {
   "status": "Service Under Maintenance",
   "link": "https://status.zoom.us/",
   "notes": [
-   "Maintenance: Network Maintenance in SJC Data Center: December 04, 2026",
-   "Maintenance: Zoom Phone India Maintenance (Mumbai) : December 04, 2026"
+   "Maintenance: Zoom Phone India Maintenance (Mumbai) : December 04, 2026",
+   "Maintenance: Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -433,7 +433,7 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6Njc3NTkyNjA1MDQ5fQo="
   ],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -441,43 +441,43 @@
   "notes": [
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "openai": {
   "status": "Partial System Degradation",
@@ -486,7 +486,7 @@
    "Elevated error rates in the Agents API",
    "Intermittent errors starting and resuming Codex Cloud tasks"
   ],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "perplexity": {
   "status": "Available",
@@ -495,12 +495,12 @@
    "Third-party Computer connectors unavailable",
    "Slack integrations unavailable"
   ],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-05T10:46:14.660120+00:00"
+  "checked": "2026-12-05T19:17:24.197818+00:00"
  }
 }
