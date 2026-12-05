@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-04T19:07:50.784669+00:00",
+ "updated": "2026-12-05T01:50:07.713481+00:00",
  "items": [
+  {
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T21:56:42+00:00"
+  },
+  {
+   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "source": "Dark Reading",
+   "date": "2026-12-04T20:39:25+00:00"
+  },
+  {
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T19:18:19+00:00"
+  },
   {
    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
    "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
@@ -66,6 +84,12 @@
    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
    "source": "The Hacker News",
    "date": "2026-12-04T12:02:04+00:00"
+  },
+  {
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-04T12:00:00+00:00"
   },
   {
    "title": "DoorDash User Information Compromised in AI-Assisted Attack",
@@ -1154,12 +1178,6 @@
    "date": "2026-11-27T14:00:00+00:00"
   },
   {
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-11-27T12:00:00+00:00"
-  },
-  {
    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
    "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
    "source": "The Hacker News",
@@ -2076,30 +2094,6 @@
    "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
    "source": "The Hacker News",
    "date": "2026-11-21T08:49:13+00:00"
-  },
-  {
-   "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
-   "link": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
-   "source": "Dark Reading",
-   "date": "2026-11-21T01:31:23+00:00"
-  },
-  {
-   "title": "CTO of \u2018RansomwareHelp\u2019 Indicted for Wire Fraud",
-   "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-   "source": "Krebs on Security",
-   "date": "2026-11-21T00:36:39+00:00"
-  },
-  {
-   "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
-   "source": "Dark Reading",
-   "date": "2026-11-20T21:03:27+00:00"
-  },
-  {
-   "title": "Nok et norsk energiselskap har blitt utsatt for et datainnbrudd p\u00e5 to dager",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian",
-   "source": "Dark Reading",
-   "date": "2026-11-20T20:43:45+00:00"
   }
  ]
 }

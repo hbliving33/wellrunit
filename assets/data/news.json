@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-04T19:07:50.784669+00:00",
+ "updated": "2026-12-05T01:50:07.713481+00:00",
  "items": [
+  {
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T21:56:42+00:00"
+  },
+  {
+   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "source": "Dark Reading",
+   "date": "2026-12-04T20:39:25+00:00"
+  },
+  {
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T19:18:19+00:00"
+  },
   {
    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
    "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
@@ -66,6 +84,12 @@
    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
    "source": "The Hacker News",
    "date": "2026-12-04T12:02:04+00:00"
+  },
+  {
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-04T12:00:00+00:00"
   },
   {
    "title": "DoorDash User Information Compromised in AI-Assisted Attack",
@@ -194,22 +218,10 @@
    "date": "2026-12-03T21:47:22+00:00"
   },
   {
-   "title": "American Bar Association battles AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T21:39:06+00:00"
-  },
-  {
    "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
    "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
    "source": "Dark Reading",
    "date": "2026-12-03T21:23:04+00:00"
-  },
-  {
-   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T21:04:26+00:00"
   },
   {
    "title": "What We Missed: 1Password Breached Via GitHub Account",
@@ -296,12 +308,6 @@
    "date": "2026-12-02T15:17:48+00:00"
   },
   {
-   "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-   "source": "Dark Reading",
-   "date": "2026-12-02T14:46:10+00:00"
-  },
-  {
    "title": "Defense Critical Infrastructure Community Coordination Guide",
    "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
    "source": "CISA",
@@ -350,12 +356,6 @@
    "date": "2026-11-30T12:00:00+00:00"
   },
   {
-   "title": "Defending against ARTEX with Microsoft Perception",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-11-29T18:15:41+00:00"
-  },
-  {
    "title": "CTO of \u2018RansomwareHelp\u2019 Indicted for Wire Fraud",
    "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
    "source": "Krebs on Security",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,46 +378,45 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "salesforce": {
-  "status": "2 open incidents",
+  "status": "1 open incident",
   "link": "https://status.salesforce.com/",
   "notes": [
-   "Affects 8 instances: ANYPOINTMANAGEMENTCENTER-AU, ANYPOINTMANAGEMENTCENTER-BR, ANYPOINTMANAGEMENTCENTER-CA, ANYPOINTMANAGEMENTCENTER-EU, ANYPOINTMANAGEMENTCENTER-IN, ANYPOINTMANAGEMENTCENTER-JP",
    "Affects 15 instances: ISR4S, ISR12, NA247, USA348, USA414, USA592"
   ],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "zoom": {
   "status": "Service Under Maintenance",
@@ -426,7 +425,7 @@
    "Maintenance: Zoom Phone India Maintenance (Mumbai) : December 04, 2026",
    "Maintenance: Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -434,72 +433,74 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NjcyNTk2ODA4ODA4fQo="
   ],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
-   "Elevated R2 latency for North America region",
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "openai": {
-  "status": "Available",
+  "status": "Partial System Degradation",
   "link": "https://status.openai.com/",
-  "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "notes": [
+   "Elevated error rates in the Agents API",
+   "Intermittent errors starting and resuming Codex Cloud tasks"
+  ],
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [
-   "Third-party Computer connectors unavailable",
-   "Slack integrations unavailable"
+   "Slack integrations unavailable",
+   "Third-party Computer connectors unavailable"
   ],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-04T19:07:50.784669+00:00"
+  "checked": "2026-12-05T01:50:07.713481+00:00"
  }
 }
