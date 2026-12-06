@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:42:45.492348+00:00",
+ "updated": "2026-12-06T10:26:43.564644+00:00",
  "items": [
   {
    "title": "Mixpanel discloses new security breach impacting customers",
@@ -2088,18 +2088,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
    "source": "BleepingComputer",
    "date": "2026-11-22T15:15:25+00:00"
-  },
-  {
-   "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-   "link": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-   "source": "The Hacker News",
-   "date": "2026-11-22T05:06:55+00:00"
-  },
-  {
-   "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-   "link": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-   "source": "The Hacker News",
-   "date": "2026-11-22T05:03:41+00:00"
   }
  ]
 }
