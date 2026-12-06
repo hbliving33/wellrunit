@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05T19:17:24.197818+00:00",
+ "updated": "2026-12-06T01:42:45.492348+00:00",
  "items": [
+  {
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05T20:33:30+00:00"
+  },
+  {
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05T19:29:11+00:00"
+  },
   {
    "title": "British Spy Chief Warns of AI\u2019s \u2018Catastrophic Risks\u2019 and Cyber Disruption Ahead",
    "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
@@ -2088,18 +2100,6 @@
    "link": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
    "source": "The Hacker News",
    "date": "2026-11-22T05:03:41+00:00"
-  },
-  {
-   "title": "FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says",
-   "link": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
-   "source": "SecurityWeek",
-   "date": "2026-11-22T00:53:02+00:00"
-  },
-  {
-   "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-   "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-   "source": "BleepingComputer",
-   "date": "2026-11-21T22:59:58+00:00"
   }
  ]
 }
