@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-07T01:53:09.483479+00:00",
+ "updated": "2026-12-07T11:37:27.375234+00:00",
  "items": [
+  {
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T11:18:27+00:00"
+  },
+  {
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T11:03:36+00:00"
+  },
+  {
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T10:49:47+00:00"
+  },
+  {
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T09:35:00+00:00"
+  },
+  {
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T09:34:17+00:00"
+  },
+  {
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T08:30:41+00:00"
+  },
+  {
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T08:28:10+00:00"
+  },
+  {
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T07:48:45+00:00"
+  },
+  {
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T06:16:21+00:00"
+  },
+  {
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T05:42:14+00:00"
+  },
   {
    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
    "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
@@ -104,22 +164,10 @@
    "date": "2026-12-05T05:51:09+00:00"
   },
   {
-   "title": "G.SKILL website hacked to distribute malware in software downloads",
-   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T21:56:42+00:00"
-  },
-  {
    "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
    "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
    "source": "Dark Reading",
    "date": "2026-12-04T20:39:25+00:00"
-  },
-  {
-   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T19:18:19+00:00"
   },
   {
    "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
@@ -132,12 +180,6 @@
    "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
    "source": "Dark Reading",
    "date": "2026-12-04T18:15:04+00:00"
-  },
-  {
-   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T18:09:49+00:00"
   },
   {
    "title": "November's Outages Are a Resilience Wake-up Call",
@@ -194,52 +236,16 @@
    "date": "2026-12-04T11:50:11+00:00"
   },
   {
-   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T11:36:14+00:00"
-  },
-  {
    "title": "Acquia Data Breach Puts Customer Credentials at Risk",
    "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
    "source": "SecurityWeek",
    "date": "2026-12-04T11:34:01+00:00"
   },
   {
-   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T11:01:47+00:00"
-  },
-  {
    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
    "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
    "source": "SecurityWeek",
    "date": "2026-12-04T10:51:24+00:00"
-  },
-  {
-   "title": "UK Advances Targeted Ransomware Payment Ban",
-   "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-   "source": "SecurityWeek",
-   "date": "2026-12-04T10:42:06+00:00"
-  },
-  {
-   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-   "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-   "source": "SecurityWeek",
-   "date": "2026-12-04T08:54:17+00:00"
-  },
-  {
-   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-   "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-04T08:02:45+00:00"
-  },
-  {
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T07:26:58+00:00"
   },
   {
    "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
@@ -276,12 +282,6 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-03T17:00:00+00:00"
-  },
-  {
-   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-   "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-   "source": "SecurityWeek",
-   "date": "2026-12-03T16:51:28+00:00"
   },
   {
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,25 +378,25 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "salesforce": {
   "status": "1 open incident",
@@ -404,19 +404,19 @@
   "notes": [
    "Affects 15 instances: ISR4S, ISR12, NA247, USA348, USA414, USA592"
   ],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "zoom": {
   "status": "Service Under Maintenance",
@@ -425,15 +425,15 @@
    "Maintenance: Zoom Phone India Maintenance (Mumbai) : December 04, 2026",
    "Maintenance: Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "netsuite": {
   "status": "Available",
   "link": "https://status.netsuite.com/",
   "notes": [
-   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NjgyMjk1MzIwMzEyfQo="
+   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6Njg1NzMxMTUxMzQwfQo="
   ],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -441,51 +441,52 @@
   "notes": [
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [
+   "Elevated errors with ChatGPT conversations",
    "Intermittent errors starting and resuming Codex Cloud tasks"
   ],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "perplexity": {
   "status": "Available",
@@ -493,12 +494,12 @@
   "notes": [
    "Third-party Computer connectors unavailable"
   ],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-07T01:53:09.483479+00:00"
+  "checked": "2026-12-07T11:37:27.375234+00:00"
  }
 }
