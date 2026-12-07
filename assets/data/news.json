@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06T19:17:28.657253+00:00",
+ "updated": "2026-12-07T01:53:09.483479+00:00",
  "items": [
+  {
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-06T21:27:55+00:00"
+  },
+  {
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-06T21:01:30+00:00"
+  },
   {
    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
    "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
@@ -146,22 +158,10 @@
    "date": "2026-12-04T15:13:53+00:00"
   },
   {
-   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T15:00:10+00:00"
-  },
-  {
    "title": "Who's Responsible for the AI Agents Running in Your Network?",
    "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
    "source": "Dark Reading",
    "date": "2026-12-04T15:00:00+00:00"
-  },
-  {
-   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T14:15:23+00:00"
   },
   {
    "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,25 +378,25 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "salesforce": {
   "status": "1 open incident",
@@ -404,19 +404,19 @@
   "notes": [
    "Affects 15 instances: ISR4S, ISR12, NA247, USA348, USA414, USA592"
   ],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "zoom": {
   "status": "Service Under Maintenance",
@@ -425,7 +425,7 @@
    "Maintenance: Zoom Phone India Maintenance (Mumbai) : December 04, 2026",
    "Maintenance: Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -433,52 +433,51 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NjgyMjk1MzIwMzEyfQo="
   ],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
-   "Elevated R2 errors in Tel Aviv region",
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "openai": {
   "status": "Available",
@@ -486,7 +485,7 @@
   "notes": [
    "Intermittent errors starting and resuming Codex Cloud tasks"
   ],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "perplexity": {
   "status": "Available",
@@ -494,12 +493,12 @@
   "notes": [
    "Third-party Computer connectors unavailable"
   ],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-06T19:17:28.657253+00:00"
+  "checked": "2026-12-07T01:53:09.483479+00:00"
  }
 }
