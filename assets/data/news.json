@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-07T11:37:27.375234+00:00",
+ "updated": "2026-12-08T02:04:11.764473+00:00",
  "items": [
+  {
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T01:25:53+00:00"
+  },
+  {
+   "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+   "source": "Dark Reading",
+   "date": "2026-12-07T22:53:21+00:00"
+  },
+  {
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T22:32:02+00:00"
+  },
+  {
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T22:15:18+00:00"
+  },
+  {
+   "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+   "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+   "source": "Dark Reading",
+   "date": "2026-12-07T21:35:47+00:00"
+  },
+  {
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T20:30:40+00:00"
+  },
+  {
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T18:25:28+00:00"
+  },
+  {
+   "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+   "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+   "source": "Dark Reading",
+   "date": "2026-12-07T18:20:28+00:00"
+  },
+  {
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T17:50:04+00:00"
+  },
+  {
+   "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T16:12:42+00:00"
+  },
+  {
+   "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+   "source": "Dark Reading",
+   "date": "2026-12-07T15:55:18+00:00"
+  },
+  {
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T15:00:10+00:00"
+  },
+  {
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T14:51:42+00:00"
+  },
+  {
+   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T14:26:42+00:00"
+  },
+  {
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
+   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T13:44:30+00:00"
+  },
+  {
+   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+   "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T13:25:47+00:00"
+  },
+  {
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T12:56:26+00:00"
+  },
+  {
+   "title": "US Power Giant NRG Reveals Customer Data Theft",
+   "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T12:49:10+00:00"
+  },
+  {
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T12:21:42+00:00"
+  },
+  {
+   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+   "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T12:00:38+00:00"
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "CISA",
+   "date": "2026-12-07T12:00:00+00:00"
+  },
+  {
+   "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T11:39:40+00:00"
+  },
   {
    "title": "NRG Energy discloses data breach exposing customer information",
    "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
@@ -26,8 +158,8 @@
    "date": "2026-12-07T09:35:00+00:00"
   },
   {
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
    "source": "BleepingComputer",
    "date": "2026-12-07T09:34:17+00:00"
   },
@@ -68,42 +200,6 @@
    "date": "2026-12-06T21:27:55+00:00"
   },
   {
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T21:01:30+00:00"
-  },
-  {
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T18:36:49+00:00"
-  },
-  {
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T17:23:14+00:00"
-  },
-  {
-   "title": "Monash IVF data breach exposes fertility, patient data",
-   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T15:13:25+00:00"
-  },
-  {
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-05T20:33:30+00:00"
-  },
-  {
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "source": "BleepingComputer",
-   "date": "2026-12-05T19:29:11+00:00"
-  },
-  {
    "title": "British Spy Chief Warns of AI\u2019s \u2018Catastrophic Risks\u2019 and Cyber Disruption Ahead",
    "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
    "source": "SecurityWeek",
@@ -122,18 +218,6 @@
    "date": "2026-12-05T17:28:53+00:00"
   },
   {
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "source": "BleepingComputer",
-   "date": "2026-12-05T15:05:15+00:00"
-  },
-  {
-   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "source": "BleepingComputer",
-   "date": "2026-12-05T14:10:19+00:00"
-  },
-  {
    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
    "source": "The Hacker News",
@@ -146,25 +230,7 @@
    "date": "2026-12-05T11:16:48+00:00"
   },
   {
-   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T11:04:59+00:00"
-  },
-  {
-   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T05:55:22+00:00"
-  },
-  {
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T05:51:09+00:00"
-  },
-  {
-   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
    "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
    "source": "Dark Reading",
    "date": "2026-12-04T20:39:25+00:00"
@@ -188,12 +254,6 @@
    "date": "2026-12-04T16:25:19+00:00"
   },
   {
-   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T16:16:11+00:00"
-  },
-  {
    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
    "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
    "source": "SecurityWeek",
@@ -212,40 +272,10 @@
    "date": "2026-12-04T14:14:58+00:00"
   },
   {
-   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-   "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-   "source": "SecurityWeek",
-   "date": "2026-12-04T13:18:36+00:00"
-  },
-  {
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T12:02:04+00:00"
-  },
-  {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
    "date": "2026-12-04T12:00:00+00:00"
-  },
-  {
-   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-   "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-   "source": "SecurityWeek",
-   "date": "2026-12-04T11:50:11+00:00"
-  },
-  {
-   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-   "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-   "source": "SecurityWeek",
-   "date": "2026-12-04T11:34:01+00:00"
-  },
-  {
-   "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-   "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-   "source": "SecurityWeek",
-   "date": "2026-12-04T10:51:24+00:00"
   },
   {
    "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
@@ -260,40 +290,10 @@
    "date": "2026-12-03T22:27:31+00:00"
   },
   {
-   "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-   "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-   "source": "Dark Reading",
-   "date": "2026-12-03T21:47:22+00:00"
-  },
-  {
-   "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-   "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-   "source": "Dark Reading",
-   "date": "2026-12-03T21:23:04+00:00"
-  },
-  {
-   "title": "What We Missed: 1Password Breached Via GitHub Account",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-   "source": "Dark Reading",
-   "date": "2026-12-03T20:50:06+00:00"
-  },
-  {
    "title": "What\u2019s new in Microsoft Security: December 2026",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-03T17:00:00+00:00"
-  },
-  {
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "source": "CISA",
-   "date": "2026-12-03T12:00:00+00:00"
-  },
-  {
-   "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-   "source": "Dark Reading",
-   "date": "2026-12-03T09:00:00+00:00"
   },
   {
    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,25 +378,27 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "google": {
-  "status": "Available",
+  "status": "1 open incident",
   "link": "https://www.google.com/appsstatus/dashboard/",
-  "notes": [],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "notes": [
+   "**Title** ChromeOS customers are experiencing issues installing version-pinned apps and extensions. **Description** We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04 11:16 PST. Our engineering te..."
+  ],
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "salesforce": {
   "status": "1 open incident",
@@ -404,28 +406,27 @@
   "notes": [
    "Affects 15 instances: ISR4S, ISR12, NA247, USA348, USA414, USA592"
   ],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "zoom": {
-  "status": "Service Under Maintenance",
+  "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [
-   "Maintenance: Zoom Phone India Maintenance (Mumbai) : December 04, 2026",
    "Maintenance: Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -433,7 +434,7 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6Njg1NzMxMTUxMzQwfQo="
   ],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -441,52 +442,49 @@
   "notes": [
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
-  "notes": [
-   "Elevated errors with ChatGPT conversations",
-   "Intermittent errors starting and resuming Codex Cloud tasks"
-  ],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "notes": [],
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "perplexity": {
   "status": "Available",
@@ -494,12 +492,12 @@
   "notes": [
    "Third-party Computer connectors unavailable"
   ],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-07T11:37:27.375234+00:00"
+  "checked": "2026-12-08T02:04:11.764473+00:00"
  }
 }
