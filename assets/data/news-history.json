@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-09T00:10:41.312313+00:00",
+ "updated": "2026-12-09T11:29:39.445969+00:00",
  "items": [
+  {
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09T11:00:00+00:00"
+  },
+  {
+   "title": "Cyberattacks Hit Several Munich Re Group Companies",
+   "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+   "source": "SecurityWeek",
+   "date": "2026-12-09T10:54:02+00:00"
+  },
+  {
+   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09T10:50:25+00:00"
+  },
+  {
+   "title": "Microsoft fixes boot issues caused by recent Windows updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09T09:44:22+00:00"
+  },
+  {
+   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+   "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+   "source": "SecurityWeek",
+   "date": "2026-12-09T09:11:10+00:00"
+  },
+  {
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09T09:00:37+00:00"
+  },
+  {
+   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+   "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09T08:25:38+00:00"
+  },
+  {
+   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T07:04:21+00:00"
+  },
+  {
+   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T06:42:54+00:00"
+  },
+  {
+   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T06:22:36+00:00"
+  },
+  {
+   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T06:22:09+00:00"
+  },
+  {
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T04:52:38+00:00"
+  },
+  {
+   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+   "source": "Dark Reading",
+   "date": "2026-12-09T02:00:00+00:00"
+  },
+  {
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "source": "Krebs on Security",
+   "date": "2026-12-09T00:42:14+00:00"
+  },
   {
    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
    "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
@@ -2094,90 +2178,6 @@
    "link": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
    "source": "The Hacker News",
    "date": "2026-11-25T11:51:48+00:00"
-  },
-  {
-   "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-   "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-   "source": "The Hacker News",
-   "date": "2026-11-25T11:23:26+00:00"
-  },
-  {
-   "title": "Microsoft fixes Microsoft 365 bug blocking access to Office apps",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/",
-   "source": "BleepingComputer",
-   "date": "2026-11-25T11:16:32+00:00"
-  },
-  {
-   "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-   "link": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-   "source": "The Hacker News",
-   "date": "2026-11-25T10:43:07+00:00"
-  },
-  {
-   "title": "Plagiarism Checker Turnitin Investigating Cyberattack",
-   "link": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/",
-   "source": "SecurityWeek",
-   "date": "2026-11-25T10:40:07+00:00"
-  },
-  {
-   "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-   "source": "BleepingComputer",
-   "date": "2026-11-25T10:10:20+00:00"
-  },
-  {
-   "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-   "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-   "source": "The Hacker News",
-   "date": "2026-11-25T09:06:59+00:00"
-  },
-  {
-   "title": "Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library",
-   "link": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/",
-   "source": "SecurityWeek",
-   "date": "2026-11-25T09:05:13+00:00"
-  },
-  {
-   "title": "Microsoft confirms authentication issues after November updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-11-25T09:02:57+00:00"
-  },
-  {
-   "title": "Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls",
-   "link": "https://www.securityweek.com/palo-alto-networks-patches-fragnesia-flaw-used-to-root-firewalls/",
-   "source": "SecurityWeek",
-   "date": "2026-11-25T08:12:24+00:00"
-  },
-  {
-   "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
-   "link": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-11-25T08:01:06+00:00"
-  },
-  {
-   "title": "Hackers reportedly breached CIA intelligence analysis system",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
-   "source": "BleepingComputer",
-   "date": "2026-11-25T07:45:03+00:00"
-  },
-  {
-   "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-   "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-   "source": "The Hacker News",
-   "date": "2026-11-25T06:50:19+00:00"
-  },
-  {
-   "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-   "link": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-   "source": "The Hacker News",
-   "date": "2026-11-25T06:37:06+00:00"
-  },
-  {
-   "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
-   "link": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-   "source": "The Hacker News",
-   "date": "2026-11-25T06:21:12+00:00"
   }
  ]
 }
