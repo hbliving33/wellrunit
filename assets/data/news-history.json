@@ -1,6 +1,216 @@
 {
- "updated": "2026-12-08T13:17:04.287145+00:00",
+ "updated": "2026-12-09T00:10:41.312313+00:00",
  "items": [
+  {
+   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T22:56:57+00:00"
+  },
+  {
+   "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+   "source": "Dark Reading",
+   "date": "2026-12-08T22:35:06+00:00"
+  },
+  {
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T22:26:09+00:00"
+  },
+  {
+   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T21:55:55+00:00"
+  },
+  {
+   "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+   "source": "Dark Reading",
+   "date": "2026-12-08T21:38:32+00:00"
+  },
+  {
+   "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+   "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+   "source": "Dark Reading",
+   "date": "2026-12-08T21:19:05+00:00"
+  },
+  {
+   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T20:55:48+00:00"
+  },
+  {
+   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T19:55:16+00:00"
+  },
+  {
+   "title": "Texas Workforce Commission down for days amid account hijack reports",
+   "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T19:34:56+00:00"
+  },
+  {
+   "title": "ClickFix campaign targets crypto users with AI coding agent",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-08T19:31:32+00:00"
+  },
+  {
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T19:03:53+00:00"
+  },
+  {
+   "title": "Microsoft\u2019s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+   "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+   "source": "SecurityWeek",
+   "date": "2026-12-08T18:58:50+00:00"
+  },
+  {
+   "title": "New macOS malware hides remote access behind virtual display",
+   "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T18:55:03+00:00"
+  },
+  {
+   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T18:41:02+00:00"
+  },
+  {
+   "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
+   "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+   "source": "Dark Reading",
+   "date": "2026-12-08T18:37:33+00:00"
+  },
+  {
+   "title": "Nestl\u00e9 investigates cyberattack claimed by two hacking groups",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T16:41:24+00:00"
+  },
+  {
+   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "source": "The Hacker News",
+   "date": "2026-12-08T16:41:03+00:00"
+  },
+  {
+   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+   "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+   "source": "SecurityWeek",
+   "date": "2026-12-08T16:29:40+00:00"
+  },
+  {
+   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+   "source": "SecurityWeek",
+   "date": "2026-12-08T16:00:00+00:00"
+  },
+  {
+   "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+   "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+   "source": "Dark Reading",
+   "date": "2026-12-08T15:35:21+00:00"
+  },
+  {
+   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+   "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+   "source": "SecurityWeek",
+   "date": "2026-12-08T15:02:56+00:00"
+  },
+  {
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T15:01:11+00:00"
+  },
+  {
+   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "source": "The Hacker News",
+   "date": "2026-12-08T13:31:48+00:00"
+  },
+  {
+   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+   "link": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-08T13:29:32+00:00"
+  },
+  {
+   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "source": "The Hacker News",
+   "date": "2026-12-08T12:50:20+00:00"
+  },
+  {
+   "title": "Siemens Mendix OIDC Provider",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+   "source": "CISA",
+   "date": "2026-12-08T12:00:00+00:00"
+  },
+  {
+   "title": "CISA Malcolm",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+   "source": "CISA",
+   "date": "2026-12-08T12:00:00+00:00"
+  },
+  {
+   "title": "Hitachi Energy RTU500 series CMU",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+   "source": "CISA",
+   "date": "2026-12-08T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens Desigo CC, Siveillance Control",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+   "source": "CISA",
+   "date": "2026-12-08T12:00:00+00:00"
+  },
+  {
+   "title": "CEFALY Connected",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+   "source": "CISA",
+   "date": "2026-12-08T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens Industrial Edge Management Pro/Virtual",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+   "source": "CISA",
+   "date": "2026-12-08T12:00:00+00:00"
+  },
+  {
+   "title": "Schneider Electric Oracle Java SE and OpenJDK",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+   "source": "CISA",
+   "date": "2026-12-08T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens Mendix Runtime",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+   "source": "CISA",
+   "date": "2026-12-08T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens Industrial Edge",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+   "source": "CISA",
+   "date": "2026-12-08T12:00:00+00:00"
+  },
+  {
+   "title": "South Africa\u2019s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+   "link": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-08T12:00:00+00:00"
+  },
   {
    "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
    "link": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
@@ -1968,144 +2178,6 @@
    "link": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
    "source": "The Hacker News",
    "date": "2026-11-25T06:21:12+00:00"
-  },
-  {
-   "title": "What Chasing the Holy Grail of Hacking Was Like",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
-   "source": "Dark Reading",
-   "date": "2026-11-24T23:30:19+00:00"
-  },
-  {
-   "title": "An Unclassified CIA System Was Breached in a Cyberattack, AP Source Says",
-   "link": "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/",
-   "source": "SecurityWeek",
-   "date": "2026-11-24T22:41:58+00:00"
-  },
-  {
-   "title": "Satellites Have a Ground-Level Cybersecurity Problem",
-   "link": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
-   "source": "Dark Reading",
-   "date": "2026-11-24T22:05:34+00:00"
-  },
-  {
-   "title": "Webworm APT Slithers Into Networks With Customized SoftEther VPN",
-   "link": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
-   "source": "Dark Reading",
-   "date": "2026-11-24T21:48:06+00:00"
-  },
-  {
-   "title": "Rackspace shuts down Spot cloud platform after security breach",
-   "link": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T21:37:30+00:00"
-  },
-  {
-   "title": "New Inception extortion gang launches large-scale vishing campaign",
-   "link": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T20:21:20+00:00"
-  },
-  {
-   "title": "Turnitin discloses cyberattack affecting customer-facing systems",
-   "link": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T18:59:52+00:00"
-  },
-  {
-   "title": "Radware discloses breach exposing customer cloud access keys",
-   "link": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T17:49:05+00:00"
-  },
-  {
-   "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
-   "link": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T16:54:07+00:00"
-  },
-  {
-   "title": "VMware Updates Patch Critical ESX, vCenter Vulnerabilities",
-   "link": "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/",
-   "source": "SecurityWeek",
-   "date": "2026-11-24T16:32:56+00:00"
-  },
-  {
-   "title": "ShinyHunters claims to return after FBI arrests, uses old PGP keys as proof",
-   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T16:30:19+00:00"
-  },
-  {
-   "title": "European Commission confirms data theft in EU Academy breach",
-   "link": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T16:22:44+00:00"
-  },
-  {
-   "title": "Hackers compromise Check Point Servers in 22 organizations",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T16:15:23+00:00"
-  },
-  {
-   "title": "How Southeastern University Got a Handle on Its Data",
-   "link": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
-   "source": "Dark Reading",
-   "date": "2026-11-24T15:46:46+00:00"
-  },
-  {
-   "title": "Police disrupt 57 illegal streaming services with 7.3 million visits",
-   "link": "https://www.bleepingcomputer.com/news/security/police-disrupt-57-illegal-streaming-services-with-73-million-visits/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T15:10:10+00:00"
-  },
-  {
-   "title": "From Vulnerability Noise to Resilience: Rethinking Security in the AI Era",
-   "link": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T15:01:11+00:00"
-  },
-  {
-   "title": "European Commission Uncovers Data Breach in Cyberattack Investigation",
-   "link": "https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/",
-   "source": "SecurityWeek",
-   "date": "2026-11-24T14:49:59+00:00"
-  },
-  {
-   "title": "Check Point Security Management Servers Hacked in AI-Assisted Campaign",
-   "link": "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/",
-   "source": "SecurityWeek",
-   "date": "2026-11-24T14:21:56+00:00"
-  },
-  {
-   "title": "McDonald's Japan data breach exposes customer location information",
-   "link": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T14:09:37+00:00"
-  },
-  {
-   "title": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-   "link": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T13:34:23+00:00"
-  },
-  {
-   "title": "Anthropic Expands Enterprise Safeguards for Detecting AI Misuse",
-   "link": "https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/",
-   "source": "SecurityWeek",
-   "date": "2026-11-24T13:30:23+00:00"
-  },
-  {
-   "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-   "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T13:28:26+00:00"
-  },
-  {
-   "title": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
-   "link": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T13:28:21+00:00"
   }
  ]
 }
