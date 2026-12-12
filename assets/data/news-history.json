@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-12T03:25:10.026446+00:00",
+ "updated": "2026-12-12T19:42:04.565004+00:00",
  "items": [
+  {
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12T17:50:56+00:00"
+  },
+  {
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12T15:16:54+00:00"
+  },
+  {
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12T14:10:19+00:00"
+  },
+  {
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T11:48:35+00:00"
+  },
+  {
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T10:53:27+00:00"
+  },
+  {
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T10:10:06+00:00"
+  },
+  {
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "source": "SecurityWeek",
+   "date": "2026-12-12T10:06:50+00:00"
+  },
+  {
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T09:44:28+00:00"
+  },
+  {
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-12T03:20:24+00:00"
+  },
   {
    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
@@ -2466,24 +2520,6 @@
    "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
    "source": "SecurityWeek",
    "date": "2026-11-29T08:30:58+00:00"
-  },
-  {
-   "title": "College Board confirms data breach after unauthorized password changes",
-   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "source": "BleepingComputer",
-   "date": "2026-11-28T17:45:59+00:00"
-  },
-  {
-   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-   "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-   "source": "BleepingComputer",
-   "date": "2026-11-28T15:32:49+00:00"
-  },
-  {
-   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-   "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-   "source": "The Hacker News",
-   "date": "2026-11-28T08:08:11+00:00"
   }
  ]
 }
