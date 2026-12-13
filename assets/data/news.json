@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-12T19:42:04.565004+00:00",
+ "updated": "2026-12-13T08:36:50.026126+00:00",
  "items": [
+  {
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "source": "The Hacker News",
+   "date": "2026-12-13T06:14:43+00:00"
+  },
   {
    "title": "EVE Online data breach exposes players' real-world identities",
    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -248,12 +254,6 @@
    "date": "2026-12-11T07:19:57+00:00"
   },
   {
-   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-   "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T07:06:30+00:00"
-  },
-  {
    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
    "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
    "source": "Dark Reading",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,19 +378,19 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "slack": {
   "status": "1 open incident",
@@ -398,7 +398,7 @@
   "notes": [
    "Hybrid Post-Quantum Encryption Updates"
   ],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "salesforce": {
   "status": "1 open incident",
@@ -406,35 +406,36 @@
   "notes": [
    "Affects 13 instances: ISR12, NA247, USA348, USA414, USA592, USA604"
   ],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "zoom": {
-  "status": "Available",
+  "status": "Service Under Maintenance",
   "link": "https://status.zoom.us/",
   "notes": [
+   "Maintenance: Network Maintenance in SJC Datacenter: December 12, 2026",
    "Maintenance: Zoom FileServer Release : December, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "netsuite": {
   "status": "Available",
   "link": "https://status.netsuite.com/",
   "notes": [
-   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzA1MTM4MDcwODIwfQo="
+   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzEzNzA1MDE4MzYzfQo="
   ],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -442,13 +443,13 @@
   "notes": [
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "box": {
   "status": "Service Under Maintenance",
@@ -456,37 +457,37 @@
   "notes": [
    "Maintenance: Box Forms Scheduled Maintence"
   ],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "perplexity": {
   "status": "Available",
@@ -494,12 +495,12 @@
   "notes": [
    "Third-party Computer connectors unavailable"
   ],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-12T19:42:04.565004+00:00"
+  "checked": "2026-12-13T08:36:50.026126+00:00"
  }
 }

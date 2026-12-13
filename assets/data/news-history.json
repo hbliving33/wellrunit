@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-12T19:42:04.565004+00:00",
+ "updated": "2026-12-13T08:36:50.026126+00:00",
  "items": [
+  {
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "source": "The Hacker News",
+   "date": "2026-12-13T06:14:43+00:00"
+  },
   {
    "title": "EVE Online data breach exposes players' real-world identities",
    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -2514,12 +2520,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
    "source": "BleepingComputer",
    "date": "2026-11-29T14:20:29+00:00"
-  },
-  {
-   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-   "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-   "source": "SecurityWeek",
-   "date": "2026-11-29T08:30:58+00:00"
   }
  ]
 }
