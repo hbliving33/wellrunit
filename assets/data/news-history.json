@@ -1,11 +1,215 @@
 {
- "updated": "2026-12-15T12:42:03.241631+00:00",
+ "updated": "2026-12-16T06:35:08.790229+00:00",
  "items": [
+  {
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source": "Krebs on Security",
+   "date": "2026-12-16T03:00:29+00:00"
+  },
+  {
+   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+   "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+   "source": "Dark Reading",
+   "date": "2026-12-15T22:27:20+00:00"
+  },
+  {
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "source": "Dark Reading",
+   "date": "2026-12-15T22:06:45+00:00"
+  },
+  {
+   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+   "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+   "source": "Dark Reading",
+   "date": "2026-12-15T21:06:58+00:00"
+  },
+  {
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T20:53:52+00:00"
+  },
+  {
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T20:00:03+00:00"
+  },
+  {
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-15T19:15:00+00:00"
+  },
+  {
+   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+   "source": "Dark Reading",
+   "date": "2026-12-15T17:46:26+00:00"
+  },
+  {
+   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+   "source": "SecurityWeek",
+   "date": "2026-12-15T17:26:33+00:00"
+  },
+  {
+   "title": "Aurascape Raises $55 Million in Series B Funding",
+   "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+   "source": "SecurityWeek",
+   "date": "2026-12-15T16:32:56+00:00"
+  },
+  {
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T16:22:43+00:00"
+  },
+  {
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T16:18:25+00:00"
+  },
+  {
+   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T16:10:25+00:00"
+  },
+  {
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T16:00:30+00:00"
+  },
+  {
+   "title": "Cloud security: Credentials can be rotated, but trust can't",
+   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T15:01:11+00:00"
+  },
+  {
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T14:27:17+00:00"
+  },
+  {
+   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores",
+   "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+   "source": "SecurityWeek",
+   "date": "2026-12-15T13:24:51+00:00"
+  },
+  {
+   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+   "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-15T13:19:29+00:00"
+  },
+  {
+   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+   "source": "Dark Reading",
+   "date": "2026-12-15T13:00:00+00:00"
+  },
+  {
+   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+   "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+   "source": "SecurityWeek",
+   "date": "2026-12-15T12:54:33+00:00"
+  },
+  {
+   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T12:40:00+00:00"
+  },
+  {
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T12:35:00+00:00"
+  },
   {
    "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
    "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
    "source": "SecurityWeek",
    "date": "2026-12-15T12:28:46+00:00"
+  },
+  {
+   "title": "Siemens Polarion",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens COMOS",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens WIBU CodeMeter Runtime",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Schneider Electric PowerLogic Engineering Suite",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Schneider Electric Google Brotli Decoder",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens SCALANCE LPE9403 and LPE9423",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens debsbom",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens Tecnomatix Plant Simulation",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
   },
   {
    "title": "Webinar Today: Testing and Verifying AI Agents",
@@ -2352,132 +2556,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
    "source": "Dark Reading",
    "date": "2026-12-02T07:00:00+00:00"
-  },
-  {
-   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "source": "The Hacker News",
-   "date": "2026-12-02T06:22:12+00:00"
-  },
-  {
-   "title": "Threat actors use AI-assisted framework to target Linux systems",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-01T22:34:57+00:00"
-  },
-  {
-   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T21:59:05+00:00"
-  },
-  {
-   "title": "Canada Spots AI Threats to Government Networks",
-   "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-   "source": "Dark Reading",
-   "date": "2026-12-01T21:33:10+00:00"
-  },
-  {
-   "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-   "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-   "source": "Dark Reading",
-   "date": "2026-12-01T21:09:18+00:00"
-  },
-  {
-   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T20:35:25+00:00"
-  },
-  {
-   "title": "UK probes suspected AI-powered cyberattack on pensions department",
-   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T19:59:41+00:00"
-  },
-  {
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T18:07:57+00:00"
-  },
-  {
-   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T17:50:15+00:00"
-  },
-  {
-   "title": "Microsoft named a Leader in the first-ever Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-01T17:00:00+00:00"
-  },
-  {
-   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-   "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T16:50:26+00:00"
-  },
-  {
-   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T16:31:45+00:00"
-  },
-  {
-   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T16:10:33+00:00"
-  },
-  {
-   "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
-   "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
-   "source": "Dark Reading",
-   "date": "2026-12-01T15:42:30+00:00"
-  },
-  {
-   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T15:40:23+00:00"
-  },
-  {
-   "title": "Why the Service Desk Must Rethink Identity Verification",
-   "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T15:01:11+00:00"
-  },
-  {
-   "title": "Japan's largest power company JERA hacked, operations unaffected",
-   "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T14:18:36+00:00"
-  },
-  {
-   "title": "easyDNS Data Breach Impacts Customer Information",
-   "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-   "source": "SecurityWeek",
-   "date": "2026-12-01T13:37:38+00:00"
-  },
-  {
-   "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-01T13:27:50+00:00"
-  },
-  {
-   "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
-   "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
-   "source": "SecurityWeek",
-   "date": "2026-12-01T13:17:08+00:00"
-  },
-  {
-   "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T13:08:08+00:00"
   }
  ]
 }

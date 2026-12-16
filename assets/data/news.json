@@ -1,11 +1,215 @@
 {
- "updated": "2026-12-15T12:42:03.241631+00:00",
+ "updated": "2026-12-16T06:35:08.790229+00:00",
  "items": [
+  {
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source": "Krebs on Security",
+   "date": "2026-12-16T03:00:29+00:00"
+  },
+  {
+   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+   "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+   "source": "Dark Reading",
+   "date": "2026-12-15T22:27:20+00:00"
+  },
+  {
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "source": "Dark Reading",
+   "date": "2026-12-15T22:06:45+00:00"
+  },
+  {
+   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+   "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+   "source": "Dark Reading",
+   "date": "2026-12-15T21:06:58+00:00"
+  },
+  {
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T20:53:52+00:00"
+  },
+  {
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T20:00:03+00:00"
+  },
+  {
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-15T19:15:00+00:00"
+  },
+  {
+   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+   "source": "Dark Reading",
+   "date": "2026-12-15T17:46:26+00:00"
+  },
+  {
+   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+   "source": "SecurityWeek",
+   "date": "2026-12-15T17:26:33+00:00"
+  },
+  {
+   "title": "Aurascape Raises $55 Million in Series B Funding",
+   "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+   "source": "SecurityWeek",
+   "date": "2026-12-15T16:32:56+00:00"
+  },
+  {
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T16:22:43+00:00"
+  },
+  {
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T16:18:25+00:00"
+  },
+  {
+   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T16:10:25+00:00"
+  },
+  {
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T16:00:30+00:00"
+  },
+  {
+   "title": "Cloud security: Credentials can be rotated, but trust can't",
+   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T15:01:11+00:00"
+  },
+  {
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T14:27:17+00:00"
+  },
+  {
+   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores",
+   "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+   "source": "SecurityWeek",
+   "date": "2026-12-15T13:24:51+00:00"
+  },
+  {
+   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+   "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-15T13:19:29+00:00"
+  },
+  {
+   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+   "source": "Dark Reading",
+   "date": "2026-12-15T13:00:00+00:00"
+  },
+  {
+   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+   "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+   "source": "SecurityWeek",
+   "date": "2026-12-15T12:54:33+00:00"
+  },
+  {
+   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T12:40:00+00:00"
+  },
+  {
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T12:35:00+00:00"
+  },
   {
    "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
    "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
    "source": "SecurityWeek",
    "date": "2026-12-15T12:28:46+00:00"
+  },
+  {
+   "title": "Siemens Polarion",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens COMOS",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens WIBU CodeMeter Runtime",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Schneider Electric PowerLogic Engineering Suite",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Schneider Electric Google Brotli Decoder",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens SCALANCE LPE9403 and LPE9423",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens debsbom",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Siemens Tecnomatix Plant Simulation",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "source": "CISA",
+   "date": "2026-12-15T12:00:00+00:00"
   },
   {
    "title": "Webinar Today: Testing and Verifying AI Agents",
@@ -104,12 +308,6 @@
    "date": "2026-12-14T20:49:59+00:00"
   },
   {
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14T19:32:22+00:00"
-  },
-  {
    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
    "source": "Microsoft Security Blog",
@@ -128,12 +326,6 @@
    "date": "2026-12-14T16:52:05+00:00"
   },
   {
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14T16:36:17+00:00"
-  },
-  {
    "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
    "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
    "source": "The Hacker News",
@@ -146,94 +338,10 @@
    "date": "2026-12-14T15:33:19+00:00"
   },
   {
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14T15:01:11+00:00"
-  },
-  {
-   "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-   "link": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-   "source": "SecurityWeek",
-   "date": "2026-12-14T14:27:10+00:00"
-  },
-  {
-   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
-   "link": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
-   "source": "SecurityWeek",
-   "date": "2026-12-14T14:20:20+00:00"
-  },
-  {
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14T14:04:56+00:00"
-  },
-  {
-   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
-   "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
-   "source": "SecurityWeek",
-   "date": "2026-12-14T13:30:05+00:00"
-  },
-  {
    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
    "source": "The Hacker News",
    "date": "2026-12-14T13:16:33+00:00"
-  },
-  {
-   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-   "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T13:16:08+00:00"
-  },
-  {
-   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14T12:53:26+00:00"
-  },
-  {
-   "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
-   "link": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-14T12:53:15+00:00"
-  },
-  {
-   "title": "MedCom Solutions Data Breach Affects 500,000 People",
-   "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
-   "source": "SecurityWeek",
-   "date": "2026-12-14T12:19:01+00:00"
-  },
-  {
-   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises\u2019 Cybersecurity Capabilities",
-   "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-   "source": "CISA",
-   "date": "2026-12-14T12:00:00+00:00"
-  },
-  {
-   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-   "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T11:40:03+00:00"
-  },
-  {
-   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-   "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T10:59:08+00:00"
-  },
-  {
-   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-   "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T10:03:00+00:00"
-  },
-  {
-   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-   "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T09:28:23+00:00"
   },
   {
    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
@@ -248,118 +356,10 @@
    "date": "2026-12-11T21:40:18+00:00"
   },
   {
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "source": "Dark Reading",
-   "date": "2026-12-11T21:13:30+00:00"
-  },
-  {
-   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-   "source": "Dark Reading",
-   "date": "2026-12-11T18:26:41+00:00"
-  },
-  {
-   "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
-   "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-   "source": "Dark Reading",
-   "date": "2026-12-11T18:24:17+00:00"
-  },
-  {
-   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-11T17:00:00+00:00"
-  },
-  {
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
    "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
    "source": "Krebs on Security",
    "date": "2026-12-11T13:07:34+00:00"
-  },
-  {
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "source": "CISA",
-   "date": "2026-12-11T12:00:00+00:00"
-  },
-  {
-   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-   "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-   "source": "Dark Reading",
-   "date": "2026-12-10T21:43:49+00:00"
-  },
-  {
-   "title": "Who Knew DNA Could Secure Data Storage?",
-   "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-   "source": "Dark Reading",
-   "date": "2026-12-10T20:38:29+00:00"
-  },
-  {
-   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-   "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-10T20:37:18+00:00"
-  },
-  {
-   "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-   "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-   "source": "Dark Reading",
-   "date": "2026-12-10T19:38:50+00:00"
-  },
-  {
-   "title": "Emperador Ransomware Attack Spills From One Company to Another",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
-   "source": "Dark Reading",
-   "date": "2026-12-10T16:33:02+00:00"
-  },
-  {
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-12-10T12:00:00+00:00"
-  },
-  {
-   "title": "Systerel S2OPC",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-   "source": "CISA",
-   "date": "2026-12-10T12:00:00+00:00"
-  },
-  {
-   "title": "Sunhillo Sureline",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-   "source": "CISA",
-   "date": "2026-12-10T12:00:00+00:00"
-  },
-  {
-   "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-   "source": "CISA",
-   "date": "2026-12-10T12:00:00+00:00"
-  },
-  {
-   "title": "Dynon SkyView HDX EFIS",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-   "source": "CISA",
-   "date": "2026-12-10T12:00:00+00:00"
-  },
-  {
-   "title": "Sungrow Logger1000A",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-   "source": "CISA",
-   "date": "2026-12-10T12:00:00+00:00"
-  },
-  {
-   "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-   "source": "CISA",
-   "date": "2026-12-10T12:00:00+00:00"
-  },
-  {
-   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-   "source": "Krebs on Security",
-   "date": "2026-12-09T00:42:14+00:00"
   }
  ],
  "errors": {},
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,19 +378,19 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "slack": {
   "status": "1 open incident",
@@ -398,110 +398,110 @@
   "notes": [
    "Hybrid Post-Quantum Encryption Updates"
   ],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "salesforce": {
-  "status": "2 open incidents",
+  "status": "1 open incident",
   "link": "https://status.salesforce.com/",
   "notes": [
-   "Affects 1 instance: ANYPOINTOBSERVABILITYSUITE-US",
    "Affects 13 instances: ISR12, NA247, USA348, USA414, USA592, USA604"
   ],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "zoom": {
-  "status": "Available",
+  "status": "Partially Degraded Service",
   "link": "https://status.zoom.us/",
   "notes": [
+   "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
    "Maintenance: Zoom FileServer Release : December, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "netsuite": {
-  "status": "Available",
+  "status": "Minor Service Outage",
   "link": "https://status.netsuite.com/",
   "notes": [
+   "NetSuite Service | EU Frankfurt",
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzIwNTc0OTA5MDk3fQo="
   ],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
    "Changes to Cloudflare Workers are not producing Event Subscription events",
-   "Maintenance: EWR (Newark) on 2026-12-15",
-   "Maintenance: FOR (Fortaleza) on 2026-12-14"
+   "Maintenance: FRA (Frankfurt) on 2026-12-16",
+   "Maintenance: AMS (Amsterdam) on 2026-12-16"
   ],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "openai": {
   "status": "Partial System Degradation",
   "link": "https://status.openai.com/",
   "notes": [
-   "Elevated errors with Responses API background mode",
-   "Delays opening and sharing files in ChatGPT"
+   "Some private plugin skills may not load in ChatGPT"
   ],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-15T12:42:03.241631+00:00"
+  "checked": "2026-12-16T06:35:08.790229+00:00"
  }
 }
