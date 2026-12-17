@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17T18:28:33.503400+00:00",
+ "updated": "2026-12-17T22:49:42.591608+00:00",
  "items": [
+  {
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "source": "Dark Reading",
+   "date": "2026-12-17T21:30:07+00:00"
+  },
+  {
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T20:19:23+00:00"
+  },
+  {
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T19:48:21+00:00"
+  },
+  {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T19:24:00+00:00"
+  },
+  {
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T18:55:47+00:00"
+  },
+  {
+   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+   "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+   "source": "SecurityWeek",
+   "date": "2026-12-17T18:35:51+00:00"
+  },
   {
    "title": "Germany sends Android device alerts to Keenadu malware victims",
    "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
@@ -118,6 +154,12 @@
   {
    "title": "Tenda Technology Co. HG15",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+   "source": "CISA",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
    "date": "2026-12-17T12:00:00+00:00"
   },
@@ -2516,12 +2558,6 @@
    "date": "2026-12-04T12:02:04+00:00"
   },
   {
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-12-04T12:00:00+00:00"
-  },
-  {
    "title": "DoorDash User Information Compromised in AI-Assisted Attack",
    "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
    "source": "SecurityWeek",
@@ -2622,54 +2658,6 @@
    "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
    "source": "Dark Reading",
    "date": "2026-12-03T22:51:31+00:00"
-  },
-  {
-   "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-   "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-   "source": "Dark Reading",
-   "date": "2026-12-03T22:27:31+00:00"
-  },
-  {
-   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T22:14:03+00:00"
-  },
-  {
-   "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-   "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-   "source": "Dark Reading",
-   "date": "2026-12-03T21:47:22+00:00"
-  },
-  {
-   "title": "American Bar Association battles AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T21:39:06+00:00"
-  },
-  {
-   "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-   "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-   "source": "Dark Reading",
-   "date": "2026-12-03T21:23:04+00:00"
-  },
-  {
-   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T21:04:26+00:00"
-  },
-  {
-   "title": "What We Missed: 1Password Breached Via GitHub Account",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-   "source": "Dark Reading",
-   "date": "2026-12-03T20:50:06+00:00"
-  },
-  {
-   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T19:21:39+00:00"
   }
  ]
 }
