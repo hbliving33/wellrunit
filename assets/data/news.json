@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-17T13:11:02.302339+00:00",
+ "updated": "2026-12-17T18:28:33.503400+00:00",
  "items": [
+  {
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T17:32:37+00:00"
+  },
+  {
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T16:38:25+00:00"
+  },
+  {
+   "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
+   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T15:29:51+00:00"
+  },
+  {
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T15:01:11+00:00"
+  },
+  {
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T14:55:00+00:00"
+  },
+  {
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T14:49:19+00:00"
+  },
+  {
+   "title": "Redis Development Systems Hacked, Customer Data Exposed",
+   "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+   "source": "SecurityWeek",
+   "date": "2026-12-17T14:41:17+00:00"
+  },
+  {
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T14:27:54+00:00"
+  },
+  {
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T14:24:20+00:00"
+  },
+  {
+   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T13:51:19+00:00"
+  },
+  {
+   "title": "TikTok fined $2 bilion in Europe over addictive design",
+   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T13:24:48+00:00"
+  },
+  {
+   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T12:57:41+00:00"
+  },
+  {
+   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T12:40:00+00:00"
+  },
   {
    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
    "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
@@ -14,10 +92,82 @@
    "date": "2026-12-17T12:21:42+00:00"
   },
   {
+   "title": "Inductive Automation Ignition",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+   "source": "CISA",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "Lantronix Inc. EDS5000",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+   "source": "CISA",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "DPS Telecom NetGuardian832-G5",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+   "source": "CISA",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "Crebri Technologies ERP",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+   "source": "CISA",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "Tenda Technology Co. HG15",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+   "source": "CISA",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+   "source": "CISA",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "Tycon Systems TPDIN-SC48-20",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+   "source": "CISA",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "OFFIS DCMTK",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+   "source": "CISA",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "Netis Systems MW5360",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+   "source": "CISA",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "Oxford Instruments Imaris Viewer",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+   "source": "CISA",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "LPD-MAX LPD-503",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+   "source": "CISA",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
    "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
    "source": "SecurityWeek",
    "date": "2026-12-17T11:53:15+00:00"
+  },
+  {
+   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T11:30:39+00:00"
   },
   {
    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
@@ -86,12 +236,6 @@
    "date": "2026-12-17T05:31:30+00:00"
   },
   {
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T05:16:22+00:00"
-  },
-  {
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
    "source": "BleepingComputer",
@@ -116,82 +260,16 @@
    "date": "2026-12-16T21:37:40+00:00"
   },
   {
-   "title": "Resy dining reservation service taken offline after security incident",
-   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T20:46:03+00:00"
-  },
-  {
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T20:42:34+00:00"
-  },
-  {
    "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
    "source": "Dark Reading",
    "date": "2026-12-16T20:38:20+00:00"
   },
   {
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T19:26:51+00:00"
-  },
-  {
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T19:04:36+00:00"
-  },
-  {
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T18:49:03+00:00"
-  },
-  {
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T18:15:05+00:00"
-  },
-  {
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T17:00:55+00:00"
-  },
-  {
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T16:56:17+00:00"
-  },
-  {
-   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T16:46:07+00:00"
-  },
-  {
    "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
    "source": "Dark Reading",
    "date": "2026-12-16T15:48:55+00:00"
-  },
-  {
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T15:28:51+00:00"
-  },
-  {
-   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T15:16:11+00:00"
   },
   {
    "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
@@ -218,12 +296,6 @@
    "date": "2026-12-16T13:00:23+00:00"
   },
   {
-   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T12:54:08+00:00"
-  },
-  {
    "title": "Trend Micro Hacked via NemesIIS Vulnerability",
    "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
    "source": "SecurityWeek",
@@ -234,12 +306,6 @@
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
    "date": "2026-12-16T12:00:00+00:00"
-  },
-  {
-   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-   "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-   "source": "SecurityWeek",
-   "date": "2026-12-16T11:31:30+00:00"
   },
   {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -284,72 +350,6 @@
    "date": "2026-12-15T19:15:00+00:00"
   },
   {
-   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-   "source": "Dark Reading",
-   "date": "2026-12-15T17:46:26+00:00"
-  },
-  {
-   "title": "Siemens Polarion",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens COMOS",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens WIBU CodeMeter Runtime",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Schneider Electric PowerLogic Engineering Suite",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Schneider Electric Google Brotli Decoder",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens SCALANCE LPE9403 and LPE9423",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
    "source": "Microsoft Security Blog",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,19 +378,19 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "slack": {
   "status": "1 open incident",
@@ -398,7 +398,7 @@
   "notes": [
    "Hybrid Post-Quantum Encryption Updates"
   ],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "salesforce": {
   "status": "1 open incident",
@@ -406,19 +406,19 @@
   "notes": [
    "Affects 13 instances: ISR12, NA247, USA348, USA414, USA592, USA604"
   ],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "zoom": {
   "status": "Partially Degraded Service",
@@ -428,7 +428,7 @@
    "Maintenance: Zoom Audio Conference Infrastructure Upgrade (Europe - FRA): December 16, 2026 (No Operational Impact)",
    "Maintenance: Zoom FileServer Release : December, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -436,71 +436,70 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzMxMjU2NDgxNDE2fQo="
   ],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
+   "Increased HTTP Response Times",
    "Network Performance Issues in Asia Pacific",
-   "Changes to Cloudflare Workers are not producing Event Subscription events",
-   "Maintenance: PDX (Portland) on 2026-12-17",
-   "Maintenance: SCL (Santiago) on 2026-12-17"
+   "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-17T13:11:02.302339+00:00"
+  "checked": "2026-12-17T18:28:33.503400+00:00"
  }
 }
