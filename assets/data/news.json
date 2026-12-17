@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-16T17:58:55.787188+00:00",
+ "updated": "2026-12-17T00:08:15.523663+00:00",
  "items": [
+  {
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T22:32:21+00:00"
+  },
+  {
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "source": "Dark Reading",
+   "date": "2026-12-16T22:23:17+00:00"
+  },
+  {
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T21:37:40+00:00"
+  },
+  {
+   "title": "Resy dining reservation service taken offline after security incident",
+   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T20:46:03+00:00"
+  },
+  {
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T20:42:34+00:00"
+  },
+  {
+   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+   "source": "Dark Reading",
+   "date": "2026-12-16T20:38:20+00:00"
+  },
+  {
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T19:26:51+00:00"
+  },
+  {
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T19:04:36+00:00"
+  },
+  {
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T18:49:03+00:00"
+  },
+  {
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T18:15:05+00:00"
+  },
   {
    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
    "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
@@ -86,6 +146,12 @@
    "date": "2026-12-16T12:30:20+00:00"
   },
   {
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-16T12:00:00+00:00"
+  },
+  {
    "title": "Rebuild the planet",
    "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
    "source": "The Hacker News",
@@ -140,22 +206,10 @@
    "date": "2026-12-16T09:30:43+00:00"
   },
   {
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T08:29:14+00:00"
-  },
-  {
    "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
    "link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
    "source": "SecurityWeek",
    "date": "2026-12-16T08:18:44+00:00"
-  },
-  {
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T07:19:18+00:00"
   },
   {
    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
@@ -212,18 +266,6 @@
    "date": "2026-12-15T21:06:58+00:00"
   },
   {
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T20:53:52+00:00"
-  },
-  {
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T20:00:03+00:00"
-  },
-  {
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
    "source": "Microsoft Security Blog",
@@ -240,30 +282,6 @@
    "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
    "source": "SecurityWeek",
    "date": "2026-12-15T17:26:33+00:00"
-  },
-  {
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T16:22:43+00:00"
-  },
-  {
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T16:18:25+00:00"
-  },
-  {
-   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T16:10:25+00:00"
-  },
-  {
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T16:00:30+00:00"
   },
   {
    "title": "Siemens Polarion",
@@ -332,24 +350,6 @@
    "date": "2026-12-15T12:00:00+00:00"
   },
   {
-   "title": "Siemens Tecnomatix Plant Simulation",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-   "source": "Dark Reading",
-   "date": "2026-12-14T22:32:08+00:00"
-  },
-  {
-   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-   "source": "Dark Reading",
-   "date": "2026-12-14T20:49:59+00:00"
-  },
-  {
    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
    "source": "Microsoft Security Blog",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,19 +378,19 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "slack": {
   "status": "1 open incident",
@@ -398,28 +398,28 @@
   "notes": [
    "Hybrid Post-Quantum Encryption Updates"
   ],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "salesforce": {
   "status": "2 open incidents",
   "link": "https://status.salesforce.com/",
   "notes": [
-   "Affects 1 instance: UE1PD",
+   "Affects 14 instances: BRA14, USA340, USA342, USA350, USA358, USA438",
    "Affects 13 instances: ISR12, NA247, USA348, USA414, USA592, USA604"
   ],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "zoom": {
   "status": "Partially Degraded Service",
@@ -429,7 +429,7 @@
    "Maintenance: Zoom Audio Conference Infrastructure Upgrade (Europe - FRA): December 16, 2026 (No Operational Impact)",
    "Maintenance: Zoom FileServer Release : December, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -437,71 +437,72 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzI1ODQ2MTAxODM4fQo="
   ],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
-   "Magic Transit packet loss in S\u00e3o Paulo",
    "Changes to Cloudflare Workers are not producing Event Subscription events",
-   "Maintenance: HKG (Hong Kong) on 2026-12-16",
-   "Maintenance: DEL (New Delhi) on 2026-12-16"
+   "Maintenance: MAA (Chennai) on 2026-12-16",
+   "Maintenance: DME (Moscow) on 2026-12-16"
   ],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "box": {
-  "status": "Available",
+  "status": "Minor Service Outage",
   "link": "https://status.box.com/",
-  "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "notes": [
+   "[Critical] Issue with Microsoft Online Powerpoint"
+  ],
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-16T17:58:55.787188+00:00"
+  "checked": "2026-12-17T00:08:15.523663+00:00"
  }
 }
