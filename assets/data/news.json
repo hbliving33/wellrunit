@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-17T00:08:15.523663+00:00",
+ "updated": "2026-12-17T05:56:12.604594+00:00",
  "items": [
+  {
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "source": "SecurityWeek",
+   "date": "2026-12-17T05:31:30+00:00"
+  },
+  {
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T01:34:34+00:00"
+  },
   {
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
    "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
@@ -194,12 +206,6 @@
    "date": "2026-12-16T10:24:02+00:00"
   },
   {
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T09:34:00+00:00"
-  },
-  {
    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
    "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
    "source": "SecurityWeek",
@@ -276,12 +282,6 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
    "source": "Dark Reading",
    "date": "2026-12-15T17:46:26+00:00"
-  },
-  {
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-   "source": "SecurityWeek",
-   "date": "2026-12-15T17:26:33+00:00"
   },
   {
    "title": "Siemens Polarion",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,19 +378,19 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "slack": {
   "status": "1 open incident",
@@ -398,38 +398,37 @@
   "notes": [
    "Hybrid Post-Quantum Encryption Updates"
   ],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "salesforce": {
-  "status": "2 open incidents",
+  "status": "1 open incident",
   "link": "https://status.salesforce.com/",
   "notes": [
-   "Affects 14 instances: BRA14, USA340, USA342, USA350, USA358, USA438",
    "Affects 13 instances: ISR12, NA247, USA348, USA414, USA592, USA604"
   ],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "zoom": {
   "status": "Partially Degraded Service",
   "link": "https://status.zoom.us/",
   "notes": [
    "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
-   "Maintenance: Zoom Audio Conference Infrastructure Upgrade (Europe - FRA): December 16, 2026 (No Operational Impact)",
-   "Maintenance: Zoom FileServer Release : December, 2026 (No Operational Impact)"
+   "Maintenance: Zoom Workforce Management Update: December 17, 2026 (No Operational Impact)",
+   "Maintenance: Zoom Audio Conference Infrastructure Upgrade (Europe - FRA): December 16, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -437,23 +436,21 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzI1ODQ2MTAxODM4fQo="
   ],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
-   "Changes to Cloudflare Workers are not producing Event Subscription events",
-   "Maintenance: MAA (Chennai) on 2026-12-16",
-   "Maintenance: DME (Moscow) on 2026-12-16"
+   "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "box": {
   "status": "Minor Service Outage",
@@ -461,48 +458,48 @@
   "notes": [
    "[Critical] Issue with Microsoft Online Powerpoint"
   ],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-17T00:08:15.523663+00:00"
+  "checked": "2026-12-17T05:56:12.604594+00:00"
  }
 }

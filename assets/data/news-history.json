@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-17T00:08:15.523663+00:00",
+ "updated": "2026-12-17T05:56:12.604594+00:00",
  "items": [
+  {
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "source": "SecurityWeek",
+   "date": "2026-12-17T05:31:30+00:00"
+  },
+  {
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T01:34:34+00:00"
+  },
   {
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
    "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
@@ -2604,18 +2616,6 @@
    "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
    "source": "The Hacker News",
    "date": "2026-12-03T06:44:42+00:00"
-  },
-  {
-   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T05:44:47+00:00"
-  },
-  {
-   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-03T02:34:26+00:00"
   }
  ]
 }
