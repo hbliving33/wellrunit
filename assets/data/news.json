@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-18T16:16:20.515640+00:00",
+ "updated": "2026-12-18T20:37:09.478391+00:00",
  "items": [
+  {
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T20:12:09+00:00"
+  },
+  {
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T19:54:51+00:00"
+  },
+  {
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "source": "Dark Reading",
+   "date": "2026-12-18T18:38:26+00:00"
+  },
+  {
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T17:45:31+00:00"
+  },
+  {
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T17:44:35+00:00"
+  },
+  {
+   "title": "Accelerating the transition to stronger cryptography",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-18T17:00:00+00:00"
+  },
+  {
+   "title": "MDASH helps teams strengthen cryptography in source code",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-18T17:00:00+00:00"
+  },
   {
    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
    "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
@@ -152,6 +194,12 @@
    "date": "2026-12-18T05:18:19+00:00"
   },
   {
+   "title": "LG \uc870\uc0ac\ub85c \uc778\ud574 \ud55c\uad6d\uc758 \uc0b0\uc5c5 \uc0ac\uc774\ubc84 \ubc29\uc5b4 \uccb4\uacc4\uac00 \uba74\ubc00\ud788 \uac80\ud1a0\ub418\uace0 \uc788\ub2e4",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+   "source": "Dark Reading",
+   "date": "2026-12-17T22:55:02+00:00"
+  },
+  {
    "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
    "source": "Dark Reading",
@@ -176,22 +224,10 @@
    "date": "2026-12-17T20:19:23+00:00"
   },
   {
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T19:48:21+00:00"
-  },
-  {
    "title": "Redis suffers security breach exposing customer database backups",
    "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
    "source": "BleepingComputer",
    "date": "2026-12-17T19:24:00+00:00"
-  },
-  {
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T18:55:47+00:00"
   },
   {
    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
@@ -218,22 +254,10 @@
    "date": "2026-12-17T15:29:51+00:00"
   },
   {
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T15:01:11+00:00"
-  },
-  {
    "title": "Redis Development Systems Hacked, Customer Data Exposed",
    "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
    "source": "SecurityWeek",
    "date": "2026-12-17T14:41:17+00:00"
-  },
-  {
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T14:27:54+00:00"
   },
   {
    "title": "Inductive Automation Ignition",
@@ -326,34 +350,10 @@
    "date": "2026-12-16T20:38:20+00:00"
   },
   {
-   "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-   "source": "Dark Reading",
-   "date": "2026-12-16T15:48:55+00:00"
-  },
-  {
-   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-   "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-   "source": "Dark Reading",
-   "date": "2026-12-16T14:46:24+00:00"
-  },
-  {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "source": "Krebs on Security",
    "date": "2026-12-16T03:00:29+00:00"
-  },
-  {
-   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-   "source": "Dark Reading",
-   "date": "2026-12-16T01:00:00+00:00"
-  },
-  {
-   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-15T19:15:00+00:00"
   },
   {
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,58 +378,56 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "salesforce": {
   "status": "3 open incidents",
   "link": "https://status.salesforce.com/",
   "notes": [
-   "Affects 5 instances: DEU68, DEU74, DEU106, DEU108, DEU120",
+   "Affects 58 instances: AUS66, AUS86, CHE18, DEU66, DEU68, DEU92",
    "Affects 152 instances: AUS102, BRA18, BRA24, BRA30, BRA32, BRA36",
    "Affects 13 instances: ISR12, NA247, USA348, USA414, USA592, USA604"
   ],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "zoom": {
   "status": "Partially Degraded Service",
   "link": "https://status.zoom.us/",
   "notes": [
-   "Service Degradation Affecting Zoom Simulive Webinar",
-   "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
    "Maintenance: Network Maintenance in Chennai Datacenter : December 18, 2026",
    "Maintenance: Zoom FileServer Release : December, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -437,72 +435,74 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzM2MzU4OTgyNjE0fQo="
   ],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
    "Incorrect geo location for some Cloudflare WARP users",
-   "Increased HTTP Response Times",
-   "Changes to Cloudflare Workers are not producing Event Subscription events"
+   "Changes to Cloudflare Workers are not producing Event Subscription events",
+   "Maintenance: BLR (Bangalore) on 2026-12-18",
+   "Maintenance: POA (Porto Alegre) on 2026-12-18"
   ],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "dropbox": {
-  "status": "Partially Degraded Service",
+  "status": "Available",
   "link": "https://status.dropbox.com/",
-  "notes": [
-   "Dropbox Chat is not working as expected for some users"
-  ],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "notes": [],
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "openai": {
-  "status": "Available",
+  "status": "Partial System Degradation",
   "link": "https://status.openai.com/",
-  "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "notes": [
+   "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+   "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)"
+  ],
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-18T16:16:20.515640+00:00"
+  "checked": "2026-12-18T20:37:09.478391+00:00"
  }
 }
