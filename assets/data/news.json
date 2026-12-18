@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-17T22:49:42.591608+00:00",
+ "updated": "2026-12-18T02:21:58.829648+00:00",
  "items": [
+  {
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "source": "Dark Reading",
+   "date": "2026-12-17T22:35:32+00:00"
+  },
   {
    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
    "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
    "source": "Dark Reading",
    "date": "2026-12-17T21:30:07+00:00"
+  },
+  {
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-17T21:07:16+00:00"
   },
   {
    "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -338,22 +350,10 @@
    "date": "2026-12-15T22:23:42+00:00"
   },
   {
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-   "source": "Dark Reading",
-   "date": "2026-12-15T22:06:45+00:00"
-  },
-  {
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-15T19:15:00+00:00"
-  },
-  {
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-14T18:45:07+00:00"
   },
   {
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,25 +378,25 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "salesforce": {
   "status": "2 open incidents",
@@ -405,29 +405,30 @@
    "Affects 152 instances: AUS102, BRA18, BRA24, BRA30, BRA32, BRA36",
    "Affects 13 instances: ISR12, NA247, USA348, USA414, USA592, USA604"
   ],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "zoom": {
   "status": "Partially Degraded Service",
   "link": "https://status.zoom.us/",
   "notes": [
+   "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
    "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
    "Maintenance: Zoom Audio Conference Infrastructure Upgrade (Europe - FRA): December 16, 2026 (No Operational Impact)",
    "Maintenance: Zoom FileServer Release : December, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -435,7 +436,7 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzMxMjU2NDgxNDE2fQo="
   ],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -444,63 +445,65 @@
    "Increased HTTP Response Times",
    "Network Performance Issues in Asia Pacific",
    "Changes to Cloudflare Workers are not producing Event Subscription events",
-   "Maintenance: DUR (Durban) on 2026-12-17",
-   "Maintenance: MNL (Manila) on 2026-12-17"
+   "Maintenance: ARN (Stockholm) on 2026-12-18",
+   "Maintenance: OTP (Bucharest) on 2026-12-18"
   ],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
-  "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "notes": [
+   "Issue creating new support requests"
+  ],
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-17T22:49:42.591608+00:00"
+  "checked": "2026-12-18T02:21:58.829648+00:00"
  }
 }

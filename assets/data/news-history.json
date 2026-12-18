@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-17T22:49:42.591608+00:00",
+ "updated": "2026-12-18T02:21:58.829648+00:00",
  "items": [
+  {
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "source": "Dark Reading",
+   "date": "2026-12-17T22:35:32+00:00"
+  },
   {
    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
    "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
    "source": "Dark Reading",
    "date": "2026-12-17T21:30:07+00:00"
+  },
+  {
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-17T21:07:16+00:00"
   },
   {
    "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -2646,18 +2658,6 @@
    "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
    "source": "The Hacker News",
    "date": "2026-12-04T04:19:14+00:00"
-  },
-  {
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T01:08:48+00:00"
-  },
-  {
-   "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-   "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-   "source": "Dark Reading",
-   "date": "2026-12-03T22:51:31+00:00"
   }
  ]
 }
