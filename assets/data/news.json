@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-18T09:40:37.617215+00:00",
+ "updated": "2026-12-18T16:16:20.515640+00:00",
  "items": [
+  {
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T15:00:10+00:00"
+  },
+  {
+   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+   "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+   "source": "Dark Reading",
+   "date": "2026-12-18T15:00:00+00:00"
+  },
+  {
+   "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
+   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "source": "SecurityWeek",
+   "date": "2026-12-18T14:36:17+00:00"
+  },
+  {
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "source": "SecurityWeek",
+   "date": "2026-12-18T14:31:09+00:00"
+  },
+  {
+   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+   "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+   "source": "Dark Reading",
+   "date": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "title": "Microsoft Security Scan Triggered Major Azure Outage",
+   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+   "source": "SecurityWeek",
+   "date": "2026-12-18T12:53:57+00:00"
+  },
+  {
+   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+   "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-18T12:20:42+00:00"
+  },
+  {
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T12:02:23+00:00"
+  },
+  {
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-18T11:41:57+00:00"
+  },
+  {
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T11:37:38+00:00"
+  },
+  {
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T11:25:19+00:00"
+  },
+  {
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T11:24:48+00:00"
+  },
+  {
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T11:13:35+00:00"
+  },
+  {
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-18T11:04:15+00:00"
+  },
+  {
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T10:20:40+00:00"
+  },
   {
    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
@@ -56,7 +146,7 @@
    "date": "2026-12-18T05:21:26+00:00"
   },
   {
-   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
    "source": "The Hacker News",
    "date": "2026-12-18T05:18:19+00:00"
@@ -134,18 +224,6 @@
    "date": "2026-12-17T15:01:11+00:00"
   },
   {
-   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T14:55:00+00:00"
-  },
-  {
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T14:49:19+00:00"
-  },
-  {
    "title": "Redis Development Systems Hacked, Customer Data Exposed",
    "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
    "source": "SecurityWeek",
@@ -156,36 +234,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
    "source": "BleepingComputer",
    "date": "2026-12-17T14:27:54+00:00"
-  },
-  {
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T14:24:20+00:00"
-  },
-  {
-   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T13:51:19+00:00"
-  },
-  {
-   "title": "TikTok fined $2 bilion in Europe over addictive design",
-   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T13:24:48+00:00"
-  },
-  {
-   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-   "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-   "source": "SecurityWeek",
-   "date": "2026-12-17T12:34:51+00:00"
-  },
-  {
-   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T12:21:42+00:00"
   },
   {
    "title": "Inductive Automation Ignition",
@@ -260,40 +308,10 @@
    "date": "2026-12-17T12:00:00+00:00"
   },
   {
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-   "source": "SecurityWeek",
-   "date": "2026-12-17T11:53:15+00:00"
-  },
-  {
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T11:19:46+00:00"
-  },
-  {
-   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-   "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-   "source": "SecurityWeek",
-   "date": "2026-12-17T10:54:33+00:00"
-  },
-  {
-   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-   "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-17T10:37:49+00:00"
-  },
-  {
    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
    "source": "Dark Reading",
    "date": "2026-12-17T06:00:00+00:00"
-  },
-  {
-   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-   "source": "SecurityWeek",
-   "date": "2026-12-17T05:31:30+00:00"
   },
   {
    "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -320,12 +338,6 @@
    "date": "2026-12-16T14:46:24+00:00"
   },
   {
-   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-   "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-   "source": "SecurityWeek",
-   "date": "2026-12-16T14:22:28+00:00"
-  },
-  {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "source": "Krebs on Security",
@@ -336,18 +348,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
    "source": "Dark Reading",
    "date": "2026-12-16T01:00:00+00:00"
-  },
-  {
-   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-   "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-   "source": "Dark Reading",
-   "date": "2026-12-15T22:27:20+00:00"
-  },
-  {
-   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-   "source": "Dark Reading",
-   "date": "2026-12-15T22:23:42+00:00"
   },
   {
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,55 +378,58 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "salesforce": {
-  "status": "2 open incidents",
+  "status": "3 open incidents",
   "link": "https://status.salesforce.com/",
   "notes": [
+   "Affects 5 instances: DEU68, DEU74, DEU106, DEU108, DEU120",
    "Affects 152 instances: AUS102, BRA18, BRA24, BRA30, BRA32, BRA36",
    "Affects 13 instances: ISR12, NA247, USA348, USA414, USA592, USA604"
   ],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "zoom": {
   "status": "Partially Degraded Service",
   "link": "https://status.zoom.us/",
   "notes": [
+   "Service Degradation Affecting Zoom Simulive Webinar",
    "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+   "Maintenance: Network Maintenance in Chennai Datacenter : December 18, 2026",
    "Maintenance: Zoom FileServer Release : December, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -434,7 +437,7 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzM2MzU4OTgyNjE0fQo="
   ],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -442,66 +445,64 @@
   "notes": [
    "Incorrect geo location for some Cloudflare WARP users",
    "Increased HTTP Response Times",
-   "Changes to Cloudflare Workers are not producing Event Subscription events",
-   "Maintenance: BOS (Boston) on 2026-12-18",
-   "Maintenance: FOR (Fortaleza) on 2026-12-18"
+   "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "dropbox": {
-  "status": "Available",
+  "status": "Partially Degraded Service",
   "link": "https://status.dropbox.com/",
-  "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "notes": [
+   "Dropbox Chat is not working as expected for some users"
+  ],
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
-  "notes": [
-   "Issue creating new support requests"
-  ],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "notes": [],
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-18T09:40:37.617215+00:00"
+  "checked": "2026-12-18T16:16:20.515640+00:00"
  }
 }
