@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:39:28.743066+00:00",
+ "updated": "2026-12-19T21:22:44.793061+00:00",
  "items": [
   {
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -2670,30 +2670,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
    "source": "BleepingComputer",
    "date": "2026-12-06T15:13:25+00:00"
-  },
-  {
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-05T20:33:30+00:00"
-  },
-  {
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "source": "BleepingComputer",
-   "date": "2026-12-05T19:29:11+00:00"
-  },
-  {
-   "title": "British Spy Chief Warns of AI\u2019s \u2018Catastrophic Risks\u2019 and Cyber Disruption Ahead",
-   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-   "source": "SecurityWeek",
-   "date": "2026-12-05T18:48:22+00:00"
-  },
-  {
-   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T18:12:30+00:00"
   }
  ]
 }
