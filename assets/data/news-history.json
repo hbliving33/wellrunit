@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-19T12:30:03.368460+00:00",
+ "updated": "2026-12-19T17:39:28.743066+00:00",
  "items": [
+  {
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "source": "BleepingComputer",
+   "date": "2026-12-19T15:26:32+00:00"
+  },
+  {
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "source": "BleepingComputer",
+   "date": "2026-12-19T15:17:34+00:00"
+  },
+  {
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-19T12:58:06+00:00"
+  },
   {
    "title": "Russian Jailed in US for Role in ICS Hacking Spree",
    "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
@@ -2676,24 +2694,6 @@
    "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
    "source": "The Hacker News",
    "date": "2026-12-05T18:12:30+00:00"
-  },
-  {
-   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T17:28:53+00:00"
-  },
-  {
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "source": "BleepingComputer",
-   "date": "2026-12-05T15:05:15+00:00"
-  },
-  {
-   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "source": "BleepingComputer",
-   "date": "2026-12-05T14:10:19+00:00"
   }
  ]
 }
