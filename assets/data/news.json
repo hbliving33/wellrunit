@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:32:19.863497+00:00",
+ "updated": "2026-12-19T06:15:41.919325+00:00",
  "items": [
   {
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,55 +378,56 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "salesforce": {
   "status": "3 open incidents",
   "link": "https://status.salesforce.com/",
   "notes": [
-   "Affects 500 instances: AP53, ARE6, ARE12, AUS58, AUS60, AUS62",
+   "Affects 493 instances: AP53, ARE6, ARE12, AUS58, AUS60, AUS62",
    "Affects 152 instances: AUS102, BRA18, BRA24, BRA30, BRA32, BRA36",
    "Affects 13 instances: ISR12, NA247, USA348, USA414, USA592, USA604"
   ],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "zoom": {
-  "status": "Available",
+  "status": "Service Under Maintenance",
   "link": "https://status.zoom.us/",
   "notes": [
-   "Maintenance: Zoom FileServer Release : December, 2026 (No Operational Impact)"
+   "Maintenance: Network Maintenance in SJC Datacenter: December 18, 2026",
+   "Maintenance: Zoom Contact Center Update: December 19, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -434,7 +435,7 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzM2MzU4OTgyNjE0fQo="
   ],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -443,60 +444,60 @@
    "Incorrect geo location for some Cloudflare WARP users",
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-19T00:32:19.863497+00:00"
+  "checked": "2026-12-19T06:15:41.919325+00:00"
  }
 }

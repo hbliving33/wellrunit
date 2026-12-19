@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:32:19.863497+00:00",
+ "updated": "2026-12-19T06:15:41.919325+00:00",
  "items": [
   {
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -2688,18 +2688,6 @@
    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
    "source": "The Hacker News",
    "date": "2026-12-05T11:04:59+00:00"
-  },
-  {
-   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T05:55:22+00:00"
-  },
-  {
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T05:51:09+00:00"
   }
  ]
 }
