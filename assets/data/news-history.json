@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-20T06:24:23.084399+00:00",
+ "updated": "2026-12-20T13:22:56.760113+00:00",
  "items": [
+  {
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "source": "SecurityWeek",
+   "date": "2026-12-20T11:00:00+00:00"
+  },
   {
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
