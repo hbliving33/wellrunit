@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:26:20.855400+00:00",
+ "updated": "2026-12-20T22:26:40.205649+00:00",
  "items": [
   {
    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -2658,24 +2658,6 @@
    "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
    "source": "The Hacker News",
    "date": "2026-12-07T05:42:14+00:00"
-  },
-  {
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T21:27:55+00:00"
-  },
-  {
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T21:01:30+00:00"
-  },
-  {
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T18:36:49+00:00"
   }
  ]
 }
