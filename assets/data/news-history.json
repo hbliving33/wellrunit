@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-20T13:22:56.760113+00:00",
+ "updated": "2026-12-20T18:26:20.855400+00:00",
  "items": [
+  {
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "source": "BleepingComputer",
+   "date": "2026-12-20T15:26:44+00:00"
+  },
   {
    "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
    "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
@@ -72,6 +78,12 @@
    "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
    "source": "BleepingComputer",
    "date": "2026-12-18T20:12:09+00:00"
+  },
+  {
+   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "source": "Dark Reading",
+   "date": "2026-12-18T20:11:56+00:00"
   },
   {
    "title": "Side-channel attack could leak 1Password vault data to any site",
@@ -2664,18 +2676,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
    "source": "BleepingComputer",
    "date": "2026-12-06T18:36:49+00:00"
-  },
-  {
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T17:23:14+00:00"
-  },
-  {
-   "title": "Monash IVF data breach exposes fertility, patient data",
-   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T15:13:25+00:00"
   }
  ]
 }

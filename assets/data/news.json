@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-20T13:22:56.760113+00:00",
+ "updated": "2026-12-20T18:26:20.855400+00:00",
  "items": [
+  {
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "source": "BleepingComputer",
+   "date": "2026-12-20T15:26:44+00:00"
+  },
   {
    "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
    "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
@@ -72,6 +78,12 @@
    "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
    "source": "BleepingComputer",
    "date": "2026-12-18T20:12:09+00:00"
+  },
+  {
+   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "source": "Dark Reading",
+   "date": "2026-12-18T20:11:56+00:00"
   },
   {
    "title": "Side-channel attack could leak 1Password vault data to any site",
@@ -266,12 +278,6 @@
    "date": "2026-12-17T21:07:16+00:00"
   },
   {
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T20:19:23+00:00"
-  },
-  {
    "title": "Inductive Automation Ignition",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
    "source": "CISA",
@@ -344,12 +350,6 @@
    "date": "2026-12-17T06:00:00+00:00"
   },
   {
-   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-   "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-   "source": "Dark Reading",
-   "date": "2026-12-16T22:23:17+00:00"
-  },
-  {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "source": "Krebs on Security",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,46 +378,45 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "salesforce": {
-  "status": "2 open incidents",
+  "status": "1 open incident",
   "link": "https://status.salesforce.com/",
   "notes": [
-   "Affects 152 instances: AUS102, BRA18, BRA24, BRA30, BRA32, BRA36",
    "Affects 13 instances: ISR12, NA247, USA348, USA414, USA592, USA604"
   ],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "zoom": {
   "status": "Available",
@@ -425,7 +424,7 @@
   "notes": [
    "Maintenance: Zoom FileServer Release : December, 2026 (No Operational Impact)"
   ],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -433,47 +432,46 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzQ1NDY3OTg5NjIzfQo="
   ],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
-   "Network Performance Issues in S\u00e3o Paulo, Brazil",
    "Incorrect geo location for some Cloudflare WARP users",
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "claude": {
   "status": "Partially Degraded Service",
@@ -481,24 +479,24 @@
   "notes": [
    "Some users unable to sign in with Apple on the Claude iOS app"
   ],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-20T13:22:56.760113+00:00"
+  "checked": "2026-12-20T18:26:20.855400+00:00"
  }
 }
