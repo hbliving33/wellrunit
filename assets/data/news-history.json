@@ -1,6 +1,168 @@
 {
- "updated": "2026-12-21T08:58:45.370817+00:00",
+ "updated": "2026-12-21T19:01:36.486040+00:00",
  "items": [
+  {
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T18:53:31+00:00"
+  },
+  {
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T18:33:29+00:00"
+  },
+  {
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T18:09:44+00:00"
+  },
+  {
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T17:56:57+00:00"
+  },
+  {
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T16:59:49+00:00"
+  },
+  {
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-21T16:48:41+00:00"
+  },
+  {
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T16:01:21+00:00"
+  },
+  {
+   "title": "How SelectQuote Turned Compliance Into Better Access Control",
+   "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+   "source": "Dark Reading",
+   "date": "2026-12-21T15:27:39+00:00"
+  },
+  {
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T15:26:55+00:00"
+  },
+  {
+   "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T15:10:41+00:00"
+  },
+  {
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T15:01:11+00:00"
+  },
+  {
+   "title": "America's Cybersecurity Wake-Up Call",
+   "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+   "source": "Dark Reading",
+   "date": "2026-12-21T14:00:24+00:00"
+  },
+  {
+   "title": "2026: The Year Cybersecurity Changed Speed",
+   "link": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T14:00:00+00:00"
+  },
+  {
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T13:45:35+00:00"
+  },
+  {
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "link": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T13:10:55+00:00"
+  },
+  {
+   "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T12:56:24+00:00"
+  },
+  {
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T12:29:54+00:00"
+  },
+  {
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T12:21:36+00:00"
+  },
+  {
+   "title": "European railway operator Eurostar discloses data breach",
+   "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T11:38:02+00:00"
+  },
+  {
+   "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+   "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+   "source": "Dark Reading",
+   "date": "2026-12-21T11:30:35+00:00"
+  },
+  {
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T11:30:25+00:00"
+  },
+  {
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T11:17:50+00:00"
+  },
+  {
+   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+   "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+   "source": "Dark Reading",
+   "date": "2026-12-21T11:14:11+00:00"
+  },
+  {
+   "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+   "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+   "source": "Dark Reading",
+   "date": "2026-12-21T11:05:15+00:00"
+  },
+  {
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T10:40:10+00:00"
+  },
+  {
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T09:50:31+00:00"
+  },
   {
    "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
    "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
@@ -2526,132 +2688,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
    "source": "BleepingComputer",
    "date": "2026-12-07T20:30:40+00:00"
-  },
-  {
-   "title": "HashiCorp GitHub breach exposes keys used to publish software",
-   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T18:25:28+00:00"
-  },
-  {
-   "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-   "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-   "source": "Dark Reading",
-   "date": "2026-12-07T18:20:28+00:00"
-  },
-  {
-   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T17:50:04+00:00"
-  },
-  {
-   "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T16:12:42+00:00"
-  },
-  {
-   "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-   "source": "Dark Reading",
-   "date": "2026-12-07T15:55:18+00:00"
-  },
-  {
-   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-   "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T15:00:10+00:00"
-  },
-  {
-   "title": "DoorDash hack allegedly exposed 274 million email addresses",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T14:51:42+00:00"
-  },
-  {
-   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
-   "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
-   "source": "SecurityWeek",
-   "date": "2026-12-07T14:26:42+00:00"
-  },
-  {
-   "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
-   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T13:44:30+00:00"
-  },
-  {
-   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-   "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-   "source": "SecurityWeek",
-   "date": "2026-12-07T13:25:47+00:00"
-  },
-  {
-   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T12:56:26+00:00"
-  },
-  {
-   "title": "US Power Giant NRG Reveals Customer Data Theft",
-   "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-   "source": "SecurityWeek",
-   "date": "2026-12-07T12:49:10+00:00"
-  },
-  {
-   "title": "TeamViewer urges customers to patch max severity RCE chain",
-   "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T12:21:42+00:00"
-  },
-  {
-   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-   "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-   "source": "SecurityWeek",
-   "date": "2026-12-07T12:00:38+00:00"
-  },
-  {
-   "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-   "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T11:39:40+00:00"
-  },
-  {
-   "title": "NRG Energy discloses data breach exposing customer information",
-   "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T11:18:27+00:00"
-  },
-  {
-   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-   "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-   "source": "SecurityWeek",
-   "date": "2026-12-07T11:03:36+00:00"
-  },
-  {
-   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-07T10:49:47+00:00"
-  },
-  {
-   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-   "source": "SecurityWeek",
-   "date": "2026-12-07T09:35:00+00:00"
-  },
-  {
-   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T09:34:17+00:00"
-  },
-  {
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T09:34:17+00:00"
   }
  ]
 }
