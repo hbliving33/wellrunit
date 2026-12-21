@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-21T02:10:27.583203+00:00",
+ "updated": "2026-12-21T08:58:45.370817+00:00",
  "items": [
+  {
+   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T08:37:18+00:00"
+  },
+  {
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T08:26:35+00:00"
+  },
+  {
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T07:27:23+00:00"
+  },
+  {
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T03:53:54+00:00"
+  },
   {
    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
    "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -2628,36 +2652,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
    "source": "BleepingComputer",
    "date": "2026-12-07T09:34:17+00:00"
-  },
-  {
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T08:30:41+00:00"
-  },
-  {
-   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T08:28:10+00:00"
-  },
-  {
-   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-   "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-   "source": "SecurityWeek",
-   "date": "2026-12-07T07:48:45+00:00"
-  },
-  {
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T06:16:21+00:00"
-  },
-  {
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T05:42:14+00:00"
   }
  ]
 }
