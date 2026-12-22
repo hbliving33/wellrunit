@@ -1,6 +1,120 @@
 {
- "updated": "2026-12-22T08:58:03.501373+00:00",
+ "updated": "2026-12-22T16:49:52.356831+00:00",
  "items": [
+  {
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+   "source": "SecurityWeek",
+   "date": "2026-12-22T16:33:51+00:00"
+  },
+  {
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T16:32:08+00:00"
+  },
+  {
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T15:36:47+00:00"
+  },
+  {
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T14:53:38+00:00"
+  },
+  {
+   "title": "Game Over: Continue?",
+   "link": "https://www.securityweek.com/game-over-continue/",
+   "source": "SecurityWeek",
+   "date": "2026-12-22T14:30:00+00:00"
+  },
+  {
+   "title": "OpenAI\u2019s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+   "source": "SecurityWeek",
+   "date": "2026-12-22T13:47:29+00:00"
+  },
+  {
+   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-22T13:33:46+00:00"
+  },
+  {
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "source": "SecurityWeek",
+   "date": "2026-12-22T12:26:58+00:00"
+  },
+  {
+   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+   "link": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+   "source": "SecurityWeek",
+   "date": "2026-12-22T12:18:55+00:00"
+  },
+  {
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T12:17:34+00:00"
+  },
+  {
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T12:01:04+00:00"
+  },
+  {
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T12:00:00+00:00"
+  },
+  {
+   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+   "link": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+   "source": "SecurityWeek",
+   "date": "2026-12-22T11:52:33+00:00"
+  },
+  {
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T11:11:31+00:00"
+  },
+  {
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs\u2019 Pricing for Cyber Defense",
+   "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+   "source": "SecurityWeek",
+   "date": "2026-12-22T10:50:26+00:00"
+  },
+  {
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T10:05:05+00:00"
+  },
+  {
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-22T09:44:41+00:00"
+  },
+  {
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T09:01:11+00:00"
+  },
+  {
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T08:51:20+00:00"
+  },
   {
    "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
    "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
@@ -36,6 +150,12 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-22T02:00:00+00:00"
+  },
+  {
+   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+   "source": "Dark Reading",
+   "date": "2026-12-21T23:18:38+00:00"
   },
   {
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -2526,180 +2646,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
    "source": "Dark Reading",
    "date": "2026-12-08T18:37:33+00:00"
-  },
-  {
-   "title": "Nestl\u00e9 investigates cyberattack claimed by two hacking groups",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T16:41:24+00:00"
-  },
-  {
-   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-   "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T16:41:03+00:00"
-  },
-  {
-   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-   "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-   "source": "SecurityWeek",
-   "date": "2026-12-08T16:29:40+00:00"
-  },
-  {
-   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-   "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
-   "source": "SecurityWeek",
-   "date": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
-   "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-   "source": "Dark Reading",
-   "date": "2026-12-08T15:35:21+00:00"
-  },
-  {
-   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-   "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
-   "source": "SecurityWeek",
-   "date": "2026-12-08T15:02:56+00:00"
-  },
-  {
-   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T15:01:11+00:00"
-  },
-  {
-   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T13:31:48+00:00"
-  },
-  {
-   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-   "link": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
-   "source": "SecurityWeek",
-   "date": "2026-12-08T13:29:32+00:00"
-  },
-  {
-   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-   "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T12:50:20+00:00"
-  },
-  {
-   "title": "Schneider Electric Oracle Java SE and OpenJDK",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-   "source": "CISA",
-   "date": "2026-12-08T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens Desigo CC, Siveillance Control",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-   "source": "CISA",
-   "date": "2026-12-08T12:00:00+00:00"
-  },
-  {
-   "title": "Hitachi Energy RTU500 series CMU",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-   "source": "CISA",
-   "date": "2026-12-08T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens Industrial Edge Management Pro/Virtual",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-   "source": "CISA",
-   "date": "2026-12-08T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens Mendix OIDC Provider",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-   "source": "CISA",
-   "date": "2026-12-08T12:00:00+00:00"
-  },
-  {
-   "title": "CEFALY Connected",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-   "source": "CISA",
-   "date": "2026-12-08T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens Mendix Runtime",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-   "source": "CISA",
-   "date": "2026-12-08T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens Industrial Edge",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-   "source": "CISA",
-   "date": "2026-12-08T12:00:00+00:00"
-  },
-  {
-   "title": "CISA Malcolm",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-   "source": "CISA",
-   "date": "2026-12-08T12:00:00+00:00"
-  },
-  {
-   "title": "South Africa\u2019s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-   "link": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
-   "source": "SecurityWeek",
-   "date": "2026-12-08T12:00:00+00:00"
-  },
-  {
-   "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
-   "link": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
-   "source": "SecurityWeek",
-   "date": "2026-12-08T11:53:13+00:00"
-  },
-  {
-   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-   "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T11:39:46+00:00"
-  },
-  {
-   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T11:35:20+00:00"
-  },
-  {
-   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-   "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T11:20:18+00:00"
-  },
-  {
-   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-   "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
-   "source": "SecurityWeek",
-   "date": "2026-12-08T10:50:20+00:00"
-  },
-  {
-   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-   "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T10:49:13+00:00"
-  },
-  {
-   "title": "Researcher Earns $75,000 for Google.com Vulnerability",
-   "link": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
-   "source": "SecurityWeek",
-   "date": "2026-12-08T10:40:24+00:00"
-  },
-  {
-   "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-   "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-   "source": "SecurityWeek",
-   "date": "2026-12-08T10:30:19+00:00"
-  },
-  {
-   "title": "Australia Post discloses data breach affecting 5 million customers",
-   "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T09:57:06+00:00"
   }
  ]
 }
