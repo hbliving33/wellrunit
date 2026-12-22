@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-21T19:01:36.486040+00:00",
+ "updated": "2026-12-22T01:28:33.073533+00:00",
  "items": [
+  {
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "source": "Krebs on Security",
+   "date": "2026-12-21T23:05:56+00:00"
+  },
+  {
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T23:00:16+00:00"
+  },
+  {
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "source": "Dark Reading",
+   "date": "2026-12-21T21:48:37+00:00"
+  },
+  {
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T21:02:55+00:00"
+  },
+  {
+   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+   "source": "Dark Reading",
+   "date": "2026-12-21T19:31:58+00:00"
+  },
+  {
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T19:02:59+00:00"
+  },
   {
    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
    "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
@@ -50,8 +86,8 @@
    "date": "2026-12-21T15:27:39+00:00"
   },
   {
-   "title": "Coinbase data breach exposes customer KYC verification information",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
    "source": "BleepingComputer",
    "date": "2026-12-21T15:26:55+00:00"
   },
@@ -224,28 +260,10 @@
    "date": "2026-12-19T06:57:04+00:00"
   },
   {
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T22:41:27+00:00"
-  },
-  {
    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
    "source": "Dark Reading",
    "date": "2026-12-18T21:36:22+00:00"
-  },
-  {
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T21:11:31+00:00"
-  },
-  {
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T20:12:09+00:00"
   },
   {
    "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
@@ -288,18 +306,6 @@
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
    "date": "2026-12-18T12:00:00+00:00"
-  },
-  {
-   "title": "LG \uc870\uc0ac\ub85c \uc778\ud574 \ud55c\uad6d\uc758 \uc0b0\uc5c5 \uc0ac\uc774\ubc84 \ubc29\uc5b4 \uccb4\uacc4\uac00 \uba74\ubc00\ud788 \uac80\ud1a0\ub418\uace0 \uc788\ub2e4",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
-   "source": "Dark Reading",
-   "date": "2026-12-17T22:55:02+00:00"
-  },
-  {
-   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-   "source": "Dark Reading",
-   "date": "2026-12-17T22:35:32+00:00"
   },
   {
    "title": "How Project Hyenas found a missing reference in ksmbd",
@@ -354,22 +360,16 @@
    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "source": "Krebs on Security",
    "date": "2026-12-16T03:00:29+00:00"
-  },
-  {
-   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-   "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-   "source": "Krebs on Security",
-   "date": "2026-12-11T13:07:34+00:00"
   }
  ],
- "errors": {
-  "m365 status": "HTTP Error 403: Forbidden"
- },
+ "errors": {},
  "m365": {
-  "status": "Unknown",
+  "status": "Available",
   "link": "https://status.cloud.microsoft/",
-  "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "notes": [
+   "Microsoft Admin Center: Available"
+  ],
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,49 +378,49 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -428,69 +428,71 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzQ4MjI3ODIzNDA1fQo="
   ],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
    "Incorrect geo location for some Cloudflare WARP users",
-   "Changes to Cloudflare Workers are not producing Event Subscription events"
+   "Changes to Cloudflare Workers are not producing Event Subscription events",
+   "Maintenance: VIE (Vienna) on 2026-12-22",
+   "Maintenance: DME (Moscow) on 2026-12-22"
   ],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-21T19:01:36.486040+00:00"
+  "checked": "2026-12-22T01:28:33.073533+00:00"
  }
 }
