@@ -1,11 +1,53 @@
 {
- "updated": "2026-12-23T17:22:02.293673+00:00",
+ "updated": "2026-12-23T22:59:54.070719+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T20:56:29+00:00"
+  },
+  {
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T20:19:22+00:00"
+  },
+  {
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "source": "Dark Reading",
+   "date": "2026-12-23T20:00:16+00:00"
+  },
+  {
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T19:36:16+00:00"
+  },
+  {
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T18:33:14+00:00"
+  },
+  {
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T17:40:49+00:00"
+  },
+  {
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "source": "Dark Reading",
+   "date": "2026-12-23T17:05:31+00:00"
   },
   {
    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -66,6 +108,12 @@
    "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
    "source": "The Hacker News",
    "date": "2026-12-23T12:09:21+00:00"
+  },
+  {
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-23T12:00:00+00:00"
   },
   {
    "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
@@ -2360,12 +2408,6 @@
    "date": "2026-12-10T12:14:25+00:00"
   },
   {
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-12-10T12:00:00+00:00"
-  },
-  {
    "title": "Systerel S2OPC",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
    "source": "CISA",
@@ -2532,36 +2574,6 @@
    "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
    "source": "SecurityWeek",
    "date": "2026-12-09T23:00:00+00:00"
-  },
-  {
-   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-   "source": "Dark Reading",
-   "date": "2026-12-09T22:52:05+00:00"
-  },
-  {
-   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-   "source": "Dark Reading",
-   "date": "2026-12-09T21:14:07+00:00"
-  },
-  {
-   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T20:57:15+00:00"
-  },
-  {
-   "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
-   "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T20:11:08+00:00"
-  },
-  {
-   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T17:28:54+00:00"
   }
  ]
 }

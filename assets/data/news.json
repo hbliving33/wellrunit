@@ -1,11 +1,53 @@
 {
- "updated": "2026-12-23T17:22:02.293673+00:00",
+ "updated": "2026-12-23T22:59:54.070719+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T20:56:29+00:00"
+  },
+  {
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T20:19:22+00:00"
+  },
+  {
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "source": "Dark Reading",
+   "date": "2026-12-23T20:00:16+00:00"
+  },
+  {
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T19:36:16+00:00"
+  },
+  {
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T18:33:14+00:00"
+  },
+  {
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T17:40:49+00:00"
+  },
+  {
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "source": "Dark Reading",
+   "date": "2026-12-23T17:05:31+00:00"
   },
   {
    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -68,6 +110,12 @@
    "date": "2026-12-23T12:09:21+00:00"
   },
   {
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-23T12:00:00+00:00"
+  },
+  {
    "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
    "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
    "source": "SecurityWeek",
@@ -126,12 +174,6 @@
    "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
    "source": "The Hacker News",
    "date": "2026-12-23T08:21:46+00:00"
-  },
-  {
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "source": "The Hacker News",
-   "date": "2026-12-23T08:06:55+00:00"
   },
   {
    "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
@@ -194,18 +236,6 @@
    "date": "2026-12-22T16:33:51+00:00"
   },
   {
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "source": "BleepingComputer",
-   "date": "2026-12-22T16:32:08+00:00"
-  },
-  {
-   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-   "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-   "source": "BleepingComputer",
-   "date": "2026-12-22T15:36:47+00:00"
-  },
-  {
    "title": "Game Over: Continue?",
    "link": "https://www.securityweek.com/game-over-continue/",
    "source": "SecurityWeek",
@@ -230,22 +260,10 @@
    "date": "2026-12-22T12:26:58+00:00"
   },
   {
-   "title": "Archetyp dark web marketplace admin gets nine years in prison",
-   "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-   "source": "BleepingComputer",
-   "date": "2026-12-22T12:17:34+00:00"
-  },
-  {
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
    "date": "2026-12-22T12:00:00+00:00"
-  },
-  {
-   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-22T11:11:31+00:00"
   },
   {
    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
@@ -302,18 +320,6 @@
    "date": "2026-12-21T11:30:35+00:00"
   },
   {
-   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-   "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-   "source": "Dark Reading",
-   "date": "2026-12-21T11:14:11+00:00"
-  },
-  {
-   "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-   "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-   "source": "Dark Reading",
-   "date": "2026-12-21T11:05:15+00:00"
-  },
-  {
    "title": "Accelerating the transition to stronger cryptography",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
    "source": "Microsoft Security Blog",
@@ -350,12 +356,6 @@
    "date": "2026-12-17T12:00:00+00:00"
   },
   {
-   "title": "DPS Telecom NetGuardian832-G5",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "source": "Krebs on Security",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,49 +378,49 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -428,7 +428,7 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzU1Njg4NTI1OTQyfQo="
   ],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -437,60 +437,60 @@
    "Incorrect geo location for some Cloudflare WARP users",
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-23T17:22:02.293673+00:00"
+  "checked": "2026-12-23T22:59:54.070719+00:00"
  }
 }
