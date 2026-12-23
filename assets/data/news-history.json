@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-23T02:25:03.465730+00:00",
+ "updated": "2026-12-23T10:08:58.327869+00:00",
  "items": [
+  {
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "source": "SecurityWeek",
+   "date": "2026-12-23T09:22:29+00:00"
+  },
+  {
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "source": "SecurityWeek",
+   "date": "2026-12-23T09:15:10+00:00"
+  },
+  {
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T08:30:49+00:00"
+  },
+  {
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T08:21:46+00:00"
+  },
+  {
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T08:06:55+00:00"
+  },
+  {
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-23T06:47:22+00:00"
+  },
+  {
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-23T03:35:12+00:00"
+  },
+  {
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-23T02:43:08+00:00"
+  },
   {
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
@@ -2532,60 +2580,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
    "source": "BleepingComputer",
    "date": "2026-12-09T10:50:25+00:00"
-  },
-  {
-   "title": "Microsoft fixes boot issues caused by recent Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T09:44:22+00:00"
-  },
-  {
-   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
-   "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
-   "source": "SecurityWeek",
-   "date": "2026-12-09T09:11:10+00:00"
-  },
-  {
-   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T09:00:37+00:00"
-  },
-  {
-   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-   "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T08:25:38+00:00"
-  },
-  {
-   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-   "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T07:04:21+00:00"
-  },
-  {
-   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T06:42:54+00:00"
-  },
-  {
-   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-   "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T06:22:36+00:00"
-  },
-  {
-   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-   "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T06:22:09+00:00"
-  },
-  {
-   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-   "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T04:52:38+00:00"
   }
  ]
 }
