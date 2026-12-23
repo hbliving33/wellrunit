@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-23T10:08:58.327869+00:00",
+ "updated": "2026-12-23T17:22:02.293673+00:00",
  "items": [
+  {
+   "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+   "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+   "source": "Dark Reading",
+   "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T16:50:51+00:00"
+  },
+  {
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T16:09:00+00:00"
+  },
+  {
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T15:43:25+00:00"
+  },
+  {
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T15:29:06+00:00"
+  },
+  {
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T15:00:10+00:00"
+  },
+  {
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T13:54:39+00:00"
+  },
+  {
+   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "source": "SecurityWeek",
+   "date": "2026-12-23T13:49:52+00:00"
+  },
+  {
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T12:56:04+00:00"
+  },
+  {
+   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T12:16:48+00:00"
+  },
+  {
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T12:09:21+00:00"
+  },
+  {
+   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "source": "SecurityWeek",
+   "date": "2026-12-23T11:49:58+00:00"
+  },
+  {
+   "title": "Why Helpdesk Verification Has to Work Both Ways",
+   "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T11:43:04+00:00"
+  },
+  {
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T11:41:17+00:00"
+  },
+  {
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T10:40:05+00:00"
+  },
+  {
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T10:00:46+00:00"
+  },
+  {
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T09:34:17+00:00"
+  },
   {
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
    "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
@@ -60,6 +162,12 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
    "source": "Dark Reading",
    "date": "2026-12-22T22:27:55+00:00"
+  },
+  {
+   "title": "Identity Security 2027: Four Predictions and Recommendations",
+   "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+   "source": "Dark Reading",
+   "date": "2026-12-22T21:30:16+00:00"
   },
   {
    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -2454,132 +2562,6 @@
    "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
    "source": "The Hacker News",
    "date": "2026-12-09T17:28:54+00:00"
-  },
-  {
-   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-   "source": "Dark Reading",
-   "date": "2026-12-09T16:58:35+00:00"
-  },
-  {
-   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T15:52:58+00:00"
-  },
-  {
-   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-   "source": "Dark Reading",
-   "date": "2026-12-09T15:41:45+00:00"
-  },
-  {
-   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-   "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T15:01:11+00:00"
-  },
-  {
-   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-   "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T14:54:01+00:00"
-  },
-  {
-   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-   "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T14:27:04+00:00"
-  },
-  {
-   "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
-   "link": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
-   "source": "SecurityWeek",
-   "date": "2026-12-09T14:23:45+00:00"
-  },
-  {
-   "title": "Australia Post Data Breach Impacts 5.3 Million People",
-   "link": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
-   "source": "SecurityWeek",
-   "date": "2026-12-09T13:59:31+00:00"
-  },
-  {
-   "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
-   "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
-   "source": "SecurityWeek",
-   "date": "2026-12-09T13:39:14+00:00"
-  },
-  {
-   "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
-   "link": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
-   "source": "SecurityWeek",
-   "date": "2026-12-09T12:41:11+00:00"
-  },
-  {
-   "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-   "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T12:40:00+00:00"
-  },
-  {
-   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-12-09T12:00:00+00:00"
-  },
-  {
-   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T11:56:28+00:00"
-  },
-  {
-   "title": "Microsoft \u2018NemesIIS\u2019 Vulnerability Exploited Within Hours of Disclosure",
-   "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
-   "source": "SecurityWeek",
-   "date": "2026-12-09T11:41:47+00:00"
-  },
-  {
-   "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
-   "link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
-   "source": "SecurityWeek",
-   "date": "2026-12-09T11:30:21+00:00"
-  },
-  {
-   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-   "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T11:30:00+00:00"
-  },
-  {
-   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T11:26:24+00:00"
-  },
-  {
-   "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-   "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T11:07:42+00:00"
-  },
-  {
-   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T11:00:00+00:00"
-  },
-  {
-   "title": "Cyberattacks Hit Several Munich Re Group Companies",
-   "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
-   "source": "SecurityWeek",
-   "date": "2026-12-09T10:54:02+00:00"
-  },
-  {
-   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T10:50:25+00:00"
   }
  ]
 }
