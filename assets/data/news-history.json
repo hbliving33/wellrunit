@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-24T18:47:26.701596+00:00",
+ "updated": "2026-12-24T23:28:40.407701+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "source": "BleepingComputer",
+   "date": "2026-12-24T20:35:45+00:00"
+  },
+  {
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T16:02:30+00:00"
   },
   {
    "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
@@ -2382,60 +2394,6 @@
    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
    "source": "The Hacker News",
    "date": "2026-12-11T05:03:54+00:00"
-  },
-  {
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T23:15:51+00:00"
-  },
-  {
-   "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T22:37:40+00:00"
-  },
-  {
-   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-   "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-   "source": "Dark Reading",
-   "date": "2026-12-10T21:43:49+00:00"
-  },
-  {
-   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-   "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T21:38:10+00:00"
-  },
-  {
-   "title": "Who Knew DNA Could Secure Data Storage?",
-   "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-   "source": "Dark Reading",
-   "date": "2026-12-10T20:38:29+00:00"
-  },
-  {
-   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-   "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-10T20:37:18+00:00"
-  },
-  {
-   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T20:18:19+00:00"
-  },
-  {
-   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T19:39:59+00:00"
-  },
-  {
-   "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-   "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-   "source": "Dark Reading",
-   "date": "2026-12-10T19:38:50+00:00"
   }
  ]
 }

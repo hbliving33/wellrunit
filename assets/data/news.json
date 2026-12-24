@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:47:26.701596+00:00",
+ "updated": "2026-12-24T23:28:40.407701+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -8,7 +8,13 @@
    "date": "2027-02-09T16:00:00+00:00"
   },
   {
-   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "source": "BleepingComputer",
+   "date": "2026-12-24T20:35:45+00:00"
+  },
+  {
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
    "source": "The Hacker News",
    "date": "2026-12-24T16:02:30+00:00"
@@ -236,12 +242,6 @@
    "date": "2026-12-23T10:40:05+00:00"
   },
   {
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23T09:34:17+00:00"
-  },
-  {
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
    "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
    "source": "SecurityWeek",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,49 +378,49 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -428,7 +428,7 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzYwMTgzNjI0NzMxfQo="
   ],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -437,60 +437,60 @@
    "Incorrect geo location for some Cloudflare WARP users",
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-24T18:47:26.701596+00:00"
+  "checked": "2026-12-24T23:28:40.407701+00:00"
  }
 }
