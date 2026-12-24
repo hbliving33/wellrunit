@@ -1,11 +1,59 @@
 {
- "updated": "2026-12-24T03:18:49.727426+00:00",
+ "updated": "2026-12-24T11:31:14.775082+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "source": "BleepingComputer",
+   "date": "2026-12-24T10:50:25+00:00"
+  },
+  {
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "source": "BleepingComputer",
+   "date": "2026-12-24T09:49:51+00:00"
+  },
+  {
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T09:24:19+00:00"
+  },
+  {
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T09:24:16+00:00"
+  },
+  {
+   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+   "source": "SecurityWeek",
+   "date": "2026-12-24T08:59:53+00:00"
+  },
+  {
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T06:32:03+00:00"
+  },
+  {
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic\u2019s AI Scanner",
+   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "source": "SecurityWeek",
+   "date": "2026-12-24T06:29:15+00:00"
+  },
+  {
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T05:48:28+00:00"
   },
   {
    "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
@@ -2472,102 +2520,6 @@
    "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
    "source": "SecurityWeek",
    "date": "2026-12-10T11:32:54+00:00"
-  },
-  {
-   "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
-   "source": "Dark Reading",
-   "date": "2026-12-10T11:20:00+00:00"
-  },
-  {
-   "title": "The Hacker's Toolkit Is Already on Your Endpoints \u2014 This Webinar Shows How to Spot It",
-   "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T11:19:29+00:00"
-  },
-  {
-   "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
-   "link": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
-   "source": "SecurityWeek",
-   "date": "2026-12-10T11:00:00+00:00"
-  },
-  {
-   "title": "Microsoft fixes printing issues triggered by security updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T10:52:26+00:00"
-  },
-  {
-   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-   "link": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
-   "source": "SecurityWeek",
-   "date": "2026-12-10T10:47:11+00:00"
-  },
-  {
-   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-   "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T10:45:54+00:00"
-  },
-  {
-   "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
-   "link": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
-   "source": "SecurityWeek",
-   "date": "2026-12-10T10:00:00+00:00"
-  },
-  {
-   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T09:44:22+00:00"
-  },
-  {
-   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T08:40:20+00:00"
-  },
-  {
-   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-   "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T08:01:11+00:00"
-  },
-  {
-   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-   "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-   "source": "SecurityWeek",
-   "date": "2026-12-10T07:40:54+00:00"
-  },
-  {
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T07:35:31+00:00"
-  },
-  {
-   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-   "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T07:27:01+00:00"
-  },
-  {
-   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T06:41:22+00:00"
-  },
-  {
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T06:25:53+00:00"
-  },
-  {
-   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T06:20:08+00:00"
   }
  ]
 }
