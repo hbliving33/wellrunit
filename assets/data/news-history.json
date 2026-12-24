@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-23T22:59:54.070719+00:00",
+ "updated": "2026-12-24T03:18:49.727426+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-23T22:22:29+00:00"
   },
   {
    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -2562,18 +2568,6 @@
    "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
    "source": "The Hacker News",
    "date": "2026-12-10T06:20:08+00:00"
-  },
-  {
-   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T23:05:10+00:00"
-  },
-  {
-   "title": "The Hidden Cost of Bias in Cybersecurity",
-   "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
-   "source": "SecurityWeek",
-   "date": "2026-12-09T23:00:00+00:00"
   }
  ]
 }
