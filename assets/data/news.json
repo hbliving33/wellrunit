@@ -1,11 +1,35 @@
 {
- "updated": "2026-12-25T13:53:10.211372+00:00",
+ "updated": "2026-12-25T19:52:22.906359+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T18:28:52+00:00"
+  },
+  {
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T17:19:21+00:00"
+  },
+  {
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T15:53:47+00:00"
+  },
+  {
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "source": "BleepingComputer",
+   "date": "2026-12-25T15:21:32+00:00"
   },
   {
    "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
@@ -128,34 +152,16 @@
    "date": "2026-12-24T09:24:19+00:00"
   },
   {
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "source": "The Hacker News",
-   "date": "2026-12-24T09:24:16+00:00"
-  },
-  {
    "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
    "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
    "source": "SecurityWeek",
    "date": "2026-12-24T08:59:53+00:00"
   },
   {
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-24T06:32:03+00:00"
-  },
-  {
    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic\u2019s AI Scanner",
    "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
    "source": "SecurityWeek",
    "date": "2026-12-24T06:29:15+00:00"
-  },
-  {
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "source": "The Hacker News",
-   "date": "2026-12-24T05:48:28+00:00"
   },
   {
    "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
@@ -240,12 +246,6 @@
    "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
    "source": "SecurityWeek",
    "date": "2026-12-23T11:49:58+00:00"
-  },
-  {
-   "title": "Financial services giant Voya discloses data breach affecting advisors",
-   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23T10:40:05+00:00"
   },
   {
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,49 +378,49 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -428,7 +428,7 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzY0NTE4NjM0OTA5fQo="
   ],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -437,60 +437,60 @@
    "Incorrect geo location for some Cloudflare WARP users",
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-25T13:53:10.211372+00:00"
+  "checked": "2026-12-25T19:52:22.906359+00:00"
  }
 }

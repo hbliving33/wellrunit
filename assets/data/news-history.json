@@ -1,11 +1,35 @@
 {
- "updated": "2026-12-25T13:53:10.211372+00:00",
+ "updated": "2026-12-25T19:52:22.906359+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T18:28:52+00:00"
+  },
+  {
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T17:19:21+00:00"
+  },
+  {
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T15:53:47+00:00"
+  },
+  {
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "source": "BleepingComputer",
+   "date": "2026-12-25T15:21:32+00:00"
   },
   {
    "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
@@ -2220,84 +2244,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
    "source": "BleepingComputer",
    "date": "2026-12-11T20:16:48+00:00"
-  },
-  {
-   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-   "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T19:28:28+00:00"
-  },
-  {
-   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-   "source": "Dark Reading",
-   "date": "2026-12-11T18:26:41+00:00"
-  },
-  {
-   "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
-   "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-   "source": "Dark Reading",
-   "date": "2026-12-11T18:24:17+00:00"
-  },
-  {
-   "title": "Czech government shuts down IT systems to contain cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T18:20:25+00:00"
-  },
-  {
-   "title": "Unpatched critical orjson Python library flaws allow code execution",
-   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T17:48:35+00:00"
-  },
-  {
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T17:30:58+00:00"
-  },
-  {
-   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-   "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T17:09:20+00:00"
-  },
-  {
-   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-11T17:00:00+00:00"
-  },
-  {
-   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T16:41:37+00:00"
-  },
-  {
-   "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-   "link": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-   "source": "SecurityWeek",
-   "date": "2026-12-11T15:25:18+00:00"
-  },
-  {
-   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-   "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T15:01:11+00:00"
-  },
-  {
-   "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
-   "link": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
-   "source": "SecurityWeek",
-   "date": "2026-12-11T14:15:00+00:00"
-  },
-  {
-   "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-   "link": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-   "source": "SecurityWeek",
-   "date": "2026-12-11T14:00:00+00:00"
   }
  ]
 }
