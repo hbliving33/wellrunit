@@ -1,11 +1,47 @@
 {
- "updated": "2026-12-25T06:06:46.525290+00:00",
+ "updated": "2026-12-25T13:53:10.211372+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "source": "SecurityWeek",
+   "date": "2026-12-25T12:33:46+00:00"
+  },
+  {
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T10:01:01+00:00"
+  },
+  {
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T09:15:38+00:00"
+  },
+  {
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T06:53:34+00:00"
+  },
+  {
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T06:09:38+00:00"
+  },
+  {
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T05:46:28+00:00"
   },
   {
    "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -152,12 +188,6 @@
    "date": "2026-12-23T20:00:16+00:00"
   },
   {
-   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "source": "The Hacker News",
-   "date": "2026-12-23T19:36:16+00:00"
-  },
-  {
    "title": "Healthcare Gets New AI-Focused Playbooks",
    "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
    "source": "Dark Reading",
@@ -180,30 +210,6 @@
    "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
    "source": "Dark Reading",
    "date": "2026-12-23T17:05:31+00:00"
-  },
-  {
-   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-   "source": "The Hacker News",
-   "date": "2026-12-23T16:50:51+00:00"
-  },
-  {
-   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-   "source": "The Hacker News",
-   "date": "2026-12-23T16:09:00+00:00"
-  },
-  {
-   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "source": "The Hacker News",
-   "date": "2026-12-23T15:43:25+00:00"
-  },
-  {
-   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-   "source": "The Hacker News",
-   "date": "2026-12-23T15:29:06+00:00"
   },
   {
    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -252,12 +258,6 @@
    "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
    "source": "SecurityWeek",
    "date": "2026-12-23T09:15:10+00:00"
-  },
-  {
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-23T06:47:22+00:00"
   },
   {
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,57 +378,57 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "netsuite": {
   "status": "Available",
   "link": "https://status.netsuite.com/",
   "notes": [
-   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzYwMTgzNjI0NzMxfQo="
+   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzY0NTE4NjM0OTA5fQo="
   ],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -437,60 +437,60 @@
    "Incorrect geo location for some Cloudflare WARP users",
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-25T06:06:46.525290+00:00"
+  "checked": "2026-12-25T13:53:10.211372+00:00"
  }
 }
