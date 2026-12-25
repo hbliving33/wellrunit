@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:28:40.407701+00:00",
+ "updated": "2026-12-25T06:06:46.525290+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -2388,12 +2388,6 @@
    "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
    "source": "The Hacker News",
    "date": "2026-12-11T06:35:13+00:00"
-  },
-  {
-   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T05:03:54+00:00"
   }
  ]
 }
