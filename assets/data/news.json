@@ -1,11 +1,29 @@
 {
- "updated": "2026-12-26T13:11:02.422412+00:00",
+ "updated": "2026-12-26T18:07:38.759992+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-26T16:49:38+00:00"
+  },
+  {
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "source": "BleepingComputer",
+   "date": "2026-12-26T15:32:34+00:00"
+  },
+  {
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "source": "BleepingComputer",
+   "date": "2026-12-26T14:31:40+00:00"
   },
   {
    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -206,28 +224,10 @@
    "date": "2026-12-23T18:33:14+00:00"
   },
   {
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23T17:40:49+00:00"
-  },
-  {
    "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
    "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
    "source": "Dark Reading",
    "date": "2026-12-23T17:05:31+00:00"
-  },
-  {
-   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23T15:00:10+00:00"
-  },
-  {
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23T13:54:39+00:00"
   },
   {
    "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,49 +378,49 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -428,7 +428,7 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzY3ODU2MTUwMDY5fQo="
   ],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -437,60 +437,60 @@
    "Incorrect geo location for some Cloudflare WARP users",
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-26T13:11:02.422412+00:00"
+  "checked": "2026-12-26T18:07:38.759992+00:00"
  }
 }
