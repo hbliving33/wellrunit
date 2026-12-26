@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:03:21.166476+00:00",
+ "updated": "2026-12-26T05:57:24.783745+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -2226,12 +2226,6 @@
    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
    "source": "The Hacker News",
    "date": "2026-12-12T09:44:28+00:00"
-  },
-  {
-   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-12T03:20:24+00:00"
   }
  ]
 }
