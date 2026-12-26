@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-26T05:57:24.783745+00:00",
+ "updated": "2026-12-26T13:11:02.422412+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "The Hacker News",
+   "date": "2026-12-26T08:47:44+00:00"
+  },
+  {
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "date": "2026-12-26T06:46:11+00:00"
   },
   {
    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -90,18 +102,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
    "source": "Dark Reading",
    "date": "2026-12-24T14:30:00+00:00"
-  },
-  {
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "source": "The Hacker News",
-   "date": "2026-12-24T14:09:37+00:00"
-  },
-  {
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "source": "The Hacker News",
-   "date": "2026-12-24T14:06:20+00:00"
   },
   {
    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,57 +378,57 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "netsuite": {
   "status": "Available",
   "link": "https://status.netsuite.com/",
   "notes": [
-   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzY0NTE4NjM0OTA5fQo="
+   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzY3ODU2MTUwMDY5fQo="
   ],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -437,60 +437,60 @@
    "Incorrect geo location for some Cloudflare WARP users",
    "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-26T05:57:24.783745+00:00"
+  "checked": "2026-12-26T13:11:02.422412+00:00"
  }
 }
