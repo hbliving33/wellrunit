@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-25T19:52:22.906359+00:00",
+ "updated": "2026-12-26T00:03:21.166476+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T22:10:54+00:00"
   },
   {
    "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -2226,24 +2232,6 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-12T03:20:24+00:00"
-  },
-  {
-   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-11T21:40:18+00:00"
-  },
-  {
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "source": "Dark Reading",
-   "date": "2026-12-11T21:13:30+00:00"
-  },
-  {
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T20:16:48+00:00"
   }
  ]
 }
