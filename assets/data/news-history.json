@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-27T08:52:35.326412+00:00",
+ "updated": "2026-12-27T16:14:26.665404+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-27T15:37:46+00:00"
   },
   {
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -2196,12 +2202,6 @@
    "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
    "source": "The Hacker News",
    "date": "2026-12-14T07:48:35+00:00"
-  },
-  {
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "source": "BleepingComputer",
-   "date": "2026-12-13T15:26:13+00:00"
   }
  ]
 }
