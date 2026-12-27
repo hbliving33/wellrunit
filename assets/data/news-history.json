@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-27T16:14:26.665404+00:00",
+ "updated": "2026-12-27T20:44:04.356864+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-27T16:40:59+00:00"
   },
   {
    "title": "Rogers warns of data breach impacting internet and TV customers",
