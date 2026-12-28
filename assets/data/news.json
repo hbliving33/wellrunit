@@ -1,11 +1,95 @@
 {
- "updated": "2026-12-28T08:11:39.516336+00:00",
+ "updated": "2026-12-28T19:06:03.605848+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T17:00:39+00:00"
+  },
+  {
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T16:27:40+00:00"
+  },
+  {
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T16:09:24+00:00"
+  },
+  {
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T16:04:50+00:00"
+  },
+  {
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T15:47:05+00:00"
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T15:45:22+00:00"
+  },
+  {
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T15:23:54+00:00"
+  },
+  {
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T14:39:18+00:00"
+  },
+  {
+   "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+   "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+   "source": "Dark Reading",
+   "date": "2026-12-28T14:00:00+00:00"
+  },
+  {
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T13:28:56+00:00"
+  },
+  {
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T12:23:41+00:00"
+  },
+  {
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "source": "SecurityWeek",
+   "date": "2026-12-28T12:15:22+00:00"
+  },
+  {
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-28T09:57:23+00:00"
+  },
+  {
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "source": "SecurityWeek",
+   "date": "2026-12-28T09:04:53+00:00"
   },
   {
    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
@@ -98,30 +182,6 @@
    "date": "2026-12-26T06:46:11+00:00"
   },
   {
-   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-   "source": "The Hacker News",
-   "date": "2026-12-25T22:10:54+00:00"
-  },
-  {
-   "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-   "source": "The Hacker News",
-   "date": "2026-12-25T18:28:52+00:00"
-  },
-  {
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "source": "The Hacker News",
-   "date": "2026-12-25T17:19:21+00:00"
-  },
-  {
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "source": "The Hacker News",
-   "date": "2026-12-25T15:53:47+00:00"
-  },
-  {
    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
    "source": "BleepingComputer",
@@ -132,12 +192,6 @@
    "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
    "source": "SecurityWeek",
    "date": "2026-12-25T12:33:46+00:00"
-  },
-  {
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-   "source": "The Hacker News",
-   "date": "2026-12-25T10:01:01+00:00"
   },
   {
    "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -152,22 +206,10 @@
    "date": "2026-12-24T14:30:00+00:00"
   },
   {
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-24T14:00:43+00:00"
-  },
-  {
    "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
    "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
    "source": "Dark Reading",
    "date": "2026-12-24T14:00:33+00:00"
-  },
-  {
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-24T13:02:50+00:00"
   },
   {
    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
@@ -188,30 +230,6 @@
    "date": "2026-12-24T12:19:04+00:00"
   },
   {
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "source": "BleepingComputer",
-   "date": "2026-12-24T10:50:25+00:00"
-  },
-  {
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "source": "BleepingComputer",
-   "date": "2026-12-24T09:49:51+00:00"
-  },
-  {
-   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-   "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-   "source": "SecurityWeek",
-   "date": "2026-12-24T08:59:53+00:00"
-  },
-  {
-   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic\u2019s AI Scanner",
-   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "source": "SecurityWeek",
-   "date": "2026-12-24T06:29:15+00:00"
-  },
-  {
    "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
    "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
    "source": "Dark Reading",
@@ -222,12 +240,6 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-23T22:22:29+00:00"
-  },
-  {
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23T20:56:29+00:00"
   },
   {
    "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
@@ -246,12 +258,6 @@
    "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
    "source": "Dark Reading",
    "date": "2026-12-23T17:05:31+00:00"
-  },
-  {
-   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-   "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "source": "SecurityWeek",
-   "date": "2026-12-23T13:49:52+00:00"
   },
   {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -314,12 +320,6 @@
    "date": "2026-12-21T23:05:56+00:00"
   },
   {
-   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-   "source": "Dark Reading",
-   "date": "2026-12-21T21:48:37+00:00"
-  },
-  {
    "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
    "source": "Microsoft Security Blog",
@@ -369,58 +369,59 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "aws": {
-  "status": "2 open events",
+  "status": "3 open events",
   "link": "https://health.aws.amazon.com/health/status",
   "notes": [
+   "Amazon Connect [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -428,69 +429,70 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzczODcyMjg4MjE0fQo="
   ],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
    "Incorrect geo location for some Cloudflare WARP users",
-   "Changes to Cloudflare Workers are not producing Event Subscription events"
+   "Changes to Cloudflare Workers are not producing Event Subscription events",
+   "Maintenance: TPE (Taipei) on 2026-12-28"
   ],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-28T08:11:39.516336+00:00"
+  "checked": "2026-12-28T19:06:03.605848+00:00"
  }
 }
