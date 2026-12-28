@@ -1,11 +1,59 @@
 {
- "updated": "2026-12-28T01:10:48.754761+00:00",
+ "updated": "2026-12-28T08:11:39.516336+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "source": "SecurityWeek",
+   "date": "2026-12-28T07:50:08+00:00"
+  },
+  {
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-28T07:27:09+00:00"
+  },
+  {
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T05:46:55+00:00"
+  },
+  {
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "source": "SecurityWeek",
+   "date": "2026-12-28T05:41:08+00:00"
+  },
+  {
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T04:34:56+00:00"
+  },
+  {
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T04:16:20+00:00"
+  },
+  {
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T03:49:24+00:00"
+  },
+  {
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T03:04:29+00:00"
   },
   {
    "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -2196,18 +2244,6 @@
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
    "source": "BleepingComputer",
    "date": "2026-12-14T08:44:29+00:00"
-  },
-  {
-   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T07:57:25+00:00"
-  },
-  {
-   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-   "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T07:48:35+00:00"
   }
  ]
 }
