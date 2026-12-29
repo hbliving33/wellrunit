@@ -1,11 +1,101 @@
 {
- "updated": "2026-12-29T02:26:48.819359+00:00",
+ "updated": "2026-12-29T11:04:10.334776+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Microsoft Defender fails to block malicious sites on iPhones",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T10:56:50+00:00"
+  },
+  {
+   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "source": "SecurityWeek",
+   "date": "2026-12-29T10:50:00+00:00"
+  },
+  {
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "source": "SecurityWeek",
+   "date": "2026-12-29T10:25:43+00:00"
+  },
+  {
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T09:16:32+00:00"
+  },
+  {
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "source": "SecurityWeek",
+   "date": "2026-12-29T08:42:00+00:00"
+  },
+  {
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-29T08:22:46+00:00"
+  },
+  {
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T08:14:58+00:00"
+  },
+  {
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T07:50:25+00:00"
+  },
+  {
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T04:18:04+00:00"
+  },
+  {
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T04:07:44+00:00"
+  },
+  {
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T03:48:40+00:00"
+  },
+  {
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T03:36:54+00:00"
+  },
+  {
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T03:18:00+00:00"
+  },
+  {
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
+   "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T03:17:05+00:00"
+  },
+  {
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T03:01:25+00:00"
   },
   {
    "title": "Japan suspends some online services after My Number Portal breach",
@@ -24,6 +114,12 @@
    "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
    "source": "BleepingComputer",
    "date": "2026-12-28T19:59:35+00:00"
+  },
+  {
+   "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T17:00:39+00:00"
   },
   {
    "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
@@ -2106,54 +2202,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
    "source": "BleepingComputer",
    "date": "2026-12-15T11:14:19+00:00"
-  },
-  {
-   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T11:00:00+00:00"
-  },
-  {
-   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T09:54:27+00:00"
-  },
-  {
-   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T09:27:30+00:00"
-  },
-  {
-   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T08:55:30+00:00"
-  },
-  {
-   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T08:47:51+00:00"
-  },
-  {
-   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T08:46:42+00:00"
-  },
-  {
-   "title": "Hacker Conversations: Alon Noy \u2013 Growing Generations of Hackers for Israel",
-   "link": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
-   "source": "SecurityWeek",
-   "date": "2026-12-15T07:56:38+00:00"
-  },
-  {
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T07:29:12+00:00"
   }
  ]
 }
