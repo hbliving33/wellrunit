@@ -1,11 +1,29 @@
 {
- "updated": "2026-12-28T19:06:03.605848+00:00",
+ "updated": "2026-12-29T02:26:48.819359+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T22:51:08+00:00"
+  },
+  {
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T21:37:41+00:00"
+  },
+  {
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T19:59:35+00:00"
   },
   {
    "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
@@ -56,6 +74,12 @@
    "date": "2026-12-28T14:39:18+00:00"
   },
   {
+   "title": "A Tour of Hacktivism in the United States",
+   "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+   "source": "Dark Reading",
+   "date": "2026-12-28T14:30:00+00:00"
+  },
+  {
    "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
    "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
    "source": "Dark Reading",
@@ -78,6 +102,12 @@
    "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
    "source": "SecurityWeek",
    "date": "2026-12-28T12:15:22+00:00"
+  },
+  {
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-28T12:00:00+00:00"
   },
   {
    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
@@ -164,12 +194,6 @@
    "date": "2026-12-26T15:32:34+00:00"
   },
   {
-   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-   "source": "BleepingComputer",
-   "date": "2026-12-26T14:31:40+00:00"
-  },
-  {
    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
    "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
    "source": "The Hacker News",
@@ -182,22 +206,10 @@
    "date": "2026-12-26T06:46:11+00:00"
   },
   {
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "source": "BleepingComputer",
-   "date": "2026-12-25T15:21:32+00:00"
-  },
-  {
    "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
    "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
    "source": "SecurityWeek",
    "date": "2026-12-25T12:33:46+00:00"
-  },
-  {
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "source": "BleepingComputer",
-   "date": "2026-12-24T20:35:45+00:00"
   },
   {
    "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -308,12 +320,6 @@
    "date": "2026-12-22T02:00:00+00:00"
   },
   {
-   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-   "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-   "source": "Dark Reading",
-   "date": "2026-12-21T23:18:38+00:00"
-  },
-  {
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
    "source": "Krebs on Security",
@@ -350,12 +356,6 @@
    "date": "2026-12-17T21:07:16+00:00"
   },
   {
-   "title": "Inductive Automation Ignition",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "source": "Krebs on Security",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "aws": {
   "status": "3 open events",
@@ -379,49 +379,49 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -429,70 +429,69 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzczODcyMjg4MjE0fQo="
   ],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
    "Incorrect geo location for some Cloudflare WARP users",
-   "Changes to Cloudflare Workers are not producing Event Subscription events",
-   "Maintenance: TPE (Taipei) on 2026-12-28"
+   "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-28T19:06:03.605848+00:00"
+  "checked": "2026-12-29T02:26:48.819359+00:00"
  }
 }
