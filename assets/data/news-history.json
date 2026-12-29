@@ -1,11 +1,107 @@
 {
- "updated": "2026-12-29T11:04:10.334776+00:00",
+ "updated": "2026-12-29T18:52:15.014835+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "source": "SecurityWeek",
+   "date": "2026-12-29T17:58:28+00:00"
+  },
+  {
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T16:32:43+00:00"
+  },
+  {
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T16:11:48+00:00"
+  },
+  {
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T16:11:45+00:00"
+  },
+  {
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T16:07:53+00:00"
+  },
+  {
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T15:00:16+00:00"
+  },
+  {
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T14:43:10+00:00"
+  },
+  {
+   "title": "3 AI Adoption Risks That Can Be Corrected \u2014 If You Act Now",
+   "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+   "source": "Dark Reading",
+   "date": "2026-12-29T14:30:00+00:00"
+  },
+  {
+   "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+   "link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+   "source": "Dark Reading",
+   "date": "2026-12-29T14:00:00+00:00"
+  },
+  {
+   "title": "CISO Conversations: James Blake, CISO of CISOs",
+   "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+   "source": "SecurityWeek",
+   "date": "2026-12-29T13:02:30+00:00"
+  },
+  {
+   "title": "Red Hat Investigating Ansible Galaxy Hack",
+   "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-29T13:00:19+00:00"
+  },
+  {
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T12:46:39+00:00"
+  },
+  {
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T12:31:15+00:00"
+  },
+  {
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T12:28:42+00:00"
+  },
+  {
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T12:15:11+00:00"
+  },
+  {
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T12:03:05+00:00"
   },
   {
    "title": "Microsoft Defender fails to block malicious sites on iPhones",
@@ -2022,186 +2118,6 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-15T19:15:00+00:00"
-  },
-  {
-   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-   "source": "Dark Reading",
-   "date": "2026-12-15T17:46:26+00:00"
-  },
-  {
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-   "source": "SecurityWeek",
-   "date": "2026-12-15T17:26:33+00:00"
-  },
-  {
-   "title": "Aurascape Raises $55 Million in Series B Funding",
-   "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-   "source": "SecurityWeek",
-   "date": "2026-12-15T16:32:56+00:00"
-  },
-  {
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T16:22:43+00:00"
-  },
-  {
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T16:18:25+00:00"
-  },
-  {
-   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T16:10:25+00:00"
-  },
-  {
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T16:00:30+00:00"
-  },
-  {
-   "title": "Cloud security: Credentials can be rotated, but trust can't",
-   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T15:01:11+00:00"
-  },
-  {
-   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T14:27:17+00:00"
-  },
-  {
-   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores",
-   "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-   "source": "SecurityWeek",
-   "date": "2026-12-15T13:24:51+00:00"
-  },
-  {
-   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-   "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-15T13:19:29+00:00"
-  },
-  {
-   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-   "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-   "source": "SecurityWeek",
-   "date": "2026-12-15T12:54:33+00:00"
-  },
-  {
-   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T12:40:00+00:00"
-  },
-  {
-   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T12:35:00+00:00"
-  },
-  {
-   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-   "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-   "source": "SecurityWeek",
-   "date": "2026-12-15T12:28:46+00:00"
-  },
-  {
-   "title": "Siemens Polarion",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens COMOS",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens WIBU CodeMeter Runtime",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Schneider Electric PowerLogic Engineering Suite",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Schneider Electric Google Brotli Decoder",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens SCALANCE LPE9403 and LPE9423",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens debsbom",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Siemens Tecnomatix Plant Simulation",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-   "source": "CISA",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "Webinar Today: Testing and Verifying AI Agents",
-   "link": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
-   "source": "SecurityWeek",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-   "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-   "source": "SecurityWeek",
-   "date": "2026-12-15T11:37:57+00:00"
-  },
-  {
-   "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-   "link": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-   "source": "SecurityWeek",
-   "date": "2026-12-15T11:29:22+00:00"
-  },
-  {
-   "title": "Woolworths reports $180 million sales loss after cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T11:14:19+00:00"
   }
  ]
 }
