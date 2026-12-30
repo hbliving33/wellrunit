@@ -1,11 +1,35 @@
 {
- "updated": "2026-12-30T00:41:48.111744+00:00",
+ "updated": "2026-12-30T07:56:36.787919+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "source": "SecurityWeek",
+   "date": "2026-12-30T07:23:20+00:00"
+  },
+  {
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T05:18:45+00:00"
+  },
+  {
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T02:38:42+00:00"
+  },
+  {
+   "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+   "source": "Dark Reading",
+   "date": "2026-12-30T02:00:00+00:00"
   },
   {
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -188,18 +212,6 @@
    "date": "2026-12-29T04:07:44+00:00"
   },
   {
-   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-   "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T03:48:40+00:00"
-  },
-  {
-   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T03:36:54+00:00"
-  },
-  {
    "title": "Japan suspends some online services after My Number Portal breach",
    "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
    "source": "BleepingComputer",
@@ -246,12 +258,6 @@
    "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
    "source": "SecurityWeek",
    "date": "2026-12-28T09:57:23+00:00"
-  },
-  {
-   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-   "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-   "source": "SecurityWeek",
-   "date": "2026-12-28T09:04:53+00:00"
   },
   {
    "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -306,12 +312,6 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-23T02:43:08+00:00"
-  },
-  {
-   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-   "source": "Dark Reading",
-   "date": "2026-12-22T22:27:55+00:00"
   },
   {
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,19 +378,19 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "slack": {
   "status": "1 open incident",
@@ -398,101 +398,102 @@
   "notes": [
    "Some users seeing outdated information in Slack"
   ],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "netsuite": {
   "status": "Available",
   "link": "https://status.netsuite.com/",
   "notes": [
-   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6Nzc3MDk4Mzk2MjgyfQo="
+   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6ODAwNDE0MDQ1MjI5fQo="
   ],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
    "Incorrect geo location for some Cloudflare WARP users",
-   "Changes to Cloudflare Workers are not producing Event Subscription events"
+   "Changes to Cloudflare Workers are not producing Event Subscription events",
+   "Maintenance: MIA (Miami) on 2026-12-30"
   ],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-30T00:41:48.111744+00:00"
+  "checked": "2026-12-30T07:56:36.787919+00:00"
  }
 }
