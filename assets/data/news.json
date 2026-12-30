@@ -1,11 +1,101 @@
 {
- "updated": "2026-12-30T07:56:36.787919+00:00",
+ "updated": "2026-12-30T17:16:08.241640+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T16:31:42+00:00"
+  },
+  {
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T15:26:18+00:00"
+  },
+  {
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T15:18:58+00:00"
+  },
+  {
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T15:07:26+00:00"
+  },
+  {
+   "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+   "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+   "source": "Dark Reading",
+   "date": "2026-12-30T14:00:00+00:00"
+  },
+  {
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T13:58:29+00:00"
+  },
+  {
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T13:10:18+00:00"
+  },
+  {
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T12:51:52+00:00"
+  },
+  {
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T11:42:48+00:00"
+  },
+  {
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T09:16:32+00:00"
+  },
+  {
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "source": "SecurityWeek",
+   "date": "2026-12-30T09:06:43+00:00"
+  },
+  {
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "source": "SecurityWeek",
+   "date": "2026-12-30T09:03:21+00:00"
+  },
+  {
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-30T08:22:42+00:00"
+  },
+  {
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T08:14:11+00:00"
+  },
+  {
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T07:57:59+00:00"
   },
   {
    "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
@@ -128,34 +218,16 @@
    "date": "2026-12-29T12:31:15+00:00"
   },
   {
-   "title": "Red Hat takes Ansible Galaxy offline following security breach",
-   "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-29T12:28:42+00:00"
-  },
-  {
    "title": "A Defensive Framework to Mitigate Agentic Attacks",
    "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
    "source": "The Hacker News",
    "date": "2026-12-29T12:15:11+00:00"
   },
   {
-   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T12:03:05+00:00"
-  },
-  {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
    "date": "2026-12-29T12:00:00+00:00"
-  },
-  {
-   "title": "Microsoft Defender fails to block malicious sites on iPhones",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-   "source": "BleepingComputer",
-   "date": "2026-12-29T10:56:50+00:00"
   },
   {
    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
@@ -170,64 +242,10 @@
    "date": "2026-12-29T10:25:43+00:00"
   },
   {
-   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-29T09:16:32+00:00"
-  },
-  {
    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
    "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
    "source": "SecurityWeek",
    "date": "2026-12-29T08:42:00+00:00"
-  },
-  {
-   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-   "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-   "source": "SecurityWeek",
-   "date": "2026-12-29T08:22:46+00:00"
-  },
-  {
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-29T08:14:58+00:00"
-  },
-  {
-   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T07:50:25+00:00"
-  },
-  {
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T04:18:04+00:00"
-  },
-  {
-   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-   "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T04:07:44+00:00"
-  },
-  {
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-28T22:51:08+00:00"
-  },
-  {
-   "title": "Blackboard confirms security breach behind global LMS outage",
-   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-   "source": "BleepingComputer",
-   "date": "2026-12-28T21:37:41+00:00"
-  },
-  {
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-28T19:59:35+00:00"
   },
   {
    "title": "A Tour of Hacktivism in the United States",
@@ -242,22 +260,10 @@
    "date": "2026-12-28T14:00:00+00:00"
   },
   {
-   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-   "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-   "source": "SecurityWeek",
-   "date": "2026-12-28T12:15:22+00:00"
-  },
-  {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
    "date": "2026-12-28T12:00:00+00:00"
-  },
-  {
-   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-   "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-   "source": "SecurityWeek",
-   "date": "2026-12-28T09:57:23+00:00"
   },
   {
    "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -294,12 +300,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
    "source": "Dark Reading",
    "date": "2026-12-23T18:49:38+00:00"
-  },
-  {
-   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-   "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
-   "source": "Dark Reading",
-   "date": "2026-12-23T17:05:31+00:00"
   },
   {
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,122 +378,118 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "slack": {
-  "status": "1 open incident",
+  "status": "Available",
   "link": "https://slack-status.com/",
-  "notes": [
-   "Some users seeing outdated information in Slack"
-  ],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "notes": [],
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "netsuite": {
   "status": "Available",
   "link": "https://status.netsuite.com/",
   "notes": [
-   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6ODAwNDE0MDQ1MjI5fQo="
+   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6Nzk0MTcxNjY2NzU1fQo="
   ],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
-   "Incorrect geo location for some Cloudflare WARP users",
-   "Changes to Cloudflare Workers are not producing Event Subscription events",
-   "Maintenance: MIA (Miami) on 2026-12-30"
+   "Incorrect geo location for some Cloudflare WARP users"
   ],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-30T07:56:36.787919+00:00"
+  "checked": "2026-12-30T17:16:08.241640+00:00"
  }
 }
