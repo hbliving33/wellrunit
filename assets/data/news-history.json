@@ -1,11 +1,29 @@
 {
- "updated": "2026-12-29T18:52:15.014835+00:00",
+ "updated": "2026-12-30T00:41:48.111744+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "source": "Krebs on Security",
+   "date": "2026-12-29T23:17:21+00:00"
+  },
+  {
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T20:36:45+00:00"
+  },
+  {
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T19:17:32+00:00"
   },
   {
    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
@@ -102,6 +120,12 @@
    "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
    "source": "The Hacker News",
    "date": "2026-12-29T12:03:05+00:00"
+  },
+  {
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-29T12:00:00+00:00"
   },
   {
    "title": "Microsoft Defender fails to block malicious sites on iPhones",
@@ -708,12 +732,6 @@
    "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
    "source": "The Hacker News",
    "date": "2026-12-23T12:09:21+00:00"
-  },
-  {
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-12-23T12:00:00+00:00"
   },
   {
    "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
@@ -2076,48 +2094,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
    "source": "Dark Reading",
    "date": "2026-12-16T01:00:00+00:00"
-  },
-  {
-   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-   "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-   "source": "Dark Reading",
-   "date": "2026-12-15T22:27:20+00:00"
-  },
-  {
-   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-   "source": "Dark Reading",
-   "date": "2026-12-15T22:23:42+00:00"
-  },
-  {
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-   "source": "Dark Reading",
-   "date": "2026-12-15T22:06:45+00:00"
-  },
-  {
-   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-   "source": "Dark Reading",
-   "date": "2026-12-15T21:06:58+00:00"
-  },
-  {
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T20:53:52+00:00"
-  },
-  {
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T20:00:03+00:00"
-  },
-  {
-   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-15T19:15:00+00:00"
   }
  ]
 }

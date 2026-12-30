@@ -1,11 +1,29 @@
 {
- "updated": "2026-12-29T18:52:15.014835+00:00",
+ "updated": "2026-12-30T00:41:48.111744+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "source": "Krebs on Security",
+   "date": "2026-12-29T23:17:21+00:00"
+  },
+  {
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T20:36:45+00:00"
+  },
+  {
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T19:17:32+00:00"
   },
   {
    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
@@ -104,6 +122,12 @@
    "date": "2026-12-29T12:03:05+00:00"
   },
   {
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-29T12:00:00+00:00"
+  },
+  {
    "title": "Microsoft Defender fails to block malicious sites on iPhones",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
    "source": "BleepingComputer",
@@ -194,18 +218,6 @@
    "date": "2026-12-28T19:59:35+00:00"
   },
   {
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-28T15:45:22+00:00"
-  },
-  {
-   "title": "Anthropic removes Claude app system scanner after privacy backlash",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-   "source": "BleepingComputer",
-   "date": "2026-12-28T15:23:54+00:00"
-  },
-  {
    "title": "A Tour of Hacktivism in the United States",
    "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
    "source": "Dark Reading",
@@ -284,12 +296,6 @@
    "date": "2026-12-23T17:05:31+00:00"
   },
   {
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-12-23T12:00:00+00:00"
-  },
-  {
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
    "source": "Microsoft Security Blog",
@@ -354,12 +360,6 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-17T21:07:16+00:00"
-  },
-  {
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "source": "Krebs on Security",
-   "date": "2026-12-16T03:00:29+00:00"
   }
  ],
  "errors": {},
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,19 +378,19 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "slack": {
   "status": "1 open incident",
@@ -398,31 +398,31 @@
   "notes": [
    "Some users seeing outdated information in Slack"
   ],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -430,70 +430,69 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6Nzc3MDk4Mzk2MjgyfQo="
   ],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
    "Incorrect geo location for some Cloudflare WARP users",
-   "Changes to Cloudflare Workers are not producing Event Subscription events",
-   "Maintenance: SYD (Sydney) on 2026-12-29"
+   "Changes to Cloudflare Workers are not producing Event Subscription events"
   ],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-29T18:52:15.014835+00:00"
+  "checked": "2026-12-30T00:41:48.111744+00:00"
  }
 }
