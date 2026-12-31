@@ -1,11 +1,59 @@
 {
- "updated": "2026-12-31T02:45:24.100158+00:00",
+ "updated": "2026-12-31T11:01:18.644427+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "source": "SecurityWeek",
+   "date": "2026-12-31T10:47:21+00:00"
+  },
+  {
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "source": "SecurityWeek",
+   "date": "2026-12-31T10:30:44+00:00"
+  },
+  {
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-31T10:11:07+00:00"
+  },
+  {
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T08:51:31+00:00"
+  },
+  {
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T08:48:35+00:00"
+  },
+  {
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T08:34:19+00:00"
+  },
+  {
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "source": "SecurityWeek",
+   "date": "2026-12-31T08:33:19+00:00"
+  },
+  {
+   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T08:15:23+00:00"
   },
   {
    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -1926,72 +1974,6 @@
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
    "source": "BleepingComputer",
    "date": "2026-12-17T11:19:46+00:00"
-  },
-  {
-   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-   "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-   "source": "SecurityWeek",
-   "date": "2026-12-17T10:54:33+00:00"
-  },
-  {
-   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-   "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-17T10:37:49+00:00"
-  },
-  {
-   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T10:00:00+00:00"
-  },
-  {
-   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T08:47:35+00:00"
-  },
-  {
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T08:36:28+00:00"
-  },
-  {
-   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T08:30:11+00:00"
-  },
-  {
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T08:01:26+00:00"
-  },
-  {
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T07:14:15+00:00"
-  },
-  {
-   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-   "source": "Dark Reading",
-   "date": "2026-12-17T06:00:00+00:00"
-  },
-  {
-   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-   "source": "SecurityWeek",
-   "date": "2026-12-17T05:31:30+00:00"
-  },
-  {
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T05:16:22+00:00"
   }
  ]
 }

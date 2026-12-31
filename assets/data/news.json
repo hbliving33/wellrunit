@@ -1,11 +1,59 @@
 {
- "updated": "2026-12-31T02:45:24.100158+00:00",
+ "updated": "2026-12-31T11:01:18.644427+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "source": "SecurityWeek",
+   "date": "2026-12-31T10:47:21+00:00"
+  },
+  {
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "source": "SecurityWeek",
+   "date": "2026-12-31T10:30:44+00:00"
+  },
+  {
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-31T10:11:07+00:00"
+  },
+  {
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T08:51:31+00:00"
+  },
+  {
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T08:48:35+00:00"
+  },
+  {
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T08:34:19+00:00"
+  },
+  {
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "source": "SecurityWeek",
+   "date": "2026-12-31T08:33:19+00:00"
+  },
+  {
+   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T08:15:23+00:00"
   },
   {
    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -194,30 +242,6 @@
    "date": "2026-12-29T16:32:43+00:00"
   },
   {
-   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T16:11:48+00:00"
-  },
-  {
-   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T16:11:45+00:00"
-  },
-  {
-   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-   "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T16:07:53+00:00"
-  },
-  {
-   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-   "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-29T15:00:16+00:00"
-  },
-  {
    "title": "3 AI Adoption Risks That Can Be Corrected \u2014 If You Act Now",
    "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
    "source": "Dark Reading",
@@ -230,34 +254,10 @@
    "date": "2026-12-29T14:00:00+00:00"
   },
   {
-   "title": "CISO Conversations: James Blake, CISO of CISOs",
-   "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-   "source": "SecurityWeek",
-   "date": "2026-12-29T13:02:30+00:00"
-  },
-  {
-   "title": "Red Hat Investigating Ansible Galaxy Hack",
-   "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-   "source": "SecurityWeek",
-   "date": "2026-12-29T13:00:19+00:00"
-  },
-  {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
    "date": "2026-12-29T12:00:00+00:00"
-  },
-  {
-   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-   "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-   "source": "SecurityWeek",
-   "date": "2026-12-29T10:50:00+00:00"
-  },
-  {
-   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-   "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-   "source": "SecurityWeek",
-   "date": "2026-12-29T10:25:43+00:00"
   },
   {
    "title": "A Tour of Hacktivism in the United States",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,118 +378,119 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "netsuite": {
   "status": "Available",
   "link": "https://status.netsuite.com/",
   "notes": [
-   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6ODYxOTMxNTAzMTE0fQo="
+   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6ODg3NDQwMDIwMDkxfQo="
   ],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
-   "Incorrect geo location for some Cloudflare WARP users"
+   "Incorrect geo location for some Cloudflare WARP users",
+   "Maintenance: LAX (Los Angeles) on 2026-12-31"
   ],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-31T02:45:24.100158+00:00"
+  "checked": "2026-12-31T11:01:18.644427+00:00"
  }
 }
