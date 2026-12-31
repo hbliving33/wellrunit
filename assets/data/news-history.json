@@ -1,11 +1,53 @@
 {
- "updated": "2026-12-31T11:01:18.644427+00:00",
+ "updated": "2026-12-31T18:49:04.982840+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T16:14:11+00:00"
+  },
+  {
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T15:49:47+00:00"
+  },
+  {
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T15:17:26+00:00"
+  },
+  {
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T14:45:30+00:00"
+  },
+  {
+   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+   "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+   "source": "Dark Reading",
+   "date": "2026-12-31T14:30:54+00:00"
+  },
+  {
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+   "source": "Dark Reading",
+   "date": "2026-12-31T14:00:00+00:00"
+  },
+  {
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T11:54:01+00:00"
   },
   {
    "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
@@ -48,6 +90,12 @@
    "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
    "source": "SecurityWeek",
    "date": "2026-12-31T08:33:19+00:00"
+  },
+  {
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T08:15:23+00:00"
   },
   {
    "title": "Vim flaw lets a crafted text file run commands when opened",
@@ -1794,186 +1842,6 @@
    "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
    "source": "The Hacker News",
    "date": "2026-12-17T18:55:47+00:00"
-  },
-  {
-   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "source": "SecurityWeek",
-   "date": "2026-12-17T18:35:51+00:00"
-  },
-  {
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T17:32:37+00:00"
-  },
-  {
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T16:38:25+00:00"
-  },
-  {
-   "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
-   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T15:29:51+00:00"
-  },
-  {
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T15:01:11+00:00"
-  },
-  {
-   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T14:55:00+00:00"
-  },
-  {
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T14:49:19+00:00"
-  },
-  {
-   "title": "Redis Development Systems Hacked, Customer Data Exposed",
-   "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "source": "SecurityWeek",
-   "date": "2026-12-17T14:41:17+00:00"
-  },
-  {
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T14:27:54+00:00"
-  },
-  {
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T14:24:20+00:00"
-  },
-  {
-   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T13:51:19+00:00"
-  },
-  {
-   "title": "TikTok fined $2 bilion in Europe over addictive design",
-   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T13:24:48+00:00"
-  },
-  {
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T12:57:41+00:00"
-  },
-  {
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T12:40:00+00:00"
-  },
-  {
-   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-   "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-   "source": "SecurityWeek",
-   "date": "2026-12-17T12:34:51+00:00"
-  },
-  {
-   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T12:21:42+00:00"
-  },
-  {
-   "title": "Inductive Automation Ignition",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "title": "Lantronix Inc. EDS5000",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "title": "DPS Telecom NetGuardian832-G5",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "title": "Crebri Technologies ERP",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "title": "Tenda Technology Co. HG15",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "title": "Tycon Systems TPDIN-SC48-20",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "title": "OFFIS DCMTK",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "title": "LPD-MAX LPD-503",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "title": "Netis Systems MW5360",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "title": "Oxford Instruments Imaris Viewer",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
-  },
-  {
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-   "source": "SecurityWeek",
-   "date": "2026-12-17T11:53:15+00:00"
-  },
-  {
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T11:30:39+00:00"
-  },
-  {
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T11:19:46+00:00"
   }
  ]
 }
