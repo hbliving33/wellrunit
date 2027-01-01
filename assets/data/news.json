@@ -1,11 +1,35 @@
 {
- "updated": "2027-01-01T00:41:38.992838+00:00",
+ "updated": "2027-01-01T08:25:28.507452+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T07:02:29+00:00"
+  },
+  {
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T06:54:38+00:00"
+  },
+  {
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T05:47:13+00:00"
+  },
+  {
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T02:03:26+00:00"
   },
   {
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -164,18 +188,6 @@
    "date": "2026-12-30T15:26:18+00:00"
   },
   {
-   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-   "source": "The Hacker News",
-   "date": "2026-12-30T15:18:58+00:00"
-  },
-  {
-   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-   "source": "The Hacker News",
-   "date": "2026-12-30T15:07:26+00:00"
-  },
-  {
    "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
    "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
    "source": "Dark Reading",
@@ -206,12 +218,6 @@
    "date": "2026-12-30T12:00:00+00:00"
   },
   {
-   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-   "source": "The Hacker News",
-   "date": "2026-12-30T11:42:48+00:00"
-  },
-  {
    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
    "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
    "source": "BleepingComputer",
@@ -234,12 +240,6 @@
    "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
    "source": "SecurityWeek",
    "date": "2026-12-30T08:22:42+00:00"
-  },
-  {
-   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-   "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-   "source": "The Hacker News",
-   "date": "2026-12-30T07:57:59+00:00"
   },
   {
    "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,57 +378,57 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "netsuite": {
   "status": "Available",
   "link": "https://status.netsuite.com/",
   "notes": [
-   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzIzNDg3OTQxNTA5fQo="
+   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzI3OTA4Njg1MTgxfQo="
   ],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -436,62 +436,60 @@
   "notes": [
    "Incorrect geo location for some Cloudflare WARP users"
   ],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "claude": {
-  "status": "Partially Degraded Service",
+  "status": "Available",
   "link": "https://status.claude.com/",
-  "notes": [
-   "Some purchases in the Claude iOS app failed or were delayed"
-  ],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "notes": [],
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2027-01-01T00:41:38.992838+00:00"
+  "checked": "2027-01-01T08:25:28.507452+00:00"
  }
 }
