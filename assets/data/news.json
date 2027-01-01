@@ -1,11 +1,35 @@
 {
- "updated": "2027-01-01T08:25:28.507452+00:00",
+ "updated": "2027-01-01T17:28:23.494532+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "source": "BleepingComputer",
+   "date": "2027-01-01T13:31:39+00:00"
+  },
+  {
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T11:30:00+00:00"
+  },
+  {
+   "title": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T11:20:28+00:00"
+  },
+  {
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T10:32:44+00:00"
   },
   {
    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -140,24 +164,6 @@
    "date": "2026-12-31T08:15:23+00:00"
   },
   {
-   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-   "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-   "source": "The Hacker News",
-   "date": "2026-12-31T02:17:50+00:00"
-  },
-  {
-   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-   "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-   "source": "The Hacker News",
-   "date": "2026-12-31T01:18:44+00:00"
-  },
-  {
-   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-   "source": "The Hacker News",
-   "date": "2026-12-31T01:14:13+00:00"
-  },
-  {
    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
    "source": "BleepingComputer",
@@ -216,12 +222,6 @@
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
    "date": "2026-12-30T12:00:00+00:00"
-  },
-  {
-   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-30T09:16:32+00:00"
   },
   {
    "title": "Oscar Health Data Breaches Impact 8.1 Million People",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,118 +378,121 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "netsuite": {
   "status": "Available",
   "link": "https://status.netsuite.com/",
   "notes": [
-   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzI3OTA4Njg1MTgxfQo="
+   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzAyNzY0MTYzMzkxfQo="
   ],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
+   "Elevated R2 Latency",
    "Incorrect geo location for some Cloudflare WARP users"
   ],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "goto": {
-  "status": "Available",
+  "status": "Partial System Outage",
   "link": "https://status.goto.com/",
-  "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "notes": [
+   "GoTo Assist Remote Support v5, Rescue Live Lens and Rescue Live Guide - Application Unavailable"
+  ],
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2027-01-01T08:25:28.507452+00:00"
+  "checked": "2027-01-01T17:28:23.494532+00:00"
  }
 }

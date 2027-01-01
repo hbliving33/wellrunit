@@ -1,11 +1,35 @@
 {
- "updated": "2027-01-01T08:25:28.507452+00:00",
+ "updated": "2027-01-01T17:28:23.494532+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "source": "BleepingComputer",
+   "date": "2027-01-01T13:31:39+00:00"
+  },
+  {
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T11:30:00+00:00"
+  },
+  {
+   "title": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T11:20:28+00:00"
+  },
+  {
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T10:32:44+00:00"
   },
   {
    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -1662,138 +1686,6 @@
    "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
    "source": "The Hacker News",
    "date": "2026-12-18T17:44:35+00:00"
-  },
-  {
-   "title": "Accelerating the transition to stronger cryptography",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-18T17:00:00+00:00"
-  },
-  {
-   "title": "MDASH helps teams strengthen cryptography in source code",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-18T17:00:00+00:00"
-  },
-  {
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T15:00:10+00:00"
-  },
-  {
-   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-   "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-   "source": "Dark Reading",
-   "date": "2026-12-18T15:00:00+00:00"
-  },
-  {
-   "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
-   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "source": "SecurityWeek",
-   "date": "2026-12-18T14:36:17+00:00"
-  },
-  {
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-   "source": "SecurityWeek",
-   "date": "2026-12-18T14:31:09+00:00"
-  },
-  {
-   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-   "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-   "source": "Dark Reading",
-   "date": "2026-12-18T14:00:00+00:00"
-  },
-  {
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "source": "SecurityWeek",
-   "date": "2026-12-18T12:53:57+00:00"
-  },
-  {
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-18T12:20:42+00:00"
-  },
-  {
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T12:02:23+00:00"
-  },
-  {
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-12-18T12:00:00+00:00"
-  },
-  {
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-18T11:41:57+00:00"
-  },
-  {
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T11:37:38+00:00"
-  },
-  {
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T11:25:19+00:00"
-  },
-  {
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T11:24:48+00:00"
-  },
-  {
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T11:13:35+00:00"
-  },
-  {
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "source": "SecurityWeek",
-   "date": "2026-12-18T11:04:15+00:00"
-  },
-  {
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T10:20:40+00:00"
-  },
-  {
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T09:16:32+00:00"
-  },
-  {
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-   "source": "SecurityWeek",
-   "date": "2026-12-18T09:12:30+00:00"
-  },
-  {
-   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-18T09:06:31+00:00"
-  },
-  {
-   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T08:56:08+00:00"
   }
  ]
 }
