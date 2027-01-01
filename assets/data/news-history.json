@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:28:23.494532+00:00",
+ "updated": "2027-01-01T23:42:18.508213+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -1632,60 +1632,6 @@
    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
    "source": "The Hacker News",
    "date": "2026-12-19T06:49:06+00:00"
-  },
-  {
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T22:41:27+00:00"
-  },
-  {
-   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-   "source": "Dark Reading",
-   "date": "2026-12-18T21:36:22+00:00"
-  },
-  {
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T21:11:31+00:00"
-  },
-  {
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T20:12:09+00:00"
-  },
-  {
-   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-   "source": "Dark Reading",
-   "date": "2026-12-18T20:11:56+00:00"
-  },
-  {
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T19:54:51+00:00"
-  },
-  {
-   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-   "source": "Dark Reading",
-   "date": "2026-12-18T18:38:26+00:00"
-  },
-  {
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T17:45:31+00:00"
-  },
-  {
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T17:44:35+00:00"
   }
  ]
 }
