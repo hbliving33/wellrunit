@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-31T18:49:04.982840+00:00",
+ "updated": "2027-01-01T00:41:38.992838+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T20:56:54+00:00"
+  },
+  {
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-31T20:00:00+00:00"
   },
   {
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -42,6 +54,12 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
    "source": "Dark Reading",
    "date": "2026-12-31T14:00:00+00:00"
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "CISA",
+   "date": "2026-12-31T12:00:00+00:00"
   },
   {
    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -218,12 +236,6 @@
    "date": "2026-12-30T08:22:42+00:00"
   },
   {
-   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-   "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-   "source": "BleepingComputer",
-   "date": "2026-12-30T08:14:11+00:00"
-  },
-  {
    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
    "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
    "source": "The Hacker News",
@@ -348,18 +360,6 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-21T16:48:41+00:00"
-  },
-  {
-   "title": "Accelerating the transition to stronger cryptography",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-18T17:00:00+00:00"
-  },
-  {
-   "title": "MDASH helps teams strengthen cryptography in source code",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-18T17:00:00+00:00"
   }
  ],
  "errors": {},
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,57 +378,57 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "netsuite": {
   "status": "Available",
   "link": "https://status.netsuite.com/",
   "notes": [
-   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6OTA5MzA5OTY5NTg5fQo="
+   "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzIzNDg3OTQxNTA5fQo="
   ],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
@@ -436,37 +436,37 @@
   "notes": [
    "Incorrect geo location for some Cloudflare WARP users"
   ],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "claude": {
   "status": "Partially Degraded Service",
@@ -474,24 +474,24 @@
   "notes": [
    "Some purchases in the Claude iOS app failed or were delayed"
   ],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2026-12-31T18:49:04.982840+00:00"
+  "checked": "2027-01-01T00:41:38.992838+00:00"
  }
 }
