@@ -1,11 +1,17 @@
 {
- "updated": "2027-01-01T23:42:18.508213+00:00",
+ "updated": "2027-01-02T06:26:26.667839+00:00",
  "items": [
   {
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "source": "The Hacker News",
+   "date": "2027-01-02T01:52:58+00:00"
   },
   {
    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -144,12 +150,6 @@
    "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
    "source": "The Hacker News",
    "date": "2026-12-31T08:48:35+00:00"
-  },
-  {
-   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-   "source": "The Hacker News",
-   "date": "2026-12-31T08:34:19+00:00"
   },
   {
    "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
@@ -369,7 +369,7 @@
   "notes": [
    "Microsoft Admin Center: Available"
   ],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "aws": {
   "status": "2 open events",
@@ -378,49 +378,49 @@
    "Multiple services Region Availability",
    "Multiple services Region Availability"
   ],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "google": {
   "status": "Available",
   "link": "https://www.google.com/appsstatus/dashboard/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "azure": {
   "status": "Available",
   "link": "https://azure.status.microsoft/en-us/status",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "slack": {
   "status": "Available",
   "link": "https://slack-status.com/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "salesforce": {
   "status": "Available",
   "link": "https://status.salesforce.com/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "okta": {
   "status": "Available",
   "link": "https://status.okta.com/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "zoom": {
   "status": "Available",
   "link": "https://status.zoom.us/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "netsuite": {
   "status": "Available",
@@ -428,69 +428,68 @@
   "notes": [
    "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzAyNzY0MTYzMzkxfQo="
   ],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "cloudflare": {
   "status": "Partially Degraded Service",
   "link": "https://www.cloudflarestatus.com/",
   "notes": [
-   "Elevated R2 Latency",
    "Incorrect geo location for some Cloudflare WARP users"
   ],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "dropbox": {
   "status": "Available",
   "link": "https://status.dropbox.com/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "box": {
   "status": "Available",
   "link": "https://status.box.com/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "goto": {
   "status": "Available",
   "link": "https://status.goto.com/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "quickbooks": {
   "status": "Available",
   "link": "https://status.quickbooks.intuit.com/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "smartsheet": {
   "status": "Available",
   "link": "https://status.smartsheet.com/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "claude": {
   "status": "Available",
   "link": "https://status.claude.com/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "openai": {
   "status": "Available",
   "link": "https://status.openai.com/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "perplexity": {
   "status": "Available",
   "link": "https://status.perplexity.com/",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  },
  "gemini": {
   "status": "Link only",
   "link": "https://aistudio.google.com/status",
   "notes": [],
-  "checked": "2027-01-01T23:42:18.508213+00:00"
+  "checked": "2027-01-02T06:26:26.667839+00:00"
  }
 }
